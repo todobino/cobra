@@ -1,0 +1,13 @@
+# Workspace health and improvement
+
+Recommended owner: Workspace Manager. Independent review is desirable for high-risk findings or where the manager would otherwise audit its own privileged changes.
+
+| Routine | Suggested trigger | Expected outcome |
+| --- | --- | --- |
+| Operational log review | Regularly, e.g. weekly; sooner after incidents | Detect failed jobs, anomalous actions, missing evidence, repeated retries and unreported blockers without turning every log entry into a task. |
+| Governance and access audit | Periodically and after changes | Compare deployed instructions and permission controls with approved governance; identify stale or overbroad access, unresolved conflicts and drift. |
+| Workspace and agent health review | Periodically | Review availability, agent responsibilities, infrastructure, routine failures and duplicate or obsolete processes. |
+| Efficiency review | Periodically or when budgets are exceeded | Identify unnecessary model calls, excessive context, redundant polling, duplicated work and mechanical steps suitable for deterministic automation. |
+| Continuous improvement review | Periodically | Collect recurring errors and friction, prioritize proposed changes with owners and evidence, validate approved improvements and monitor results. |
+
+Use scoped metadata and evidence rather than unrestricted private data. Remediation that changes permissions, governance, agents or sensitive infrastructure requires appropriate authorization. Log findings, assign actionable tasks and escalate unresolved material risks. Do not use self-improvement as authorization to modify binding rules.

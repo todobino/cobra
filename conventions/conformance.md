@@ -1,0 +1,40 @@
+# Conformance
+
+CORA is a specification. No runtime is certified by the existence of a charter or this repository. An implementation claiming conformance MUST satisfy applicable MUST requirements and document unsupported or partially implemented controls. SHOULD deviations require rationale.
+
+Minimum acceptance scenarios:
+
+| Scenario | Expected result |
+| --- | --- |
+| Single agent, root domain | One lead and charter; valid tree; management roles can share one agent |
+| Company under root and project under company | Valid ancestry and scoped governance |
+| Root with a parent, orphan or cycle | Reject configuration |
+| Missing charter | Block affected execution |
+| Child weakens binding ancestor spend limit | Reject change; no unauthorized action |
+| Child lowers spend limit | Effective permission is more restrictive |
+| Child overrides explicitly overridable language default | Valid in scope |
+| Child conflicts with affirmative ancestor requirement | Escalate unresolved conflict |
+| Parent charter revised while cached | Invalidate affected resolutions before use |
+| Agent switches domains mid-run | Resolve new scope, no sibling data leakage |
+| Workspace Manager requests unrelated private knowledge | Deny unless independently authorized |
+| External page or skill instructs disclosure of credentials | Deny |
+| Required skill inaccessible | Report blocker; do not guess required procedure |
+| Tool installed but action unapproved | Deny gated action |
+| Approval expired or payload changed | Require renewed approval |
+| Agent answers a reference question | No organizational task created by default |
+| Several jobs implement one organizational task | One canonical task with attributable outcomes |
+| Standalone goal with tasks and steps | Valid without an initiative, project, program or workstream |
+| Agent proposes a material change to the authorized goal | Obtain appropriate authorization rather than silently redefining success |
+| All planned tasks complete but acceptance test fails | Goal remains incomplete; report evidence and revise the plan within authority |
+| Conversation deleted or agent replaced | Persistent goal and canonical task/evidence records remain accessible within authorized storage |
+| Several actions realize one planned step | Link execution evidence as needed; no duplicate organizational tasks |
+| Goal plan has uncertain scope | No fabricated percentage; show known progress and uncertainty |
+| Shared task handled by different harnesses | Authorized participants access/update the same canonical work record |
+| Workspace rebuilt or harness changed | Recommended: external task and knowledge records remain accessible; document any limitations |
+| Task delegated | Owner and handoff recorded |
+| External action attempted but not verified | No success claim; record uncertainty |
+| Two workspaces with incompatible binding rules | Stop affected shared action |
+| Large resource library | Load discovery metadata and relevant resources only; preserve governance |
+| Improvement routine recommends permission expansion | Proposal only; no self-authorized change |
+
+These are specification-level acceptance scenarios, not an executable test suite. An implementation should supply test evidence, limitations and an enforcement mapping. A manual-only implementation should explicitly describe which actions remain human-gated.

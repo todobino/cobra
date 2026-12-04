@@ -1,0 +1,65 @@
+# Canonical terminology
+
+These definitions are conventions of CORA, not a claim that every vendor uses identical terminology.
+
+| Term | Meaning |
+| --- | --- |
+| Model | The underlying AI inference system used for reasoning, generation or other predictions. |
+| Harness | The software environment enabling agent capabilities: context assembly, execution loops, tools, state, orchestration and controls. |
+| Workspace | A configured instance of a harness for an operating environment. Not necessarily a filesystem directory or vendor workspace object. |
+| Agentic system | One or more workspaces, agents, humans and services cooperating to accomplish work. |
+| Agent | A configured actor using a model, instructions and available capabilities to perform work. Its identity is distinct from its model, session and credentials. |
+| Bot | A colloquial term for an agent or its automated interface. Use agent in normative text; preserve vendor-native names. |
+| Agent role | A responsibility and scope assigned to an agent; multiple roles may be held by one agent where authorized. |
+| Domain | A recursive organizational object: a defined organizational and governance unit that can contain other domains. It can represent a person, company, project, team or event. |
+| Root domain | The highest-level domain in a workspace, with no parent and no permissible parent relationship within that workspace. |
+| Parent / child domain | Relative relationships between domains. A non-root domain has one immediate parent; any domain may have children. |
+| Ancestor / descendant | Transitive parent / child relationships. |
+| Domain Lead | The designated agent accountable for coordination and operation of a domain within delegated authority. |
+| Root Domain Lead | The Domain Lead of the root domain; coordinates root-level objectives and domain handoffs. |
+| Workspace Manager | The role responsible for operational health and administration of the workspace, agents, infrastructure, configuration and efficiency, within delegated authority. |
+| Knowledge Manager | The role responsible for the quality, organization, accessibility and maintenance of durable knowledge and context resources. Can be assigned at workspace or domain scope. |
+| Charter | A domain's single authoritative, foundational governing document: identity, mandate, authority, boundaries and durable constraints. |
+| Policies | Optional, adaptable governing rules of a domain; binding when applicable unless explicitly designated overridable defaults. |
+| Governance | Authoritative constraints, decisions and permissions controlling behavior. |
+| Local / inherited governance | Rules originating in the active domain / applicable rules originating from its ancestors. |
+| Effective governance | The resolved, applicable governance for a domain and execution scope, with provenance. |
+| Governance resolver | The mechanism that determines effective governance and rejects invalid or ambiguous configurations. |
+| Resource / domain resource | On-demand information or reusable procedural material available to a domain. An MCP Resource is a narrower protocol-specific term. |
+| Knowledge base | An organized collection of durable information; preferably externally stored and accessible independently of the harness. |
+| Skill | A reusable package of instructions and optional supporting files for a particular capability or workflow; use Agent Skills format when portable. |
+| Playbook | A documented procedure or decision guide for an operational scenario; may be a standalone resource or packaged in a skill. |
+| Workflow | A coordinated sequence or graph of work steps; may be performed by people, agents or deterministic software. |
+| Tool | A callable operation exposed to an agent, such as a function or API action. |
+| Connector | An integration providing authorized access to an external service, data source or account; may expose tools and resources. |
+| Plugin | An installable extension package; depending on the harness it may bundle skills, tools, connectors, hooks or agent definitions. |
+| Account / principal | An identity in a service or authorization system, distinct from the agent using it. |
+| Session | A particular interaction or execution state; not a domain. |
+| Run | A particular execution instance of an agent or workflow, potentially spanning multiple model calls. |
+| Context | Information supplied to a model for inference. Persistent context is required across relevant invocations; on-demand context is retrieved as needed. |
+| Memory | Retained information across interactions; not inherently authoritative governance or an organizational record. |
+| Work | Activity performed toward an intended outcome. |
+| Organizational work | Accountable work undertaken for a domain's objectives, commitments, projects or operations. May be assigned to humans or agents. |
+| Job | A unit of execution performed by an agent or automated system, whether or not associated with an organizational task. May require multiple runs or be retried. |
+| Mission | Enduring purpose or problem a domain or organization exists to address. |
+| Vision | Desired future state that fulfilling the mission would help realize. |
+| Initiative | Strategic direction or coordinated effort advancing a vision. |
+| Program | A higher-order coordinated collection of related projects and activities pursued for shared benefits; may be time-bounded or ongoing. |
+| Project | Temporary undertaking with a defined outcome, scope, timeline and resource budget. |
+| Operations | Ongoing or indefinitely recurring activities sustaining a domain's functions; may include recurring projects and routines. |
+| Goal | An authorized desired outcome with verifiable completion criteria; may stand alone or belong to larger work. |
+| Workstream | Related group of work contributing to a larger outcome; not necessarily time-boxed. |
+| Sprint | A fixed-length iteration of work; in Scrum, one month or less. |
+| Milestone | Significant achievement or checkpoint with verifiable attainment criteria. |
+| Definition of Done | Explicit conditions that must be met for work to be considered complete. |
+| Deliverable | An identifiable output produced through work. |
+| Task | A discrete accountable unit of organizational work with an owner and a verifiable outcome. |
+| Step | A discrete planned action or checkpoint within a task; not necessarily an independently tracked task. |
+| Action | A discrete execution operation performed by an agent, human or automated system, such as a tool call, command or write; may realize a planned step. |
+| Work record | The authoritative record of organizational goals, tasks, ownership, status and outcomes; preferably external to the workspace and harness. |
+| Activity log | A chronological record of actions and events; not itself a task tracker unless explicitly structured as the authoritative work record. |
+| Handoff | Explicit transfer of responsibility or bounded delegation with scope, constraints and expected outcome. |
+| Routine | A recurring or event-triggered workflow. |
+| Approval | Authorization by an empowered human for a specific action or explicitly bounded class of actions. |
+
+See [industry mappings](conventions/interoperability.md) for terminology collisions.
