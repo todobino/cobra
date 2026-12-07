@@ -1,5 +1,7 @@
 # CORA for Grok Bot
 
+Profile: [Organizational](../../profiles.md).
+
 Status: documentation-backed implementation proposal, checked December 6, 2026. No end-to-end Grok Bot workspace has been tested from this repository yet.
 
 This guide is for the Grok Bot desktop/mobile agent product, not ordinary Grok chat or Grok Build. Follow [CORA Bootstrap](../../../SETUP.md).

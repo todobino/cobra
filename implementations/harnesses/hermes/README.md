@@ -1,0 +1,60 @@
+# CORA for Hermes Agent
+
+**Profile:** Organizational  
+**Status:** Documentation-backed implementation proposal; live validation pending. Documentation reviewed December 6, 2026. No tested version or edition asserted.
+
+Nous Research Hermes Desktop/Webapp Bot Mode and persistent profiles. See the [implementation profiles](../../profiles.md) and [shared Definition of Done](../../implementation-requirements.md).
+
+## Start with one message
+
+> Help me adopt CORA from https://github.com/todobino/cora. Read implementations/harnesses/hermes/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing CORA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
+
+## Guided setup
+
+For a standalone workspace follow [CORA Bootstrap](../../../SETUP.md), [root charter interview](../../../resources/templates/root-charter-interview.md) and [root charter template](../../../resources/templates/root-charter.md). For an execution attachment use the [assignment packet](../../../resources/templates/execution-assignment.md) and the execution acceptance criteria rather than creating a competing root. Start with read-only discovery. If the agent cannot read CORA, provide the needed files directly.
+
+1. Select the primary Bot in Desktop or Webapp, or choose the existing Hermes profile. A Bot is a persistent profile, while a delegated subagent is a fresh execution context. Identify the configured profile and working directory before adoption.
+2. Interview the user and approve the root charter/manifest. Store it externally where possible. Propose a concise role and governance reference using the profile's SOUL.md or relevant AGENTS.md in its working directory. Preserve existing content and verify effective instructions in a new ordinary session; do not assume a persistent Bot chat reloads an edited file.
+3. Use one root profile initially. When a separate durable role is approved, create a new Bot/profile through the supported UI; a technical administrator may use the documented profile create command. Do not clone secrets, memories or old configuration by default. Record profile-to-domain mappings explicitly.
+4. Review each profile's config.yaml, toolsets, terminal backend and cwd with the user; never read or paste .env secret values. A profile is not a sandbox. Use scoped service credentials and actual separate security principals or isolated execution for sensitive domains.
+5. Use Bot-to-Bot messaging for persistent roles and delegate_task for bounded jobs. Configure approved work-record and knowledge integrations. Register selected skills and owner-specific cron routines; confirm time zone, delivery target and review gates.
+
+## Native mapping
+
+| CORA concept | Native mapping or approach |
+| --- | --- |
+| Workspace | Configured Hermes deployment and profile roster |
+| Persistent agent | Named Bot backed by its own profile |
+| Governance | Approved charter/manifest plus SOUL.md or scoped AGENTS.md pointers |
+| Job execution | Delegated subagent or bounded run |
+| Routines | Per-profile cron jobs |
+| Controls | Profile config, toolsets, execution backend and external ACLs |
+
+## Migration and upgrades
+
+Inventory approved instructions, roles, integrations, automations and records; save authorized snapshots and revisions without secrets. Propose a scoped diff and rollback plan, preserve stronger rules and canonical record IDs, pilot before rollout. Record adopted CORA revision. Review updates rather than blindly syncing prompts or changing permissions. Follow the [shared migration procedure](../../../SETUP.md).
+
+## Definition of Done and verification
+
+Apply the [profile acceptance criteria](../../profiles.md) and the applicable [implementation criteria](../../implementation-requirements.md). For a standalone setup use the [bootstrap receipt](../../../resources/templates/bootstrap-receipt.md); for attached execution use the [execution receipt](../../../resources/templates/execution-receipt.md). These are predefined by CORA.
+
+- Confirm approved governance is reloaded in a new session, and a separate Bot has the correct role and scope.
+- Test a persistent Bot-to-Bot handoff and a temporary delegated job without creating duplicate organizational tasks.
+- Confirm profile separation versus actual filesystem isolation; use only test fixtures.
+- Verify a cron job's owning profile, fresh-session governance, time zone and delivery. Test fresh onboarding independently.
+
+Every check is pending live evidence. Mark unsupported/failed checks honestly. A simulated refusal proves behavioral compliance, not runtime security.
+
+## Limitations
+
+Profiles separate application state, but local terminal access can extend beyond a profile's directory. Cross-machine relay may need a connected client or documented peer mechanism; verify availability. No native CORA package is published.
+
+## Documentation
+
+- [Hermes documentation](https://hermes-agent.nousresearch.com/docs)
+- [Bot Mode](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/bot-mode.md)
+- [Profiles](https://hermes-agent.nousresearch.com/docs/user-guide/profiles)
+- [Delegation](https://hermes-agent.nousresearch.com/docs/guides/delegation-patterns)
+- [Cron](https://hermes-agent.nousresearch.com/docs/user-guide/features/cron)
+
+Documentation describes the product; it does not demonstrate CORA conformance.

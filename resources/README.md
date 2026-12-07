@@ -16,3 +16,6 @@ Optional, on-demand reference material. These files do not grant authority and n
 - [Recommended routines](../routines/README.md)
 
 A domain may reference a knowledge base, playbook, skill, template or resource catalog by a stable location and access scope. Keep content and discovery metadata separate where useful.
+
+- [Cross-harness execution assignment](templates/execution-assignment.md)
+- [Cross-harness execution receipt](templates/execution-receipt.md)

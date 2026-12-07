@@ -8,7 +8,7 @@ Use this when a dedicated harness guide is unavailable. It is an illustrative ma
 
 ## Setup mapping
 
-Follow [CORA Bootstrap](../../SETUP.md) in order.
+Select the [implementation profile](../profiles.md). For standalone workspaces follow [CORA Bootstrap](../../SETUP.md) in order. For an attached executor verify the [assignment packet](../../resources/templates/execution-assignment.md), map applicable steps to existing governance, and use the [execution receipt](../../resources/templates/execution-receipt.md) instead of creating a duplicate root domain.
 
 1. Map workspace and agent identities to native configuration objects. Designate a Root Domain Lead; combine management roles if appropriate.
 2. Use the [root charter questionnaire](../../resources/templates/root-charter-interview.md), [root charter](../../resources/templates/root-charter.md) and [domain manifest](../../resources/templates/domain.json). Store approved local governance outside the public CORA repo.
