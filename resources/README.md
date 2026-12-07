@@ -2,6 +2,10 @@
 
 Optional, on-demand reference material. These files do not grant authority and need not be injected in every call.
 
+- [Root charter interview](templates/root-charter-interview.md)
+- [Root charter template](templates/root-charter.md)
+- [Bootstrap verification receipt](templates/bootstrap-receipt.md)
+- [Create a domain checklist](templates/domain-creation.md)
 - [Charter template](templates/charter.md)
 - [Policies template](templates/policies.md)
 - [Domain manifest example](templates/domain.json)

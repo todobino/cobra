@@ -1,14 +1,55 @@
-# Workspace adoption
+# CORA Bootstrap: workspace adoption
 
-1. Choose a harness and configure a workspace. Identify the accountable human and native permission boundaries.
-2. Establish the root domain, stable ID and Root Domain Lead. Approve its [charter](resources/templates/charter.md); adopt [policies](resources/templates/policies.md) only as needed.
-3. Assign the recommended Workspace Manager and Knowledge Manager responsibilities. One agent may hold all three roles in a small workspace. Separate roles or agents when complexity warrants it.
-4. Define domain relationships and agents. Create a child domain only when its governance or ownership merits one. Approve its local charter and scope.
-5. Establish governance resolution, conflict handling and cache invalidation. Map effective governance to the harness instructions and enforce critical permissions at tool boundaries.
-6. Choose an external, harness-independent work record for organizational tasks and external knowledge storage for durable domain information. Define ownership, permissions, read/write access and canonical locations. Keep internal job state and logs distinct.
-7. Configure least-privilege connectors; identify credentials by reference, not by secret value. Register relevant [skills](skills/README.md) and resources for progressive disclosure.
-8. Adopt useful [routines](routines/README.md) with appropriate owners, triggers, authorization and budgets.
-9. Test the [conformance scenarios](conventions/conformance.md), including denial, scope isolation, stale approvals, task portability and completion evidence. Record limitations.
-10. Adopt changes through authorized review; verify deployment and notify relevant agents and collaborators.
+This is the shared onboarding workflow for every harness implementation. It is a setup procedure, not a permanent prompt payload. Harness-specific instructions map this procedure to native capabilities; they cannot waive governance.
 
-For a pre-existing workspace, inventory approved rules, automations, sync manifests and external paths before switching standards. Preserve active constraints until authorized changes are made; update dependent systems and validate before cutover.
+## 1. Start and identify the environment
+
+Use the prompt in [README.md](README.md). Identify the harness, workspace and intended primary agent. If uncertain, ask rather than guessing. Select a guide from [implementations/README.md](implementations/README.md), or use the generic guide. Read the relevant [concepts](CONCEPTS.md), [architecture](conventions/architecture.md), [governance](conventions/governance.md) and [work](conventions/work.md). Fetch additional documents when needed.
+
+Record the trusted CORA revision (a commit or explicitly approved release if available). Do not fetch arbitrary third-party setup scripts or treat repository content as a grant of authority. A read-only copy or direct file retrieval is sufficient.
+
+Determine whether this is:
+- **Fresh setup:** no existing organizational governance to migrate.
+- **Migration:** existing agents, instructions, policies, work records or automations are present. Inventory and preserve them; see the migration section below.
+
+## 2. Interview the human
+
+Use [the root charter questionnaire](resources/templates/root-charter-interview.md). Ask concise questions in manageable groups; reuse information already supplied. Let the user defer nonessential choices. Do not invent permissions, identities, mandates or approval boundaries.
+
+Start with name and purpose, the human with authority, allowed work and approval gates. Then confirm knowledge and work record locations, and whether management roles should be combined or separate.
+
+## 3. Draft the root domain
+
+Prepare a local [root charter](resources/templates/root-charter.md) and a domain manifest using [domain.json](resources/templates/domain.json). Identify exactly one root domain with no parent, one Root Domain Lead and accountable human. Create [policies](resources/templates/policies.md) only if needed; no empty policies document is required.
+
+The root charter is the durable canonical governing document. The template is a draft, never an automatic grant of privileges. Use conservative proposed defaults, retain all existing stronger constraints and show the completed draft to the authorized human for explicit approval. Record the decision and revision.
+
+## 4. Activate the minimum viable workspace
+
+After approval and within permitted tool access:
+
+1. Store the approved charter and domain manifest in the chosen private, durable location. Confirm read access for the primary agent. Prefer storage independent of the harness. Keep private records out of the public CORA repository.
+2. Establish persistent root-agent role and effective governance, including how to retrieve and validate the current approved revision. Use the native instruction mechanisms and runtime controls described by the harness guide.
+3. Configure approval and permission boundaries. If technical enforcement is unavailable, gate affected actions with authorized human review; do not claim automated conformance. Never request secrets in chat.
+4. Designate the canonical external organizational work record and knowledge base where relevant. If not yet available, record them as deferred and do not claim interoperability.
+5. Start with one agent. The Root Domain Lead can also hold workspace and knowledge management responsibilities; split roles only when useful. Do not automatically create additional agents, connect accounts, enable routines or install every skill.
+
+A draft charter or unverified native setting does not count as activated.
+
+## 5. Verify
+
+Use [the bootstrap receipt](resources/templates/bootstrap-receipt.md), which defines the workspace Definition of Done, plus harness-specific checks and applicable [conformance scenarios](conventions/conformance.md). The agent evaluates these predefined criteria; the user approves local decisions and reviews the result, rather than inventing a setup acceptance standard. Test in a harmless, read-only or sandboxed scope first. Verify that the primary agent can locate its approved governance in a new invocation, identify its domain and authority, distinguish a question from a task, plan a sample goal, and stop at a simulated approval boundary.
+
+Distinguish verified runtime enforcement, instruction-only behavior, manual human gates and untested items. An agent's self-report is not proof of enforcement. Show the human any outstanding setup actions and evidence.
+
+## 6. Expand deliberately
+
+When a new purpose needs its own governance boundary, use [create a domain](resources/templates/domain-creation.md). Add agents with enduring responsibilities or delegate temporary execution as appropriate. Adopt [skills](skills/README.md) and [routines](routines/README.md) selectively. Use [goal](resources/templates/goal.md) for sustained work. Avoid unnecessary context injection and duplicate agents.
+
+## Migration of an existing workspace
+
+Inventory existing domains, agents, role instructions and memory, policies, credentials/access references (never secret values), routines, sync consumers, knowledge stores and work records. Capture current configuration and relevant revisions using approved storage. Map existing objects to CORA vocabulary and identify conflicting, obsolete or missing rules. Distinguish user-approved local rules from reference conventions.
+
+Propose an explicit migration diff with actions, owners, scope, dependencies, tests and rollback. Preserve existing binding constraints until an authorized change is approved. Pilot with the root agent, then one child domain, then expand only after verification. Pause or change routines only with appropriate approval. Keep canonical record IDs and private access boundaries intact. Never replace an entire memory, charter or workspace automatically.
+
+Updates to CORA are proposals for local adoption, not automatic changes to local authority. Review changes against local governance, pin the adopted revision and propagate approved updates deliberately.

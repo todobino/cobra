@@ -1,12 +1,22 @@
-# Generic harness implementation example
+# Generic harness implementation
 
-This is an illustrative implementation pattern, not a tested product integration.
+Use this when a dedicated harness guide is unavailable. It is an illustrative mapping, not a tested integration.
 
-1. Map the workspace and agent identities to native configuration objects. Designate a Root Domain Lead; assign workspace and knowledge management responsibilities as appropriate.
-2. Store approved local charters and policies and explicit domain relationships. Resolve effective governance for each execution scope.
-3. Use the harness's native instruction entrypoints for applicable governance; enforce tool permissions and approval gates separately. Verify that context compaction and agent delegation preserve restrictions.
-4. Provide authorized read/write access to a canonical external work record and scoped knowledge resources. A task tracker, database or repository can serve as the work record when interoperable.
-5. Register selected skills and routines with supported discovery and scheduling mechanisms. Do not automatically install every resource.
-6. Validate [conformance scenarios](../../conventions/conformance.md). Document capabilities that are unavailable or require human gating.
+## Starter prompt
 
-If communication channels impose message limits, use a scoped pointer to the complete authorized request or numbered parts; wait for the complete handoff before acting. Verify actual limits for the deployed harness. Distinguish platform constraints from local policy and observed behavior.
+> Adopt CORA from https://github.com/todobino/cora. Read SETUP.md and implementations/harnesses/generic.md. Identify my workspace and available capabilities, interview me to create a root charter, and propose a minimum viable setup. Ask before making consequential changes. Verify the actual configuration and disclose unsupported controls.
+
+## Setup mapping
+
+Follow [CORA Bootstrap](../../SETUP.md) in order.
+
+1. Map workspace and agent identities to native configuration objects. Designate a Root Domain Lead; combine management roles if appropriate.
+2. Use the [root charter questionnaire](../../resources/templates/root-charter-interview.md), [root charter](../../resources/templates/root-charter.md) and [domain manifest](../../resources/templates/domain.json). Store approved local governance outside the public CORA repo.
+3. Use native persistent instructions or an approved startup mechanism for applicable effective governance. Verify access and revision in a new invocation. Enforce tool permissions and approval gates separately.
+4. Provide authorized read/write access to a canonical external work record and scoped knowledge resources. If unavailable, document limitations.
+5. Register selected skills and routines using supported discovery and scheduling. Do not automatically install everything.
+6. Complete the [bootstrap receipt](../../resources/templates/bootstrap-receipt.md) and applicable [conformance scenarios](../../conventions/conformance.md). Record untested capabilities rather than claiming success.
+
+If communication channels impose message limits, use a scoped pointer to the complete authorized request or numbered parts; wait for the complete handoff before acting. Verify actual limits. Distinguish platform constraints from local policy and observed behavior.
+
+For existing workspaces use the migration section of [SETUP.md](../../SETUP.md). Do not overwrite existing governance or credentials.

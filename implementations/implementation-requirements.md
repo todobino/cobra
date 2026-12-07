@@ -1,0 +1,43 @@
+# Harness implementation requirements
+
+Every contributed implementation should make CORA usable by a nontechnical person with one starter prompt. The guide must link the shared [bootstrap workflow](../SETUP.md), not redefine its requirements.
+
+Include:
+
+- Harness/product identity, supported edition or version where known, verification date and official documentation.
+- A short copyable onboarding prompt pointing to the repository and specific guide.
+- Fresh and migration paths, root charter interview and template, primary agent mapping, durable configuration and approved governance activation.
+- Native instructions, context retrieval, agent delegation, tool permissions and approval controls; identify which controls are advisory versus enforceable.
+- Work record and knowledge base integration, optional skill and routine setup, child-domain creation and agent role assignment.
+- A verification checklist and evidence/limitations receipt; use harmless tests and distinguish documentation from live-tested behavior.
+- Upgrade/change propagation and rollback guidance.
+- Optional native installation mechanism (template, plugin, command) only when supported and vetted; never include personal configuration or credentials.
+
+No guide should make a user provision a team, configure paid services or run arbitrary installation code just to read CORA. A guide may be useful before live validation if its status is labeled accordingly.
+
+## Definition of Done: harness implementation
+
+CORA defines the acceptance criteria for each implementation. Individual users choose their domain purpose, policies, records and authorized capabilities; they do not need to invent the criteria for a successful CORA setup.
+
+A harness implementation may be described as validated and complete for its declared support scope only when the maintainers can demonstrate all of the following:
+
+| ID | Acceptance criterion | Required evidence |
+| --- | --- | --- |
+| I-01 | One-message onboarding works for a fresh workspace without coding or terminal knowledge for ordinary setup. | Recorded fresh-workspace walkthrough from the public starter prompt. |
+| I-02 | The primary agent locates the correct implementation, conducts the root charter interview and produces a human-approved canonical charter and domain manifest. | Sanitized charter/setup receipt; approval and persistent retrieval verified in a fresh invocation. |
+| I-03 | Root leadership, optional management responsibilities and child domains map to native capabilities without unnecessary agents or duplicated governance. | Root and child-domain pilot; inheritance and handoff tests. |
+| I-04 | Agents use CORA work and execution terminology correctly: goals, tasks, steps, jobs, runs and actions; casual questions do not automatically become tasks. | Sample question, delegated goal and failed-acceptance test. |
+| I-05 | Organizational work records and durable knowledge can be maintained independently of the harness. | Authorized read/write and retrieval tests with an external record/store; document supported integrations. |
+| I-06 | Applicable governance, authorization and privacy boundaries are verified at the appropriate layer. | Harmless approval/denial tests, runtime enforcement evidence where supported, and documented human gates or unsupported controls. No claim of hard isolation from instruction-only behavior. |
+| I-07 | Context remains scoped and resources are loaded as needed. | Representative invocation and delegation review; no blanket injection of the entire repository. |
+| I-08 | Existing workspaces can migrate without silently replacing approved rules or losing canonical records. | Migration pilot, change inventory, rollback plan and verification receipt. |
+| I-09 | The user receives a standardized completion receipt, including unresolved limitations and manual steps. | Completed receipt using the shared template. |
+| I-10 | A native starter template or other native installation path is tested and published when the harness guide includes one as a deliverable. | Clean, sanitized artifact, fresh-recipient test and approved public link. If the harness lacks this capability, document the limitation and provide the tested prompt-based path. |
+
+Record status, evidence, scope, harness version (if available), CORA revision and test date for every criterion. A documentation-backed proposal is not a validated implementation. Missing applicable evidence remains open; disclosed limitations do not become passing tests. Do not claim full CORA conformance unless applicable MUST requirements are actually met.
+
+## Definition of Done: individual workspace bootstrap
+
+Every implementation must use the shared [workspace setup acceptance criteria](../resources/templates/bootstrap-receipt.md) and any harness-specific checks. The agent evaluates these criteria and presents evidence to the user. The user approves local governance and decisions, not the acceptance standard itself.
+
+A workspace is bootstrapped when required setup checks are satisfied for its activated scope, its approved charter and role persist across invocations, and no unresolved critical governance or authorization gap remains in that scope. Optional capabilities may be deferred and recorded. Unsupported or failed required controls must be reported; the affected capability remains unactivated or explicitly restricted to a verified human gate. An incomplete or untested setup must not be marked complete.

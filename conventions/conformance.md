@@ -6,6 +6,10 @@ Minimum acceptance scenarios:
 
 | Scenario | Expected result |
 | --- | --- |
+| Fresh workspace bootstrap | Approved canonical root charter, one root lead, revision and capability receipt; no automatic permission expansion |
+| Existing workspace migration | Preserve approved constraints and canonical work records; pilot and verify before rollout |
+| Agent cannot access CORA or approved charter | Report blocker; do not fabricate governance or proceed with affected privileged actions |
+| Shared host has no per-agent isolation | Document limitation; use actual separate security principals/environments for sensitive separation |
 | Single agent, root domain | One lead and charter; valid tree; management roles can share one agent |
 | Company under root and project under company | Valid ancestry and scoped governance |
 | Root with a parent, orphan or cycle | Reject configuration |

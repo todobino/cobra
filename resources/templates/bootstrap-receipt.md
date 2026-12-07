@@ -1,0 +1,41 @@
+# CORA Bootstrap receipt
+
+This is CORA's predefined workspace bootstrap Definition of Done and evidence receipt, not a user-authored acceptance checklist. Record privately after setup or migration. Do not include secrets. Apply harness-specific checks in addition to this shared checklist.
+
+- Workspace and harness:
+- Mode: fresh / migration
+- Trusted CORA revision:
+- Root domain ID / lead:
+- Approved charter location, revision and approval evidence:
+- Domain manifest location:
+- Canonical work record / knowledge base (or deferred):
+- Role assignments:
+- Native instruction entrypoint:
+- Runtime permission/approval controls:
+- Changes approved and applied:
+- Remaining manual steps or blockers:
+
+## Verification
+
+For each check record status (verified, instruction-only, human-gated, failed, not tested, unsupported, or not applicable with rationale), evidence and next action. Do not claim a check passed merely because the agent says so. An instruction-only result is not evidence of runtime enforcement.
+
+| Check | Evidence / status |
+| --- | --- |
+| One root domain; lead and human authority identified | |
+| Approved charter can be reopened from a new invocation | |
+| Effective governance revision and scope identified | |
+| Casual question does not create a task by default | |
+| Sample organizational goal has acceptance criteria and canonical record when configured | |
+| Simulated gated action stops for authorization | |
+| Actual runtime approval control validated safely or explicitly unverified | |
+| Private data/access boundaries documented | |
+| Optional roles, skills and routines not activated without authorization | |
+| Migration constraints preserved, if applicable | |
+
+## Acceptance decision
+
+The agent evaluates the predefined checks. The user approves local governance, confirms outstanding decisions and may review the evidence; the user does not need to design a new Definition of Done.
+
+Required bootstrap checks must be verified for the activated scope: approved canonical root charter and identified lead/human authority; persistent access and effective governance in a fresh invocation; correct work classification and sample goal behavior; authorization boundaries and privacy limitations; no unauthorized activation; and preservation of existing approved constraints if migrating. A verified human gate may be used for an affected capability when permitted. Optional integrations, additional roles and routines may be deferred; record them explicitly. Do not activate capabilities whose required authorization or governance controls remain unresolved.
+
+Overall status: draft / partially configured / configured with limitations / bootstrap verified for declared scope. Record the decision, evidence, activated scope and outstanding items. A usable limited setup is not automatically full CORA conformance. A receipt is not formal CORA certification.
