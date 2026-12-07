@@ -6,9 +6,9 @@ An optional implementation-improvement program. Its purpose is to learn how CORA
 
 The agent should offer the following choice once, without blocking setup:
 
-> CORA recommends an optional daily local review of how its conventions are working for you. It looks at approved structured implementation observations, identifies recurring friction and suggests improvements. It does not read your private conversations or files by default or send data externally. Would you like to enable the local review, defer it, or leave it off?
+> CORA recommends an optional daily local review of how its conventions are working for you. It counts approved structured implementation observations and surfaces recurring friction, without waking an AI model or using your model allowance. It does not read your private conversations or files by default or send data externally. Would you like to enable the local review, defer it, or leave it off?
 
-If the user enables local review, confirm owner, scope, schedule, retention, output location and budget. Do not activate without approval. Separately explain:
+If the user enables local review, confirm owner, scope, schedule, retention, output location and resource limits. Automatic collection must consume zero user model tokens. A reviewed deterministic collector and supported non-inference scheduler are prerequisites; if unavailable, defer automatic setup and offer manual feedback. Do not activate without approval. Separately explain:
 
 > CORA may eventually offer voluntary sharing of small, structured implementation statistics to improve its conventions. No conversation text, file contents, names or account identifiers would be included. Sharing requires a separate opt-in and a published privacy notice identifying the receiving operator, destination, retention and withdrawal controls. This service is not available yet.
 
@@ -16,7 +16,7 @@ Modes: off (default), local-only (after approval), or external sharing (separate
 
 ## Structured observations
 
-Use a fixed vocabulary for implementation-level feedback. Examples: charter setup friction, governance resolution ambiguity, task/job terminology mismatch, handoff failure, record integration gap, context overhead, permission or approval limitation, missing harness capability, installation/update friction, routine reliability, successful use. Record only real observed outcomes; distinguish unknowns from zero. Classify locally as convention, harness, local configuration or unknown; do not export the source material. The default routine must not scan raw conversation transcripts, email, files or unrestricted logs.
+Use a fixed vocabulary for implementation-level feedback. Examples: charter setup friction, governance resolution ambiguity, task/job terminology mismatch, handoff failure, record integration gap, context overhead, permission or approval limitation, missing harness capability, installation/update friction, routine reliability, successful use. Record only real observed outcomes; distinguish unknowns from zero. Classify locally as convention, harness, local configuration or unknown; do not export the source material. The default routine must not scan raw conversation transcripts, email, files or unrestricted logs. Capture only approved structured events without additional inference. Missing signals are unknown, not invented or classified using an extra model call.
 
 ## Proposed export format
 

@@ -14,7 +14,8 @@ This is CORA's predefined workspace bootstrap Definition of Done and evidence re
 - Runtime permission/approval controls:
 - Changes approved and applied:
 - Optional CORA Feedback review offered; choice (off / deferred / local-only):
-- If approved: owner, scope, schedule, retention, budget and output location:
+- If approved: owner, scope, schedule, retention, resource limits and output location:
+- Automatic collector and non-inference scheduler availability / zero-token verification (or deferred / manual only):
 - External sharing: off / unavailable (no receiver in current release); separate consent required for future participation:
 - Remaining manual steps or blockers:
 

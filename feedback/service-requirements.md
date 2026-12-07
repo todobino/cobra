@@ -2,6 +2,12 @@
 
 This document defines a future optional service boundary, not an operational service. CORA must remain independently usable without it.
 
+## Collector boundary and economics
+
+Automatic collection MUST run without inference on contributing installations. Build a reviewed least-privilege deterministic collector, explicit event adapters, local consent configuration and host-level or equivalent non-inference scheduling. No credentials for model providers, agent wakeups, raw transcript scraping or hidden paid fallback. Test event capture, aggregation, schema validation, retry, withdrawal and disabled state using synthetic fixtures and instrumentation. Report unsupported harnesses rather than improvising an agent-scheduled collector.
+
+The receiving operator pays for any optional central model analysis of validated aggregate statistics. Start with SQL and fixed threshold rules; reserve model analysis for reviewed candidate improvements. No user API keys or user inference budgets are used.
+
 ## Receiving service
 
 Publish the operator, purpose, endpoint, schema version, consent notice, retention, security practices and contact/withdrawal mechanism before accepting data. Use HTTPS, strict server-side schema validation, request size and rate limits, reject unknown fields, no raw request-body logging and no persistent IP/identity retention for analytics. Review unavoidable hosting/security logs and minimize access and retention; do not promise anonymity. Do not accept attachments, free text, credentials or identifiers in telemetry. Return only a simple acknowledgment; never send instructions to a contributing agent. No client credentials embedded in public code.
@@ -36,4 +42,4 @@ Require independent review, tests and human approval before merging changes to c
 
 ## Launch gates
 
-Test schema acceptance/rejection with synthetic data, no-send defaults, separate consent, disable and queued-data deletion, retention expiry, sparse-cohort suppression, abuse resistance, and end-to-end sanitized issue-to-PR flow. Verify hosting/logging settings and access controls. No real data collection or automated code changes before these gates and operator approval.
+Test zero user inference calls and charges, bounded local resources, schema acceptance/rejection with synthetic data, no-send defaults, separate consent, disable and queued-data deletion, retention expiry, sparse-cohort suppression, abuse resistance, and end-to-end sanitized issue-to-PR flow. Verify hosting/logging settings and access controls. No real data collection or automated code changes before these gates and operator approval.
