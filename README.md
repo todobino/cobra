@@ -8,12 +8,27 @@ Open, harness-independent conventions for agentic systems.
 
 CORA is a practical reference for people and agents organizing work across different models, harnesses and tools. It defines a common vocabulary, a governance architecture and operating practices without requiring a particular vendor, model, task tracker or software stack.
 
+## Get started with one message
+
+Open your primary agent (or the agent you want to lead your workspace) and paste:
+
+> Help me adopt CORA (https://github.com/todobino/cora). Read README.md and SETUP.md, identify my harness, and follow its implementation in implementations/README.md. Guide me through creating my root domain and charter. Ask me for missing decisions, propose changes for approval, and verify what was actually configured. Do not create extra agents, enable automations or expand permissions without authorization.
+
+You do not need a GitHub account just to read the public conventions. If the agent cannot access GitHub, provide the relevant files directly. Existing workspaces should use migration mode rather than overwrite their rules.
+
+| Implementation | Start |
+| --- | --- |
+| Grok Bot | [Guided setup and Grok Bot-specific prompt](implementations/harnesses/grokbot/README.md) |
+| Any other harness | [Generic guided setup and prompt](implementations/harnesses/generic.md) |
+
+The agent guides the setup. You approve your charter and any changes to permissions, agents or automations.
+
 ## Start here
 
 | Reference | Purpose |
 | --- | --- |
 | [Concepts](CONCEPTS.md) | Canonical vocabulary |
-| [Setup](SETUP.md) | Adopt CORA in a workspace |
+| [Setup](SETUP.md) | Guided bootstrap and migration |
 | [Architecture](conventions/architecture.md) | Workspaces, recursive domains and agent roles |
 | [Governance](conventions/governance.md) | Charters, policies, authority and inheritance |
 | [Context and resources](conventions/context.md) | Effective governance, knowledge and on-demand resources |

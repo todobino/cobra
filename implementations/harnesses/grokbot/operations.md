@@ -1,0 +1,30 @@
+# Grok Bot operating model
+
+## Domains and agents
+
+A domain is a recursive organizational and governance object, not a native Bot, chat or sidebar section. The primary Bot leads the root. For a new domain, follow [domain creation](../../../resources/templates/domain-creation.md). Record the authorized parent, lead and charter. A company, project or team can be a domain when separate governance is useful.
+
+Each specialist receives a minimal assignment: role, active domain, approved governance reference, available authorized resources, work record and escalation route. Do not create specialists merely because a skill exists. A persistent Bot is appropriate for ongoing responsibility; temporary delegated execution is useful for discrete work.
+
+## Goal-oriented interaction
+
+The human gives the Domain Lead a goal and Definition of Done. The lead confirms scope, plans tasks, assigns owners and coordinates work. Specialists execute jobs and actions. Use [goal template](../../../resources/templates/goal.md) and the [work convention](../../../conventions/work.md).
+
+- A casual question may require jobs but no organizational task.
+- A task belongs in the canonical work record; steps belong to its plan.
+- Jobs, runs, actions and tool calls are execution evidence, not additional task commitments by default.
+- A goal stays incomplete if its Definition of Done fails even after every planned task is accepted.
+
+For Bot handoffs, provide goal/task ID, scope, constraints, acceptance criteria, relevant resources and escalation path. When the channel cannot fit the full request, point to a scoped durable note or use numbered parts and wait for all parts. Never truncate constraints silently.
+
+## Skills, routines and knowledge
+
+Use [recommended skills](../../../skills/README.md) only where relevant, and use native skill mechanisms available in the account. Inspect any third-party skill before installation. Do not assume that a directory copied to the shared computer is automatically registered or discovered.
+
+Choose useful [routines](../../../routines/README.md) after the user approves owner, schedule/trigger, time zone, inputs, outputs, budget and approval boundaries. Initially propose work/blocker review, workspace health/efficiency review and knowledge maintenance. Test with native routine test controls where available and confirm saved schedule and behavior. Do not schedule duplicate reviews or authorize sensitive actions through a routine.
+
+Prefer canonical external knowledge and work stores. Keep shared-host data and credentials within the trust boundary of every Bot able to reach them. Never use native memory as the sole authoritative source for changing facts or approved governance.
+
+## Updating CORA
+
+Record the adopted revision and review later changes. The Workspace Manager may propose upgrades and identify drift; the accountable human approves governance or authority changes. Do not periodically inject the entire repository into all Bots. Preserve approved local rules and verify affected instructions, resources, controls and routines after updates.

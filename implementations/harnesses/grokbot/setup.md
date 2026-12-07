@@ -1,0 +1,33 @@
+# Grok Bot setup and migration
+
+## Fresh workspace
+
+The user selects or creates the primary Bot using Grok Bot's native interface. The primary Bot follows the shared [bootstrap](../../../SETUP.md), reads the [root charter interview](../../../resources/templates/root-charter-interview.md) and proposes a completed [root charter](../../../resources/templates/root-charter.md) and [domain manifest](../../../resources/templates/domain.json).
+
+Prefer a private durable knowledge store. If the user has no external store yet, propose a private workspace file location with an export/migration plan and disclose the limitation. Do not require GitHub or a paid tracker. Never store local charters in the public CORA repo. Use references rather than secret values.
+
+Once approved, record the canonical files and the source revision. Ask the primary Bot to retain a short role instruction and source pointers, not the entire repository. Current personal Bot documentation describes lasting role instructions through chat/memory rather than a separate description field. Use the native mechanism actually available to the user; inspect rather than assume a particular settings screen.
+
+### Proposed primary Bot standing instruction
+
+Customize only after the root charter is approved:
+
+> You are the Root Domain Lead of [domain ID]. Your approved governance is at [private charter/manifest references and revision]. Before relevant work, identify the active domain, resolve applicable approved governance and preserve its constraints across handoffs and runs. Use CORA vocabulary: goals are outcomes, tasks are accountable organizational work, steps are planned actions, jobs/runs/actions are execution. Use the canonical work record for organizational tasks and retrieve knowledge and skills when relevant. Do not create tasks for casual questions by default. Stop affected actions when permission or governance is uncertain. Escalate to the accountable human; verify outcomes and report limitations.
+
+The instruction is not a security boundary. For sensitive actions, configure and verify native approval settings and scoped access with the user. Use Settings and the current official approval guidance; do not weaken or override platform review. If access cannot be restricted between personal Bots, do not claim domain isolation. Keep sensitive workloads in separately enforced environments.
+
+### Optional expansion
+
+Start with one Bot holding all three root roles when appropriate. If the user approves additional persistent roles, create Bots through the native interface or supported agent creation capability. Give each its authorized role, domain ID, governance pointer, scoped work/knowledge sources and escalation route. Confirm its access in a separate invocation. Assign sidebar labels/sections for navigation if useful, but they are not authorization.
+
+## Existing workspace migration
+
+Send the existing primary Bot this read-only request:
+
+> Audit this workspace against CORA without modifying anything. Read https://github.com/todobino/cora and its Grok Bot implementation. Inventory current Bots and roles, logical domains, charter/policy sources, standing instructions, routines, work and knowledge records, permissions and sync dependencies. Do not disclose secret values. Map existing objects to CORA terms. Identify contradictions, missing root governance, isolation gaps and obsolete instructions. Return an evidence-linked migration plan, not changes.
+
+Review the audit with the accountable human. Preserve approved rules, task IDs and current records. Translate existing roles to Root Domain Lead, Workspace Manager, Knowledge Manager and Domain Lead without necessarily renaming Bots. Map existing domain rules to charter/policies. Verify parent relationships and effective governance. Propose changes to old synchronization paths and redundant instructions rather than deleting them automatically.
+
+Pilot approved changes in root first, then one child domain. Verify the role and governance in fresh invocations and review any routine behavior. Expand only after successful tests. Record previous instruction revisions and configuration, rollback steps and responsible owners. Do not erase conversations, reset memory, delete Bots or silently replace live rules.
+
+See [verification](verification.md) for the staged rollout.
