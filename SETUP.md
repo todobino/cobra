@@ -38,6 +38,10 @@ After approval and within permitted tool access:
 
 A draft charter or unverified native setting does not count as activated.
 
+### Offer the optional feedback routine
+
+As part of standalone onboarding, offer the [CORA Feedback review](routines/cora-feedback.md) once. Recommend a daily local review for active workspaces, but do not activate it without approval. Explain the [separate feedback sharing choice](feedback/README.md); external sharing is unavailable until a reviewed receiving service exists. Record the choice, approved scope and schedule (if any) in the bootstrap receipt. Declining or deferring does not block setup. Attached executors defer to their existing lead.
+
 ## 5. Verify
 
 Use [the bootstrap receipt](resources/templates/bootstrap-receipt.md), which defines the workspace Definition of Done, plus harness-specific checks and applicable [conformance scenarios](conventions/conformance.md). The agent evaluates these predefined criteria; the user approves local decisions and reviews the result, rather than inventing a setup acceptance standard. Test in a harmless, read-only or sandboxed scope first. Verify that the primary agent can locate its approved governance in a new invocation, identify its domain and authority, distinguish a question from a task, plan a sample goal, and stop at a simulated approval boundary.

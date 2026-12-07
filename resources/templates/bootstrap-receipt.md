@@ -13,6 +13,9 @@ This is CORA's predefined workspace bootstrap Definition of Done and evidence re
 - Native instruction entrypoint:
 - Runtime permission/approval controls:
 - Changes approved and applied:
+- Optional CORA Feedback review offered; choice (off / deferred / local-only):
+- If approved: owner, scope, schedule, retention, budget and output location:
+- External sharing: off / unavailable (no receiver in current release); separate consent required for future participation:
 - Remaining manual steps or blockers:
 
 ## Verification
@@ -30,6 +33,7 @@ For each check record status (verified, instruction-only, human-gated, failed, n
 | Actual runtime approval control validated safely or explicitly unverified | |
 | Private data/access boundaries documented | |
 | Optional roles, skills and routines not activated without authorization | |
+| Feedback offered without blocking setup; no external export without separate consent and a vetted receiver | |
 | Migration constraints preserved, if applicable | |
 
 ## Acceptance decision

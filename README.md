@@ -8,7 +8,19 @@ Open, harness-independent conventions for agentic systems.
 
 CORA is a practical reference for people and agents organizing work across different models, harnesses and tools. It defines a common vocabulary, a governance architecture and operating practices without requiring a particular vendor, model, task tracker or software stack.
 
-## Get started with one message
+## Get started
+
+Use the [installation guide](INSTALL.md) to choose prompt-only onboarding, a portable skill or a local reference checkout.
+
+For compatible Agent Skills harnesses, install the bootstrap skill:
+
+```sh
+npx skills add todobino/cora --skill cora-bootstrap
+```
+
+Then ask your agent to use the cora-bootstrap skill. This installs an onboarding reference, not a runtime or permissions. It does not enable CORA feedback. Review the [installer requirements and limitations](INSTALL.md).
+
+### Get started with one message
 
 Open your primary agent (or the agent you want to lead your workspace) and paste:
 
@@ -137,6 +149,10 @@ flowchart TD
 CORA provides shared conventions and implementation guidance. The user's approved local charter and policies govern actual operation; resources support execution without becoming permanent context.
 
 CORA is a living reference, not a runtime, formal standards body or certification program. Applying instructions alone does not enforce access controls. Implementers must accurately describe the controls they support.
+
+## Help improve CORA
+
+During setup, your agent can offer an optional [daily local feedback review](routines/cora-feedback.md). Participation is voluntary and off by default. External sharing requires separate explicit consent and a reviewed receiving service; no receiver or automatic uploader is currently available. See [CORA Feedback](feedback/README.md) for the proposed privacy-conscious reporting format.
 
 ## Related work
 

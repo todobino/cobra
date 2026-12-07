@@ -6,6 +6,7 @@ A routine is a recurring or event-triggered workflow. These recommendations desc
 | --- | --- | --- |
 | [Domain work and coordination](domain-coordination.md) | Each Domain Lead, including root | Follow through on work, handoffs, blockers and commitments |
 | [Workspace health and improvement](workspace-management.md) | Workspace Manager | Governance compliance, logs, agent health, reliability and efficiency |
+| [CORA Feedback review](cora-feedback.md) | Workspace Manager or combined Root Domain Lead | Optional local review of adoption friction and improvement opportunities; offered during bootstrap, off until approved |
 | [Knowledge maintenance](knowledge-management.md) | Knowledge Manager or domain knowledge owner | Keep durable information discoverable, current and trustworthy |
 
 Frequency is local policy. Daily or weekly may be reasonable for active teams; smaller deployments may use less frequent or event-driven reviews. Use deterministic checks first, invoke models for judgment and report meaningful findings instead of repeating unchanged information.

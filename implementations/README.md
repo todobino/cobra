@@ -20,3 +20,5 @@ CORA maps shared conventions to the native capabilities of each platform. Choose
 Use [CORA Bootstrap](../SETUP.md) for a standalone workspace; attach an execution worker using the [assignment packet](../resources/templates/execution-assignment.md) and [receipt](../resources/templates/execution-receipt.md). No guide grants authority or bypasses native permission controls.
 
 All implementations follow the [shared requirements and Definition of Done](implementation-requirements.md) and [profile acceptance criteria](profiles.md). See the [validation roadmap](roadmap.md). Status must distinguish documentation from observed and live-tested behavior. No vendor or paid service is required by CORA.
+
+For supported harnesses the [portable bootstrap skill](../INSTALL.md) is an alternative entry point. All standalone guides inherit the optional [feedback offer](../routines/cora-feedback.md) in the shared setup; no harness enables collection or sharing merely by adopting CORA.

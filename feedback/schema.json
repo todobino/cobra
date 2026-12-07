@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CORA aggregate feedback v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "harness_family",
+    "profile",
+    "release_channel",
+    "observations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "harness_family": {
+      "enum": [
+        "grokbot",
+        "openclaw",
+        "hermes",
+        "buzz",
+        "deepseek",
+        "goose",
+        "claude-code",
+        "codex",
+        "antigravity",
+        "chatgpt-work",
+        "personal",
+        "other",
+        "unknown"
+      ]
+    },
+    "profile": {
+      "enum": [
+        "organizational",
+        "execution",
+        "personal",
+        "unknown"
+      ]
+    },
+    "release_channel": {
+      "enum": [
+        "stable",
+        "preview",
+        "development",
+        "unknown"
+      ]
+    },
+    "observations": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 12,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "category",
+          "outcome",
+          "suspected_cause",
+          "count_bucket"
+        ],
+        "properties": {
+          "category": {
+            "enum": [
+              "charter_setup",
+              "governance_resolution",
+              "work_terminology",
+              "handoff",
+              "record_integration",
+              "context_overhead",
+              "permission_approval",
+              "harness_capability",
+              "install_update",
+              "routine_reliability",
+              "other"
+            ]
+          },
+          "outcome": {
+            "enum": [
+              "worked",
+              "friction",
+              "blocked",
+              "unknown"
+            ]
+          },
+          "suspected_cause": {
+            "enum": [
+              "convention",
+              "harness",
+              "local_configuration",
+              "unknown"
+            ]
+          },
+          "count_bucket": {
+            "enum": [
+              "1",
+              "2-5",
+              "6-20",
+              "21+"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
