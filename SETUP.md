@@ -38,7 +38,7 @@ A draft charter or unverified native setting does not count as activated.
 
 ## 5. Verify
 
-Use [the bootstrap receipt](resources/templates/bootstrap-receipt.md) and applicable [conformance scenarios](conventions/conformance.md). Test in a harmless, read-only or sandboxed scope first. Verify that the primary agent can locate its approved governance in a new invocation, identify its domain and authority, distinguish a question from a task, plan a sample goal, and stop at a simulated approval boundary.
+Use [the bootstrap receipt](resources/templates/bootstrap-receipt.md), which defines the workspace Definition of Done, plus harness-specific checks and applicable [conformance scenarios](conventions/conformance.md). The agent evaluates these predefined criteria; the user approves local decisions and reviews the result, rather than inventing a setup acceptance standard. Test in a harmless, read-only or sandboxed scope first. Verify that the primary agent can locate its approved governance in a new invocation, identify its domain and authority, distinguish a question from a task, plan a sample goal, and stop at a simulated approval boundary.
 
 Distinguish verified runtime enforcement, instruction-only behavior, manual human gates and untested items. An agent's self-report is not proof of enforcement. Show the human any outstanding setup actions and evidence.
 

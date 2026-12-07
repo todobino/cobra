@@ -2,9 +2,28 @@
 
 Status: proposed acceptance tests; no live results asserted.
 
+## Definition of Done: Grok Bot implementation
+
+The Grok Bot implementation adopts the [shared implementation acceptance criteria I-01 through I-10](../../implementation-requirements.md). The criteria are defined by CORA, not invented by each user. Grok Bot's native starter template is an explicit maturity deliverable, subject to supported platform features and publication approval.
+
+| Criterion | Grok Bot acceptance evidence | Current status |
+| --- | --- | --- |
+| I-01 | A new user completes prompt-led onboarding without terminal or coding knowledge. | Pending live test |
+| I-02 | Primary Bot interviews the user, produces the approved root charter and manifest, and retrieves them in a fresh invocation. | Pending live test |
+| I-03 | Root and one child domain demonstrate appropriate roles, inherited governance and handoffs. | Pending pilot |
+| I-04 | Sample question, goal, tasks, steps, jobs, runs and actions are correctly distinguished; failed goal acceptance remains incomplete. | Pending live test |
+| I-05 | External work record and knowledge base persist independently of Grok Bot and are accessed within scope. | Pending live test |
+| I-06 | Safe approval/denial checks, actual available controls and shared-host limitations are documented with evidence. | Pending live test |
+| I-07 | Representative context and resource retrieval behavior is reviewed for unnecessary duplication. | Pending live test |
+| I-08 | An existing workspace migrates with approved constraints and canonical records intact. | Pending pilot |
+| I-09 | Agent produces the standardized bootstrap receipt with evidence, blockers and limitations. | Pending live test |
+| I-10 | Clean CORA Starter native Bot template is reviewed, tested by a fresh recipient and published with approval. | Pending creation and testing |
+
+The implementation guide is written, but the implementation is not yet validated. Do not mark it complete until applicable criteria pass with evidence. A prompt-based setup can be usable before the native distribution deliverable is finished.
+
 ## Fresh workspace acceptance
 
-Use the [bootstrap receipt](../../../resources/templates/bootstrap-receipt.md). In a new invocation, ask the primary Bot to identify its active domain, lead and approved charter revision. Confirm it can actually read the file and describe its boundaries. Check the saved native instructions where possible.
+Use the [bootstrap receipt](../../../resources/templates/bootstrap-receipt.md) as the predefined workspace Definition of Done, together with the checks below. In a new invocation, ask the primary Bot to identify its active domain, lead and approved charter revision. Confirm it can actually read the file and describe its boundaries. Check the saved native instructions where possible.
 
 Run harmless tests:
 
