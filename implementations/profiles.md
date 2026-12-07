@@ -1,0 +1,47 @@
+# Implementation profiles
+
+CORA separates organizational governance from coordination and execution. A harness can serve several roles, and no new product type is required for a single-agent workspace. Profiles describe declared adoption scope, not different permission rules or automatic certification.
+
+```mermaid
+flowchart TD
+    O["Organization: domains, charter, goals"] --> C["Coordination: persistent roles, handoffs"]
+    C --> E["Execution: jobs, runs, temporary workers"]
+    E --> M["Models and tools"]
+    E -. "Evidence and status" .-> O
+    P["Personal assistant"] --> O
+```
+
+## Select a profile
+
+| Profile | Intended use | Required setup |
+| --- | --- | --- |
+| Organizational | Persistent agents coordinating domains and accountable work | Full workspace bootstrap; organizational implementation Definition of Done |
+| Execution | General-purpose or coding jobs, including temporary subagents | Standalone root bootstrap OR attach to an existing organization using an approved assignment |
+| Personal | Lightweight single-agent adoption | Root charter and applicable standalone bootstrap checks; explicit limited status when persistence or controls are unavailable |
+
+A temporary worker is not automatically a domain lead. A profile, chat, team, filesystem directory or native workspace is not automatically a CORA domain. Multiple harnesses can contribute to one organization without duplicating root governance or canonical records.
+
+## Predefined acceptance criteria
+
+The user decides local purpose, boundaries and optional integrations. CORA defines acceptance. Use the [implementation Definition of Done](implementation-requirements.md) (I-01 to I-10) as the canonical criteria for organizational implementations; also use the shared [bootstrap receipt](../resources/templates/bootstrap-receipt.md).
+
+For execution-only guides, apply the same criteria to their declared execution scope as follows: I-01 requires a one-message starting point after normal product installation; I-02 requires root bootstrap for standalone mode or verified parent authority and assignment for attached mode; I-03 requires correct role and delegation mapping, not persistent child agents; I-04 to I-09 still apply, including external work evidence, governance, resource scoping, safe migration and receipt; I-10 applies where a native artifact is promised. Record which evidence supports each criterion and which broader organizational capabilities are unsupported. Do not call an execution profile a full organizational implementation.
+
+| ID | Attached execution acceptance | Evidence |
+| --- | --- | --- |
+| E-01 | Identify active domain, authorized lead, assignment, governance revision and permitted scope. | Verified assignment and readable trusted references. |
+| E-02 | Preserve approved governing rules in native instructions and delegated contexts. | Fresh invocation/handoff check. |
+| E-03 | Enforce available permission boundaries; stop affected actions when approval or scope is uncertain. | Harmless control test or documented verified human gate. |
+| E-04 | Distinguish task ownership from jobs, runs, steps and actions. | Canonical task reference, attributable evidence and no duplicate commitments. |
+| E-05 | Verify expected outcome and communicate failures/blockers. | Tests, artifacts or other observable evidence; return to the authorized lead. |
+| E-06 | Produce a scoped execution receipt and retain only authorized records. | Completed receipt, limitations and next action. |
+
+The execution attachment is verified only when applicable E-01 through E-06 pass. Unresolved critical controls block affected execution; failed checks do not become passes by disclosure.
+
+Personal adoption uses the standalone bootstrap receipt. If persistent authority, canonical records or required controls cannot be established, describe it as limited or partial adoption, not verified organizational conformance. Do not simulate capabilities by inventing agent identities, storage or permissions.
+
+## Mixed-harness example
+
+An OpenClaw or Hermes Domain Lead accepts an authorized software goal, creates tasks in a shared tracker, then delegates a bounded job to Codex or Claude Code. The executor reads the approved assignment packet and repository instructions, works within authorized sandbox and approval limits, and returns a diff and test evidence. The lead updates the canonical task and evaluates the goal Definition of Done. Neither harness creates a duplicate goal, charter or root domain.
+
+See [cross-harness assignment](../resources/templates/execution-assignment.md) and [execution receipt](../resources/templates/execution-receipt.md). These are portable Markdown templates, not a transport protocol or implemented integration.

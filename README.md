@@ -12,14 +12,26 @@ CORA is a practical reference for people and agents organizing work across diffe
 
 Open your primary agent (or the agent you want to lead your workspace) and paste:
 
-> Help me adopt CORA (https://github.com/todobino/cora). Read README.md and SETUP.md, identify my harness, and follow its implementation in implementations/README.md. Guide me through creating my root domain and charter. Ask me for missing decisions, propose changes for approval, and verify what was actually configured. Do not create extra agents, enable automations or expand permissions without authorization.
+> Help me adopt CORA (https://github.com/todobino/cora). Read README.md and SETUP.md, identify my harness, and follow its implementation in implementations/README.md. Determine whether I am establishing a root domain or attaching an executor to an existing organization, then guide me through the applicable setup. Ask me for missing decisions, propose changes for approval, and verify what was actually configured. Do not create extra agents, enable automations or expand permissions without authorization.
 
 You do not need a GitHub account just to read the public conventions. If the agent cannot access GitHub, provide the relevant files directly. Existing workspaces should use migration mode rather than overwrite their rules.
 
-| Implementation | Start |
-| --- | --- |
-| Grok Bot | [Guided setup and Grok Bot-specific prompt](implementations/harnesses/grokbot/README.md) |
-| Any other harness | [Generic guided setup and prompt](implementations/harnesses/generic.md) |
+| Platform | Adoption profile | Guide |
+| --- | --- | --- |
+| Grok Bot | Organizational | [Start](implementations/harnesses/grokbot/README.md) |
+| OpenClaw | Organizational | [Start](implementations/harnesses/openclaw/README.md) |
+| Hermes Agent | Organizational | [Start](implementations/harnesses/hermes/README.md) |
+| Buzz | Organizational / coordination | [Start](implementations/harnesses/buzz/README.md) |
+| DeepSeek Harness | Execution; organizational candidate | [Start](implementations/harnesses/deepseek/README.md) |
+| Goose | Execution | [Start](implementations/harnesses/goose/README.md) |
+| Claude Code | Execution | [Start](implementations/harnesses/claude-code/README.md) |
+| Codex | Execution | [Start](implementations/harnesses/codex/README.md) |
+| Google Antigravity | Execution | [Start](implementations/harnesses/antigravity/README.md) |
+| ChatGPT Work | Execution | [Start](implementations/harnesses/chatgpt-work/README.md) |
+| Personal agents | Lightweight | [Start](implementations/harnesses/personal-agents/README.md) |
+| Other harness | Select after discovery | [Start](implementations/harnesses/generic.md) |
+
+These guides are documentation-backed proposals or illustrative mappings, not live-validated support. See [profiles and acceptance criteria](implementations/profiles.md), the [implementation directory](implementations/README.md) and [roadmap](implementations/roadmap.md). An execution worker can attach to an existing CORA domain without creating its own root.
 
 The agent guides the setup. You approve your charter and any changes to permissions, agents or automations.
 

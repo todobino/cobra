@@ -1,6 +1,6 @@
 # Harness implementation requirements
 
-Every contributed implementation should make CORA usable by a nontechnical person with one starter prompt. The guide must link the shared [bootstrap workflow](../SETUP.md), not redefine its requirements.
+Every contributed implementation should make CORA usable by a nontechnical person with one starter prompt after normal product installation. Declare the [implementation profile](profiles.md) and applicable scope; ordinary bootstrap should not require coding even when a product itself requires technical installation. The guide must link the shared [bootstrap workflow](../SETUP.md), not redefine its requirements.
 
 Include:
 
@@ -19,7 +19,7 @@ No guide should make a user provision a team, configure paid services or run arb
 
 CORA defines the acceptance criteria for each implementation. Individual users choose their domain purpose, policies, records and authorized capabilities; they do not need to invent the criteria for a successful CORA setup.
 
-A harness implementation may be described as validated and complete for its declared support scope only when the maintainers can demonstrate all of the following:
+An organizational implementation may be described as validated and complete only when the maintainers can demonstrate all of the following. Execution-only and personal adoption use the predefined [profile applicability and attachment checks](profiles.md); they do not waive universal governance or claim broader organizational conformance.
 
 | ID | Acceptance criterion | Required evidence |
 | --- | --- | --- |
@@ -38,6 +38,6 @@ Record status, evidence, scope, harness version (if available), CORA revision an
 
 ## Definition of Done: individual workspace bootstrap
 
-Every implementation must use the shared [workspace setup acceptance criteria](../resources/templates/bootstrap-receipt.md) and any harness-specific checks. The agent evaluates these criteria and presents evidence to the user. The user approves local governance and decisions, not the acceptance standard itself.
+Every standalone workspace must use the shared [workspace setup acceptance criteria](../resources/templates/bootstrap-receipt.md) and any harness-specific checks. An attached executor instead uses the predefined [execution receipt](../resources/templates/execution-receipt.md) and retains the existing organization's authority and records. The agent evaluates these criteria and presents evidence to the user. The user approves local governance and decisions, not the acceptance standard itself.
 
 A workspace is bootstrapped when required setup checks are satisfied for its activated scope, its approved charter and role persist across invocations, and no unresolved critical governance or authorization gap remains in that scope. Optional capabilities may be deferred and recorded. Unsupported or failed required controls must be reported; the affected capability remains unactivated or explicitly restricted to a verified human gate. An incomplete or untested setup must not be marked complete.
