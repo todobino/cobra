@@ -28,3 +28,5 @@ Prefer canonical external knowledge and work stores. Keep shared-host data and c
 ## Updating CORA
 
 Record the adopted revision and review later changes. The Workspace Manager may propose upgrades and identify drift; the accountable human approves governance or authority changes. Do not periodically inject the entire repository into all Bots. Preserve approved local rules and verify affected instructions, resources, controls and routines after updates.
+
+During standalone bootstrap, offer the [CORA Feedback review](../../../routines/cora-feedback.md) once. If the user approves local-only review, configure it using the native routine mechanism and verify owner, time zone, scope and private output. Do not create an outbound submission routine; the proposed receiver is not deployed. Combine it with an existing Workspace Manager review where appropriate.

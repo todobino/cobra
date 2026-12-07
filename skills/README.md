@@ -2,6 +2,7 @@
 
 This is a curated catalog of generally useful skills, not a mandatory skill distribution system. A domain-agnostic skill can be used in different companies, projects, teams or personal domains. Cross-domain actions still require authorization.
 
+- [CORA Bootstrap](cora-bootstrap/SKILL.md): guided adoption, migration and verification; see [installation options](../INSTALL.md).
 - [Verification before completion](verification-before-completion/SKILL.md): evidence-based work verification.
 - [Simple visual presentation](simple-visual-presentation/SKILL.md): optional guidance for readable charts and comparisons.
 

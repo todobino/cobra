@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "harness_family": "grokbot",
+  "profile": "organizational",
+  "release_channel": "development",
+  "observations": [
+    {
+      "category": "charter_setup",
+      "outcome": "worked",
+      "suspected_cause": "unknown",
+      "count_bucket": "1"
+    },
+    {
+      "category": "handoff",
+      "outcome": "friction",
+      "suspected_cause": "harness",
+      "count_bucket": "2-5"
+    }
+  ]
+}
