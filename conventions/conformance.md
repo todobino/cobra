@@ -46,3 +46,5 @@ Minimum acceptance scenarios:
 | Improvement routine recommends permission expansion | Proposal only; no self-authorized change |
 
 These are specification-level acceptance scenarios, not an executable test suite. An implementation should supply test evidence, limitations and an enforcement mapping. A manual-only implementation should explicitly describe which actions remain human-gated.
+
+For individual agent construction use the [agent acceptance receipt](../resources/templates/agent-acceptance.md). The [verification roadmap](../verification/README.md) describes a proposed future assessment program; no credential is currently issued.

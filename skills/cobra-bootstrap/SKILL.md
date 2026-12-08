@@ -5,7 +5,7 @@ description: Guide a human through adopting, configuring, migrating or verifying
 
 # COBRA Bootstrap
 
-COBRA is an open reference for organizing and running agents. Installing this skill does not adopt governance or authorize any operational changes.
+COBRA is an open reference for organizing, building and running agents. Installing this skill does not adopt governance or authorize any operational changes.
 
 1. Identify the actual harness and the user's intended adoption scope. Read the trusted COBRA reference at https://github.com/todobino/cora, starting with README.md, SETUP.md, CONCEPTS.md and implementations/README.md. Use an existing approved local checkout or retrieve those files through authorized read-only access. Record the approved source revision; if unavailable, ask for the files rather than inventing instructions.
 2. Select the implementation profile and applicable harness guide. For a standalone workspace, follow SETUP.md and the root charter interview/template. For an executor attached to an existing organization, use the approved execution assignment and receipt; do not create a competing root.

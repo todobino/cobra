@@ -4,7 +4,7 @@ Status: proposed acceptance tests; no live results asserted.
 
 ## Definition of Done: Grok Bot implementation
 
-The Grok Bot implementation adopts the [shared implementation acceptance criteria I-01 through I-10](../../implementation-requirements.md). The criteria are defined by COBRA, not invented by each user. Grok Bot's native starter template is an explicit maturity deliverable, subject to supported platform features and publication approval.
+The Grok Bot implementation adopts the [shared implementation acceptance criteria I-01 through I-11](../../implementation-requirements.md). The criteria are defined by COBRA, not invented by each user. Grok Bot's native starter template is an explicit maturity deliverable, subject to supported platform features and publication approval.
 
 | Criterion | Grok Bot acceptance evidence | Current status |
 | --- | --- | --- |
@@ -18,6 +18,7 @@ The Grok Bot implementation adopts the [shared implementation acceptance criteri
 | I-08 | An existing workspace migrates with approved constraints and canonical records intact. | Pending pilot |
 | I-09 | Agent produces the standardized bootstrap receipt with evidence, blockers and limitations. | Pending live test |
 | I-10 | Clean COBRA Starter native Bot template is reviewed, tested by a fresh recipient and published with approval. | Pending creation and testing |
+| I-11 | Primary and child-domain Bots are mapped to approved agent manifests and pass applicable [agent acceptance checks](../../../resources/templates/agent-acceptance.md); material changes and temporary workers are handled within scope. | Pending pilot |
 
 The implementation guide is written, but the implementation is not yet validated. Do not mark it complete until applicable criteria pass with evidence. A prompt-based setup can be usable before the native distribution deliverable is finished.
 

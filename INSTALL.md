@@ -33,3 +33,7 @@ This creates a local reference checkout. Review and pin the intended revision, t
 ## Updates and removal
 
 Review upstream changes before adoption. Updating or removing the skill or checkout does not automatically amend a charter, alter any running routines or remove local governance. Use the native skill manager or remove the reviewed reference checkout when no longer needed. Independently disable any locally approved feedback routine or other integration you no longer want.
+
+## Existing CORA installations
+
+Review [migration](MIGRATION.md). The preferred skill is now `cobra-bootstrap`; the old `cora-bootstrap` entry point remains a compatibility reference. Repository URLs remain unchanged until the owner renames them. Do not automatically enable new agents, tools or feedback during an upgrade.

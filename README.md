@@ -55,6 +55,8 @@ The agent guides the setup. You approve your charter and any changes to permissi
 | [Setup](SETUP.md) | Guided bootstrap and migration |
 | [Architecture](conventions/architecture.md) | Workspaces, recursive domains and agent roles |
 | [Governance](conventions/governance.md) | Charters, policies, authority and inheritance |
+| [Construction](conventions/construction.md) | Agent manifests, templates, capabilities and initialization |
+| [Agent lifecycle](conventions/agent-lifecycle.md) | Activation, change, suspension and retirement |
 | [Context and resources](conventions/context.md) | Effective governance, knowledge and on-demand resources |
 | [Work management](conventions/work.md) | Goals, tasks, steps and execution |
 | [Operations](conventions/operations.md) | Approvals, verification, logging and routines |
@@ -157,6 +159,8 @@ An archetype suggests a design; a role assigns responsibility; a manifest identi
 - [resources/](resources/README.md): reusable templates and examples.
 - [skills/](skills/README.md): optional, domain-agnostic skills.
 - [routines/](routines/README.md): recommended recurring workflows.
+- [feedback/](feedback/README.md): voluntary zero-token feedback conventions.
+- [verification/](verification/README.md): proposed evidence-based verification program.
 
 
 ### How COBRA fits together
@@ -180,6 +184,10 @@ COBRA is a living reference, not a runtime, formal standards body or certificati
 ## Help improve COBRA
 
 During setup, your agent can offer an optional [daily local feedback review](routines/cobra-feedback.md). Participation is voluntary and off by default. External sharing requires separate explicit consent and a reviewed receiving service; no receiver or automatic uploader is currently available. See [COBRA Feedback](feedback/README.md) for the proposed privacy-conscious reporting format.
+
+## Migration from CORA
+
+Existing installations retain their approved governance and records. Review the [migration guide](MIGRATION.md) before adopting the new skill or construction conventions.
 
 ## Related work
 
