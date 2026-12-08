@@ -1,18 +1,18 @@
-# CORA Feedback
+# COBRA Feedback
 
-An optional implementation-improvement program. Its purpose is to learn how CORA fits real use cases, not to monitor people or collect their work. The public repository defines the reporting contract; no collection endpoint, automatic uploader or hosted analytics service is currently provided.
+An optional implementation-improvement program. Its purpose is to learn how COBRA fits real use cases, not to monitor people or collect their work. The public repository defines the reporting contract; no collection endpoint, automatic uploader or hosted analytics service is currently provided.
 
 ## Consent during bootstrap
 
 The agent should offer the following choice once, without blocking setup:
 
-> CORA recommends an optional daily local review of how its conventions are working for you. It counts approved structured implementation observations and surfaces recurring friction, without waking an AI model or using your model allowance. It does not read your private conversations or files by default or send data externally. Would you like to enable the local review, defer it, or leave it off?
+> COBRA recommends an optional daily local review of how its conventions are working for you. It counts approved structured implementation observations and surfaces recurring friction, without waking an AI model or using your model allowance. It does not read your private conversations or files by default or send data externally. Would you like to enable the local review, defer it, or leave it off?
 
 If the user enables local review, confirm owner, scope, schedule, retention, output location and resource limits. Automatic collection must consume zero user model tokens. A reviewed deterministic collector and supported non-inference scheduler are prerequisites; if unavailable, defer automatic setup and offer manual feedback. Do not activate without approval. Separately explain:
 
-> CORA may eventually offer voluntary sharing of small, structured implementation statistics to improve its conventions. No conversation text, file contents, names or account identifiers would be included. Sharing requires a separate opt-in and a published privacy notice identifying the receiving operator, destination, retention and withdrawal controls. This service is not available yet.
+> COBRA may eventually offer voluntary sharing of small, structured implementation statistics to improve its conventions. No conversation text, file contents, names or account identifiers would be included. Sharing requires a separate opt-in and a published privacy notice identifying the receiving operator, destination, retention and withdrawal controls. This service is not available yet.
 
-Modes: off (default), local-only (after approval), or external sharing (separate explicit opt-in when a reviewed service is available). Declining has no effect on CORA conformance or ordinary use. Record the local choice privately in the bootstrap receipt; no external enrollment from the installer. Do not repeatedly prompt users who decline.
+Modes: off (default), local-only (after approval), or external sharing (separate explicit opt-in when a reviewed service is available). Declining has no effect on COBRA conformance or ordinary use. Record the local choice privately in the bootstrap receipt; no external enrollment from the installer. Do not repeatedly prompt users who decline.
 
 ## Structured observations
 

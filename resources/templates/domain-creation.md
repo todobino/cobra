@@ -11,3 +11,5 @@ Create a domain only if its independent purpose, governance or accountability ju
 7. Verify access, governance scope, denial/approval behavior, record links and handoff process. Report any limitations.
 
 Record the approved parent, lead, charter revision and setup evidence. Do not treat a folder, chat room or label alone as a domain.
+
+For a new or materially reconfigured Domain Lead use the [agent creation checklist](agent-creation.md) and [agent acceptance receipt](agent-acceptance.md). A domain and an agent are different entities; a suitably authorized existing agent may lead the new domain.

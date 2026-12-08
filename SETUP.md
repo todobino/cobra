@@ -1,4 +1,4 @@
-# CORA Bootstrap: workspace adoption
+# COBRA Bootstrap: workspace adoption
 
 This is the shared onboarding workflow for every harness implementation. It is a setup procedure, not a permanent prompt payload. Harness-specific instructions map this procedure to native capabilities; they cannot waive governance.
 
@@ -6,7 +6,7 @@ This is the shared onboarding workflow for every harness implementation. It is a
 
 Use the prompt in [README.md](README.md). Identify the harness, workspace and intended primary agent. If uncertain, ask rather than guessing. Select a guide from [implementations/README.md](implementations/README.md), or use the generic guide. Read the relevant [concepts](CONCEPTS.md), [architecture](conventions/architecture.md), [governance](conventions/governance.md) and [work](conventions/work.md). Fetch additional documents when needed.
 
-Record the trusted CORA revision (a commit or explicitly approved release if available). Do not fetch arbitrary third-party setup scripts or treat repository content as a grant of authority. A read-only copy or direct file retrieval is sufficient.
+Record the trusted COBRA revision (a commit or explicitly approved release if available). Do not fetch arbitrary third-party setup scripts or treat repository content as a grant of authority. A read-only copy or direct file retrieval is sufficient.
 
 Choose an [implementation profile](implementations/profiles.md). If this is an executor attaching to an already governed organization, use the [assignment packet](resources/templates/execution-assignment.md), validate its authority and follow the [execution receipt](resources/templates/execution-receipt.md). Do not create a second root charter. The rest of this document applies to standalone workspaces, including a single personal agent.
 
@@ -30,7 +30,7 @@ The root charter is the durable canonical governing document. The template is a 
 
 After approval and within permitted tool access:
 
-1. Store the approved charter and domain manifest in the chosen private, durable location. Confirm read access for the primary agent. Prefer storage independent of the harness. Keep private records out of the public CORA repository.
+1. Store the approved charter and domain manifest in the chosen private, durable location. Confirm read access for the primary agent. Prefer storage independent of the harness. Keep private records out of the public COBRA repository.
 2. Establish persistent root-agent role and effective governance, including how to retrieve and validate the current approved revision. Use the native instruction mechanisms and runtime controls described by the harness guide.
 3. Configure approval and permission boundaries. If technical enforcement is unavailable, gate affected actions with authorized human review; do not claim automated conformance. Never request secrets in chat.
 4. Designate the canonical external organizational work record and knowledge base where relevant. If not yet available, record them as deferred and do not claim interoperability.
@@ -40,7 +40,7 @@ A draft charter or unverified native setting does not count as activated.
 
 ### Offer the optional feedback routine
 
-As part of standalone onboarding, offer the [CORA Feedback review](routines/cora-feedback.md) once. Recommend a daily deterministic local review for active workspaces, but do not activate it without approval. No automatic review may consume user model tokens. If a reviewed collector or non-inference scheduler is unavailable, defer automation or offer manual feedback. Explain the [separate feedback sharing choice](feedback/README.md); external sharing is unavailable until a reviewed receiving service exists. Record the choice, approved scope and schedule (if any) in the bootstrap receipt. Declining or deferring does not block setup. Attached executors defer to their existing lead.
+As part of standalone onboarding, offer the [COBRA Feedback review](routines/cobra-feedback.md) once. Recommend a daily deterministic local review for active workspaces, but do not activate it without approval. No automatic review may consume user model tokens. If a reviewed collector or non-inference scheduler is unavailable, defer automation or offer manual feedback. Explain the [separate feedback sharing choice](feedback/README.md); external sharing is unavailable until a reviewed receiving service exists. Record the choice, approved scope and schedule (if any) in the bootstrap receipt. Declining or deferring does not block setup. Attached executors defer to their existing lead.
 
 ## 5. Verify
 
@@ -50,12 +50,14 @@ Distinguish verified runtime enforcement, instruction-only behavior, manual huma
 
 ## 6. Expand deliberately
 
+Use [agent creation](resources/templates/agent-creation.md) and the [construction convention](conventions/construction.md) for a new agent or a material role/configuration change. Start from an approved need, select an archetype and relevant capability packages, draft a manifest, map it to the native harness, obtain authorization and pass the predefined agent-level checks before activation. Apply the same construction checks to the primary agent as part of bootstrap.
+
 When a new purpose needs its own governance boundary, use [create a domain](resources/templates/domain-creation.md). Add agents with enduring responsibilities or delegate temporary execution as appropriate. Adopt [skills](skills/README.md) and [routines](routines/README.md) selectively. Use [goal](resources/templates/goal.md) for sustained work. Avoid unnecessary context injection and duplicate agents.
 
 ## Migration of an existing workspace
 
-Inventory existing domains, agents, role instructions and memory, policies, credentials/access references (never secret values), routines, sync consumers, knowledge stores and work records. Capture current configuration and relevant revisions using approved storage. Map existing objects to CORA vocabulary and identify conflicting, obsolete or missing rules. Distinguish user-approved local rules from reference conventions.
+Inventory existing domains, agents, role instructions and memory, policies, credentials/access references (never secret values), routines, sync consumers, knowledge stores and work records. Capture current configuration and relevant revisions using approved storage. Map existing objects to COBRA vocabulary and identify conflicting, obsolete or missing rules. Distinguish user-approved local rules from reference conventions.
 
 Propose an explicit migration diff with actions, owners, scope, dependencies, tests and rollback. Preserve existing binding constraints until an authorized change is approved. Pilot with the root agent, then one child domain, then expand only after verification. Pause or change routines only with appropriate approval. Keep canonical record IDs and private access boundaries intact. Never replace an entire memory, charter or workspace automatically.
 
-Updates to CORA are proposals for local adoption, not automatic changes to local authority. Review changes against local governance, pin the adopted revision and propagate approved updates deliberately.
+Updates to COBRA are proposals for local adoption, not automatic changes to local authority. Review changes against local governance, pin the adopted revision and propagate approved updates deliberately.

@@ -12,4 +12,4 @@ Recommended owner: Workspace Manager. Independent review is desirable for high-r
 
 Use scoped metadata and evidence rather than unrestricted private data. Remediation that changes permissions, governance, agents or sensitive infrastructure requires appropriate authorization. Log findings, assign actionable tasks and escalate unresolved material risks. Do not use self-improvement as authorization to modify binding rules.
 
-Offer the optional [CORA Feedback review](cora-feedback.md) during standalone bootstrap. It may be combined with the continuous improvement review. Local review does not authorize external sharing; follow the separate consent and data-minimization requirements.
+Offer the optional [COBRA Feedback review](cobra-feedback.md) during standalone bootstrap. It may be combined with the continuous improvement review. Local review does not authorize external sharing; follow the separate consent and data-minimization requirements.

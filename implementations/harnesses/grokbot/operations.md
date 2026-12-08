@@ -25,8 +25,8 @@ Choose useful [routines](../../../routines/README.md) after the user approves ow
 
 Prefer canonical external knowledge and work stores. Keep shared-host data and credentials within the trust boundary of every Bot able to reach them. Never use native memory as the sole authoritative source for changing facts or approved governance.
 
-## Updating CORA
+## Updating COBRA
 
 Record the adopted revision and review later changes. The Workspace Manager may propose upgrades and identify drift; the accountable human approves governance or authority changes. Do not periodically inject the entire repository into all Bots. Preserve approved local rules and verify affected instructions, resources, controls and routines after updates.
 
-During standalone bootstrap, offer the [CORA Feedback review](../../../routines/cora-feedback.md) once. If the user approves local-only review, configure a reviewed deterministic collector with an approved host timer or native non-inference scheduler only if supported; verify zero model calls and owner, time zone, scope and private output. Do not use a Grok Bot routine that wakes a model. If the necessary collector or scheduler is unavailable, defer automation or offer manual feedback. Do not create an outbound submission routine; the proposed receiver is not deployed. Combine it with an existing Workspace Manager review where appropriate.
+During standalone bootstrap, offer the [COBRA Feedback review](../../../routines/cobra-feedback.md) once. If the user approves local-only review, configure a reviewed deterministic collector with an approved host timer or native non-inference scheduler only if supported; verify zero model calls and owner, time zone, scope and private output. Do not use a Grok Bot routine that wakes a model. If the necessary collector or scheduler is unavailable, defer automation or offer manual feedback. Do not create an outbound submission routine; the proposed receiver is not deployed. Combine it with an existing Workspace Manager review where appropriate.

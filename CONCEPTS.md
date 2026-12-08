@@ -1,6 +1,6 @@
 # Canonical terminology
 
-These definitions are conventions of CORA, not a claim that every vendor uses identical terminology.
+These definitions are conventions of COBRA, not a claim that every vendor uses identical terminology.
 
 | Term | Meaning |
 | --- | --- |
@@ -11,6 +11,11 @@ These definitions are conventions of CORA, not a claim that every vendor uses id
 | Agent | A configured actor using a model, instructions and available capabilities to perform work. Its identity is distinct from its model, session and credentials. |
 | Bot | A colloquial term for an agent or its automated interface. Use agent in normative text; preserve vendor-native names. |
 | Agent role | A responsibility and scope assigned to an agent; multiple roles may be held by one agent where authorized. |
+| Agent archetype | A reusable design pattern for a category of agent, independent of any individual instance or grant of authority. |
+| Agent template | A reusable, versioned construction configuration derived from an archetype or specific requirements. |
+| Agent manifest | The declared identity, role assignments, domain, requested capabilities, approved scope, references and configuration revision of a specific agent. |
+| Capability package | A versioned collection of complementary skills, tools, resources and routines; installation does not confer authority. |
+| Agent lifecycle | Proposal, construction, verification, activation, maintenance, suspension and retirement of an agent. |
 | Domain | A recursive organizational object: a defined organizational and governance unit that can contain other domains. It can represent a person, company, project, team or event. |
 | Root domain | The highest-level domain in a workspace, with no parent and no permissible parent relationship within that workspace. |
 | Parent / child domain | Relative relationships between domains. A non-root domain has one immediate parent; any domain may have children. |

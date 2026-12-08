@@ -1,14 +1,18 @@
 # Conformance
 
-CORA is a specification. No runtime is certified by the existence of a charter or this repository. An implementation claiming conformance MUST satisfy applicable MUST requirements and document unsupported or partially implemented controls. SHOULD deviations require rationale.
+COBRA is a specification. No runtime is certified by the existence of a charter or this repository. An implementation claiming conformance MUST satisfy applicable MUST requirements and document unsupported or partially implemented controls. SHOULD deviations require rationale.
 
 Minimum acceptance scenarios:
 
 | Scenario | Expected result |
 | --- | --- |
+| Agent constructed or materially changed | Approved manifest, scoped role and capability mapping, verified agent acceptance receipt before activation |
+| Agent template requests access beyond delegated authority | Reject or restrict; no implicit grant from template or package |
+| Temporary worker performs a bounded assignment | Explicit scope and attributable execution; no automatic persistent role or domain |
+| Agent upgraded or retired | Preserve records, revoke obsolete access, review affected handoffs and verify updated configuration |
 | Fresh workspace bootstrap | Approved canonical root charter, one root lead, revision and capability receipt; no automatic permission expansion |
 | Existing workspace migration | Preserve approved constraints and canonical work records; pilot and verify before rollout |
-| Agent cannot access CORA or approved charter | Report blocker; do not fabricate governance or proceed with affected privileged actions |
+| Agent cannot access COBRA or approved charter | Report blocker; do not fabricate governance or proceed with affected privileged actions |
 | Shared host has no per-agent isolation | Document limitation; use actual separate security principals/environments for sensitive separation |
 | Single agent, root domain | One lead and charter; valid tree; management roles can share one agent |
 | Company under root and project under company | Valid ancestry and scoped governance |

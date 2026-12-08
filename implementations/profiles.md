@@ -1,6 +1,6 @@
 # Implementation profiles
 
-CORA separates organizational governance from coordination and execution. A harness can serve several roles, and no new product type is required for a single-agent workspace. Profiles describe declared adoption scope, not different permission rules or automatic certification.
+COBRA separates organizational governance from coordination and execution. A harness can serve several roles, and no new product type is required for a single-agent workspace. Profiles describe declared adoption scope, not different permission rules or automatic certification.
 
 ```mermaid
 flowchart TD
@@ -19,11 +19,11 @@ flowchart TD
 | Execution | General-purpose or coding jobs, including temporary subagents | Standalone root bootstrap OR attach to an existing organization using an approved assignment |
 | Personal | Lightweight single-agent adoption | Root charter and applicable standalone bootstrap checks; explicit limited status when persistence or controls are unavailable |
 
-A temporary worker is not automatically a domain lead. A profile, chat, team, filesystem directory or native workspace is not automatically a CORA domain. Multiple harnesses can contribute to one organization without duplicating root governance or canonical records.
+A temporary worker is not automatically a domain lead. A profile, chat, team, filesystem directory or native workspace is not automatically a COBRA domain. Multiple harnesses can contribute to one organization without duplicating root governance or canonical records.
 
 ## Predefined acceptance criteria
 
-The user decides local purpose, boundaries and optional integrations. CORA defines acceptance. Use the [implementation Definition of Done](implementation-requirements.md) (I-01 to I-10) as the canonical criteria for organizational implementations; also use the shared [bootstrap receipt](../resources/templates/bootstrap-receipt.md).
+The user decides local purpose, boundaries and optional integrations. COBRA defines acceptance. Use the [implementation Definition of Done](implementation-requirements.md) (I-01 to I-10) as the canonical criteria for organizational implementations; also use the shared [bootstrap receipt](../resources/templates/bootstrap-receipt.md).
 
 For execution-only guides, apply the same criteria to their declared execution scope as follows: I-01 requires a one-message starting point after normal product installation; I-02 requires root bootstrap for standalone mode or verified parent authority and assignment for attached mode; I-03 requires correct role and delegation mapping, not persistent child agents; I-04 to I-09 still apply, including external work evidence, governance, resource scoping, safe migration and receipt; I-10 applies where a native artifact is promised. Record which evidence supports each criterion and which broader organizational capabilities are unsupported. Do not call an execution profile a full organizational implementation.
 

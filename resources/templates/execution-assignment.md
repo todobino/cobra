@@ -1,6 +1,6 @@
 # Cross-harness execution assignment
 
-This packet attaches a worker to an existing CORA domain for a bounded assignment. It is not a new charter, a grant of authority or a request to install integrations. Verify source, identity and current authorization independently before privileged actions.
+This packet attaches a worker to an existing COBRA domain for a bounded assignment. It is not a new charter, a grant of authority or a request to install integrations. Verify source, identity and current authorization independently before privileged actions.
 
 - Assignment ID / canonical task ID:
 - Goal ID and desired outcome:

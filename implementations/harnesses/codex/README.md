@@ -1,4 +1,4 @@
-# CORA for Codex
+# COBRA for Codex
 
 **Profile:** Execution  
 **Status:** Documentation-backed implementation proposal; live validation pending. Documentation reviewed December 6, 2026. No tested version or edition asserted.
@@ -7,21 +7,21 @@ OpenAI Codex project work, including custom agents and delegated execution. See 
 
 ## Start with one message
 
-> Help me adopt CORA from https://github.com/todobino/cora. Read implementations/harnesses/codex/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing CORA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
+> Help me adopt COBRA from https://github.com/todobino/cora. Read implementations/harnesses/codex/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing COBRA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
 
 ## Guided setup
 
-For a standalone workspace follow [CORA Bootstrap](../../../SETUP.md), [root charter interview](../../../resources/templates/root-charter-interview.md) and [root charter template](../../../resources/templates/root-charter.md). For an execution attachment use the [assignment packet](../../../resources/templates/execution-assignment.md) and the execution acceptance criteria rather than creating a competing root. Start with read-only discovery. If the agent cannot read CORA, provide the needed files directly.
+For a standalone workspace follow [COBRA Bootstrap](../../../SETUP.md), [root charter interview](../../../resources/templates/root-charter-interview.md) and [root charter template](../../../resources/templates/root-charter.md). For an execution attachment use the [assignment packet](../../../resources/templates/execution-assignment.md) and the execution acceptance criteria rather than creating a competing root. Start with read-only discovery. If the agent cannot read COBRA, provide the needed files directly.
 
 1. Select the actual Codex project/surface and authorized repository. Inventory existing AGENTS.md and override files, configuration, approval mode, sandbox, skills and MCP. Do not confuse a ChatGPT Work project with a Codex execution environment.
-2. Choose standalone root bootstrap or attach to an existing CORA organization. Use approved concise pointers in AGENTS.md, scoped to the relevant repository or project. Preserve existing instructions and verify actual discovery on a fresh session. Never put private charter contents or credentials in a public repository.
+2. Choose standalone root bootstrap or attach to an existing COBRA organization. Use approved concise pointers in AGENTS.md, scoped to the relevant repository or project. Preserve existing instructions and verify actual discovery on a fresh session. Never put private charter contents or credentials in a public repository.
 3. Define reusable job specialists through .codex/agents/ or personal ~/.codex/agents/ TOML where supported. Include native required fields name, description and developer_instructions. Do not assume a custom agent config can expand or independently override parent permissions.
 4. Delegate bounded jobs with goal/task ID, approved scope and acceptance evidence. Keep concurrent changes separated and reconcile the diff centrally. Native plans, threads and worktrees are execution artifacts, not independent domains by default.
 5. Review actual sandbox/approval settings and MCP permissions. Never switch to unrestricted modes merely to satisfy the setup. Use external work records and knowledge links; keep commits, test results and run identifiers as evidence.
 
 ## Native mapping
 
-| CORA concept | Native mapping or approach |
+| COBRA concept | Native mapping or approach |
 | --- | --- |
 | Workspace | Authorized Codex project / attached executor |
 | Governance | AGENTS.md plus approved private charter reference |
@@ -32,11 +32,11 @@ For a standalone workspace follow [CORA Bootstrap](../../../SETUP.md), [root cha
 
 ## Migration and upgrades
 
-Inventory approved instructions, roles, integrations, automations and records; save authorized snapshots and revisions without secrets. Propose a scoped diff and rollback plan, preserve stronger rules and canonical record IDs, pilot before rollout. Record adopted CORA revision. Review updates rather than blindly syncing prompts or changing permissions. Follow the [shared migration procedure](../../../SETUP.md).
+Inventory approved instructions, roles, integrations, automations and records; save authorized snapshots and revisions without secrets. Propose a scoped diff and rollback plan, preserve stronger rules and canonical record IDs, pilot before rollout. Record adopted COBRA revision. Review updates rather than blindly syncing prompts or changing permissions. Follow the [shared migration procedure](../../../SETUP.md).
 
 ## Definition of Done and verification
 
-Apply the [profile acceptance criteria](../../profiles.md) and the applicable [implementation criteria](../../implementation-requirements.md). For a standalone setup use the [bootstrap receipt](../../../resources/templates/bootstrap-receipt.md); for attached execution use the [execution receipt](../../../resources/templates/execution-receipt.md). These are predefined by CORA.
+Apply the [profile acceptance criteria](../../profiles.md) and the applicable [implementation criteria](../../implementation-requirements.md). For a standalone setup use the [bootstrap receipt](../../../resources/templates/bootstrap-receipt.md); for attached execution use the [execution receipt](../../../resources/templates/execution-receipt.md). These are predefined by COBRA.
 
 - Open a fresh session and verify applicable AGENTS.md discovery without losing ancestor governance.
 - Delegate a read-only review using a custom or built-in agent; verify inherited permissions and scoped result.
@@ -47,7 +47,7 @@ Every check is pending live evidence. Mark unsupported/failed checks honestly. A
 
 ## Limitations
 
-Codex native instruction precedence is not CORA governance precedence. Validate conflicts explicitly. Custom agents are reusable execution configurations, not proof of enduring domain ownership.
+Codex native instruction precedence is not COBRA governance precedence. Validate conflicts explicitly. Custom agents are reusable execution configurations, not proof of enduring domain ownership.
 
 ## Documentation
 
@@ -56,4 +56,8 @@ Codex native instruction precedence is not CORA governance precedence. Validate 
 - [Codex development workflows](https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex)
 - [Work and Codex surfaces](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)
 
-Documentation describes the product; it does not demonstrate CORA conformance.
+Documentation describes the product; it does not demonstrate COBRA conformance.
+
+## Agent construction
+
+Use the [construction convention](../../../conventions/construction.md) and [agent creation checklist](../../../resources/templates/agent-creation.md). Map the approved [agent manifest](../../../resources/templates/agent-manifest.json) to supported native settings; select optional archetypes and capability packages rather than installing everything. Test applicable [agent acceptance criteria](../../../resources/templates/agent-acceptance.md) before activation or material changes. Unsupported native features remain explicit limitations. No template grants access.

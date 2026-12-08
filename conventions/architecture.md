@@ -22,6 +22,8 @@ Workspace
 
 An agent MUST have a stable identity, a role or assigned responsibility, an authorized execution scope and a defined escalation path. A Domain Lead MUST coordinate work, maintain domain governance and ownership records, manage handoffs, follow up on blockers and escalate decisions outside its authority. A human with authority over the domain remains accountable for its authorization. Domain Lead is a role, not a model, credential or required bot name.
 
+Build or materially modify agents using [construction](construction.md) and [agent lifecycle](agent-lifecycle.md). Organizational roles are distinct from reusable archetypes and concrete agent instances.
+
 ## Recommended workspace roles
 
 A Root Domain Lead is mandatory because every workspace has a root domain. Workspaces SHOULD also assign the Workspace Manager and Knowledge Manager responsibilities. These are functions, not a prescribed number of agents.

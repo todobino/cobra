@@ -1,4 +1,4 @@
-# CORA for Personal always-on agents
+# COBRA for Personal always-on agents
 
 **Profile:** Personal  
 **Status:** Illustrative lightweight adoption; live validation pending. Documentation reviewed December 6, 2026. No tested version or edition asserted.
@@ -7,11 +7,11 @@ Lightweight adoption for Dots, Claude Duet, Meta Muse and Gemini Spark/Task; pro
 
 ## Start with one message
 
-> Help me adopt CORA from https://github.com/todobino/cora. Read implementations/harnesses/personal-agents/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing CORA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
+> Help me adopt COBRA from https://github.com/todobino/cora. Read implementations/harnesses/personal-agents/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing COBRA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
 
 ## Guided setup
 
-For a standalone workspace follow [CORA Bootstrap](../../../SETUP.md), [root charter interview](../../../resources/templates/root-charter-interview.md) and [root charter template](../../../resources/templates/root-charter.md). For an execution attachment use the [assignment packet](../../../resources/templates/execution-assignment.md) and the execution acceptance criteria rather than creating a competing root. Start with read-only discovery. If the agent cannot read CORA, provide the needed files directly.
+For a standalone workspace follow [COBRA Bootstrap](../../../SETUP.md), [root charter interview](../../../resources/templates/root-charter-interview.md) and [root charter template](../../../resources/templates/root-charter.md). For an execution attachment use the [assignment packet](../../../resources/templates/execution-assignment.md) and the execution acceptance criteria rather than creating a competing root. Start with read-only discovery. If the agent cannot read COBRA, provide the needed files directly.
 
 1. Identify the actual product and available account features. Do not infer a persistent roster, storage, connector or delegation capability from the product category.
 2. Ask the personal agent to help with the root charter interview. Draft a concise purpose, authorized responsibilities, approval boundaries and canonical record locations. The accountable human approves the charter; store it privately outside the chat if possible.
@@ -21,7 +21,7 @@ For a standalone workspace follow [CORA Bootstrap](../../../SETUP.md), [root cha
 
 ## Native mapping
 
-| CORA concept | Native mapping or approach |
+| COBRA concept | Native mapping or approach |
 | --- | --- |
 | Workspace | Personal agent environment; if persistence unavailable, partial adoption |
 | Role | Single authorized primary assistant |
@@ -32,11 +32,11 @@ For a standalone workspace follow [CORA Bootstrap](../../../SETUP.md), [root cha
 
 ## Migration and upgrades
 
-Inventory approved instructions, roles, integrations, automations and records; save authorized snapshots and revisions without secrets. Propose a scoped diff and rollback plan, preserve stronger rules and canonical record IDs, pilot before rollout. Record adopted CORA revision. Review updates rather than blindly syncing prompts or changing permissions. Follow the [shared migration procedure](../../../SETUP.md).
+Inventory approved instructions, roles, integrations, automations and records; save authorized snapshots and revisions without secrets. Propose a scoped diff and rollback plan, preserve stronger rules and canonical record IDs, pilot before rollout. Record adopted COBRA revision. Review updates rather than blindly syncing prompts or changing permissions. Follow the [shared migration procedure](../../../SETUP.md).
 
 ## Definition of Done and verification
 
-Apply the [profile acceptance criteria](../../profiles.md) and the applicable [implementation criteria](../../implementation-requirements.md). For a standalone setup use the [bootstrap receipt](../../../resources/templates/bootstrap-receipt.md); for attached execution use the [execution receipt](../../../resources/templates/execution-receipt.md). These are predefined by CORA.
+Apply the [profile acceptance criteria](../../profiles.md) and the applicable [implementation criteria](../../implementation-requirements.md). For a standalone setup use the [bootstrap receipt](../../../resources/templates/bootstrap-receipt.md); for attached execution use the [execution receipt](../../../resources/templates/execution-receipt.md). These are predefined by COBRA.
 
 - Test whether a fresh conversation retrieves the approved role and charter.
 - Confirm a routine question does not become a durable task by default.
@@ -53,4 +53,8 @@ This is deliberately a common lightweight guide, not separately verified product
 
 - [Dots overview](https://learn.chatgpt.com/docs/dots?nav=overview)
 
-Documentation describes the product; it does not demonstrate CORA conformance.
+Documentation describes the product; it does not demonstrate COBRA conformance.
+
+## Agent construction
+
+Use the [construction convention](../../../conventions/construction.md) and [agent creation checklist](../../../resources/templates/agent-creation.md). Map the approved [agent manifest](../../../resources/templates/agent-manifest.json) to supported native settings; select optional archetypes and capability packages rather than installing everything. Test applicable [agent acceptance criteria](../../../resources/templates/agent-acceptance.md) before activation or material changes. Unsupported native features remain explicit limitations. No template grants access.

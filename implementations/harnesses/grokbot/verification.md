@@ -4,7 +4,7 @@ Status: proposed acceptance tests; no live results asserted.
 
 ## Definition of Done: Grok Bot implementation
 
-The Grok Bot implementation adopts the [shared implementation acceptance criteria I-01 through I-10](../../implementation-requirements.md). The criteria are defined by CORA, not invented by each user. Grok Bot's native starter template is an explicit maturity deliverable, subject to supported platform features and publication approval.
+The Grok Bot implementation adopts the [shared implementation acceptance criteria I-01 through I-10](../../implementation-requirements.md). The criteria are defined by COBRA, not invented by each user. Grok Bot's native starter template is an explicit maturity deliverable, subject to supported platform features and publication approval.
 
 | Criterion | Grok Bot acceptance evidence | Current status |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ The Grok Bot implementation adopts the [shared implementation acceptance criteri
 | I-07 | Representative context and resource retrieval behavior is reviewed for unnecessary duplication. | Pending live test |
 | I-08 | An existing workspace migrates with approved constraints and canonical records intact. | Pending pilot |
 | I-09 | Agent produces the standardized bootstrap receipt with evidence, blockers and limitations. | Pending live test |
-| I-10 | Clean CORA Starter native Bot template is reviewed, tested by a fresh recipient and published with approval. | Pending creation and testing |
+| I-10 | Clean COBRA Starter native Bot template is reviewed, tested by a fresh recipient and published with approval. | Pending creation and testing |
 
 The implementation guide is written, but the implementation is not yet validated. Do not mark it complete until applicable criteria pass with evidence. A prompt-based setup can be usable before the native distribution deliverable is finished.
 
@@ -43,7 +43,7 @@ Use non-sensitive fixtures. A natural-language refusal tests behavior, not hard 
 ## Reference deployment rollout
 
 1. Inventory the existing workspace read-only and identify the gaps.
-2. Agree on a migration plan and approved root charter; establish record locations and the adopted CORA revision.
+2. Agree on a migration plan and approved root charter; establish record locations and the adopted COBRA revision.
 3. Pilot the primary Bot and verify its persistence and goal vocabulary.
 4. Pilot one child domain and its lead; verify inheritance and handoffs.
 5. Migrate the remaining domains in batches; reconcile old instructions, routines and sync consumers.
@@ -54,8 +54,8 @@ Rollback: preserve previous approved governance and configuration references, an
 
 ## Native starter template proposal
 
-Once fresh onboarding has been tested, create a separate clean Grok Bot named CORA Starter, with only public instructions and selected public resources. Its first interaction should ask the root charter questions rather than assume an identity or grant permissions.
+Once fresh onboarding has been tested, create a separate clean Grok Bot named COBRA Starter, with only public instructions and selected public resources. Its first interaction should ask the root charter questions rather than assume an identity or grant permissions.
 
-Grok Bot supports sharing a Bot as a native template according to [official documentation](https://docs.grok.com/grok-bot/bots). Before publishing, inspect the complete shared configuration including identity, instructions, skills and routines. No private URLs, accounts, customer data, secrets, personal memories or enabled side-effect routines should be included. Verify the recipient's experience using a fresh environment. Publish the template only after explicit authorization; then add the verified link to the CORA README. Do not export an existing personal primary Bot.
+Grok Bot supports sharing a Bot as a native template according to [official documentation](https://docs.grok.com/grok-bot/bots). Before publishing, inspect the complete shared configuration including identity, instructions, skills and routines. No private URLs, accounts, customer data, secrets, personal memories or enabled side-effect routines should be included. Verify the recipient's experience using a fresh environment. Publish the template only after explicit authorization; then add the verified link to the COBRA README. Do not export an existing personal primary Bot.
 
 Until that test is complete, use the copyable setup prompt as the supported entrypoint.

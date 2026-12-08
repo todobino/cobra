@@ -1,6 +1,6 @@
 # Implementations
 
-CORA maps shared conventions to the native capabilities of each platform. Choose an [implementation profile](profiles.md) (organizational, execution or personal), follow the applicable guide, and use the predefined verification criteria. A persistent organizational role is not the same as a temporary execution worker.
+COBRA maps shared conventions to the native capabilities of each platform. Choose an [implementation profile](profiles.md) (organizational, execution or personal), follow the applicable guide, and use the predefined verification criteria. A persistent organizational role is not the same as a temporary execution worker.
 
 | Platform | Profile | Guide | Status |
 | --- | --- | --- | --- |
@@ -17,8 +17,8 @@ CORA maps shared conventions to the native capabilities of each platform. Choose
 | Personal always-on agents | Personal | [Start here](harnesses/personal-agents/README.md) | Illustrative; product verification pending |
 | Other or unknown | Select after discovery | [Start here](harnesses/generic.md) | Illustrative |
 
-Use [CORA Bootstrap](../SETUP.md) for a standalone workspace; attach an execution worker using the [assignment packet](../resources/templates/execution-assignment.md) and [receipt](../resources/templates/execution-receipt.md). No guide grants authority or bypasses native permission controls.
+Use [COBRA Bootstrap](../SETUP.md) for a standalone workspace; attach an execution worker using the [assignment packet](../resources/templates/execution-assignment.md) and [receipt](../resources/templates/execution-receipt.md). No guide grants authority or bypasses native permission controls.
 
-All implementations follow the [shared requirements and Definition of Done](implementation-requirements.md) and [profile acceptance criteria](profiles.md). See the [validation roadmap](roadmap.md). Status must distinguish documentation from observed and live-tested behavior. No vendor or paid service is required by CORA.
+All implementations follow the [shared requirements and Definition of Done](implementation-requirements.md) and [profile acceptance criteria](profiles.md). See the [validation roadmap](roadmap.md). Status must distinguish documentation from observed and live-tested behavior. No vendor or paid service is required by COBRA.
 
-For supported harnesses the [portable bootstrap skill](../INSTALL.md) is an alternative entry point. All standalone guides inherit the optional [feedback offer](../routines/cora-feedback.md) in the shared setup; no harness enables collection or sharing merely by adopting CORA.
+For supported harnesses the [portable bootstrap skill](../INSTALL.md) is an alternative entry point. All standalone guides inherit the optional [feedback offer](../routines/cobra-feedback.md) in the shared setup; no harness enables collection or sharing merely by adopting COBRA.

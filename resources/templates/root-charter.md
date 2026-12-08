@@ -6,7 +6,7 @@ Status: DRAFT until explicitly approved.
 - Accountable human authority: [identity]
 - Root Domain Lead: [agent identity]
 - Approved by / date / revision: [pending]
-- Adopted CORA reference: [trusted URL and revision]
+- Adopted COBRA reference: [trusted URL and revision]
 
 ## Purpose and mandate
 

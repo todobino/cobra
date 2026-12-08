@@ -1,6 +1,6 @@
 # Proposed feedback receiver and improvement pipeline
 
-This document defines a future optional service boundary, not an operational service. CORA must remain independently usable without it.
+This document defines a future optional service boundary, not an operational service. COBRA must remain independently usable without it.
 
 ## Collector boundary and economics
 

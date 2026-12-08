@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "agent_id": "example-agent",
+  "display_name": "Example agent",
+  "lifecycle_state": "proposed",
+  "persistence": "persistent",
+  "archetype_ref": "../../archetypes/domain-lead/README.md",
+  "template_ref": "agent-template.md",
+  "workspace_ref": "example-workspace",
+  "domain_assignments": [
+    {
+      "domain_id": "example-domain",
+      "roles": [
+        "Domain Lead"
+      ],
+      "governance_refs": [
+        "example-charter"
+      ],
+      "governance_revision": null
+    }
+  ],
+  "accountable_authority_ref": null,
+  "escalation_ref": null,
+  "requested_capability_packages": [
+    "../../capabilities/coordination/README.md"
+  ],
+  "approved_capability_refs": [],
+  "approved_permission_refs": [],
+  "native_configuration_ref": null,
+  "configuration_revision": null,
+  "model_preferences": {},
+  "budget_ref": null,
+  "routine_refs": [],
+  "work_record_ref": null,
+  "knowledge_resource_refs": [],
+  "approval_ref": null,
+  "acceptance_receipt_ref": null,
+  "limitations": []
+}

@@ -18,4 +18,6 @@ Priority reflects fit for persistent organizations, useful execution support and
 
 All live tests are pending. Use [implementation requirements](implementation-requirements.md) and [profiles](profiles.md). Publish sanitized test evidence and native artifacts only after review and authorization. Do not export an actual user's personal workspace as a template.
 
-Cross-cutting deliverables: validate the [Bootstrap skill installation](../INSTALL.md) on compatible harnesses; test the optional local [CORA Feedback review](../routines/cora-feedback.md) and off/defer paths. Any hosted feedback receiver is a separate proposal with [launch requirements](../feedback/service-requirements.md), not a dependency of CORA adoption.
+Cross-cutting deliverables: validate the [Bootstrap skill installation](../INSTALL.md) on compatible harnesses; test the optional local [COBRA Feedback review](../routines/cobra-feedback.md) and off/defer paths. Any hosted feedback receiver is a separate proposal with [launch requirements](../feedback/service-requirements.md), not a dependency of COBRA adoption.
+
+Validate individual agent construction and [agent acceptance](../resources/templates/agent-acceptance.md) for each profile. The shared construction model and template catalog are not executable native integrations.

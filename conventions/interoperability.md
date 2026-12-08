@@ -1,8 +1,8 @@
 # Industry terminology and interoperability
 
-CORA provides organizational semantics above existing harness and protocol formats. It does not replace those formats or claim industry-wide adoption of its domain terminology.
+COBRA provides organizational semantics above existing harness and protocol formats. It does not replace those formats or claim industry-wide adoption of its domain terminology.
 
-| Existing convention | CORA mapping |
+| Existing convention | COBRA mapping |
 | --- | --- |
 | Agent Skills | A skill is an on-demand domain resource; use the established SKILL.md packaging rather than inventing a competing format. |
 | AGENTS.md | Repository instructions for coding agents; may carry or point to applicable effective governance and repository procedures. Not necessarily the domain charter. |
@@ -25,6 +25,13 @@ CORA provides organizational semantics above existing harness and protocol forma
 The open Agent Skills specification defines a named directory, SKILL.md with YAML name and description, and optional scripts, references and assets. Its progressive disclosure approach aligns with this standard's context model. A playbook is a procedure; a skill is one way to package a procedure and capability for agent discovery and activation.
 
 An implementation claiming conformance MUST document how native instruction hierarchy, context limits, tool permissions, identity, sessions and delegation map to this standard. Native system and safety restrictions cannot be overridden by domain files. Disclose unsupported controls rather than assuming files enforce them. Integration mappings SHOULD support portable identifiers, explicit status mappings and authorized access to external work and knowledge records.
+
+## Agent construction interoperability
+
+A COBRA agent manifest declares organizational semantics and authorized construction intent. It is not an executable runtime definition. Map it to a native harness or an existing portable specification when supported; retain native semantics and disclose gaps. See [construction](construction.md).
+
+- [Open Agent Specification](https://oracle.github.io/agent-spec/): candidate mapping for portable agent and workflow definitions; mapping is proposed, not implemented.
+- [Agent Skills](https://agentskills.io/specification): existing portable skill packaging; do not redefine it.
 
 ## External references
 

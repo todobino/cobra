@@ -1,12 +1,12 @@
-<p align="center"><img src="assets/cora-mark.svg" width="96" alt="CORA mark"></p>
+<p align="center"><img src="assets/cobra-mark.svg" width="96" alt="COBRA mark"></p>
 
-# CORA
+# COBRA
 
-**Conventions for Organizing and Running Agents**
+**Conventions for Organizing, Building and Running Agents**
 
 Open, harness-independent conventions for agentic systems.
 
-CORA is a practical reference for people and agents organizing work across different models, harnesses and tools. It defines a common vocabulary, a governance architecture and operating practices without requiring a particular vendor, model, task tracker or software stack.
+COBRA is a practical reference for people and agents organizing work and constructing agents across different models, harnesses and tools. It defines a common vocabulary, a governance architecture, agent construction conventions and operating practices without requiring a particular vendor, model, task tracker or software stack.
 
 ## Get started
 
@@ -15,16 +15,16 @@ Use the [installation guide](INSTALL.md) to choose prompt-only onboarding, a por
 For compatible Agent Skills harnesses, install the bootstrap skill:
 
 ```sh
-npx skills add todobino/cora --skill cora-bootstrap
+npx skills add todobino/cora --skill cobra-bootstrap
 ```
 
-Then ask your agent to use the cora-bootstrap skill. This installs an onboarding reference, not a runtime or permissions. It does not enable CORA feedback. Review the [installer requirements and limitations](INSTALL.md).
+Then ask your agent to use the cobra-bootstrap skill. This installs an onboarding reference, not a runtime or permissions. It does not enable COBRA feedback. Review the [installer requirements and limitations](INSTALL.md).
 
 ### Get started with one message
 
 Open your primary agent (or the agent you want to lead your workspace) and paste:
 
-> Help me adopt CORA (https://github.com/todobino/cora). Read README.md and SETUP.md, identify my harness, and follow its implementation in implementations/README.md. Determine whether I am establishing a root domain or attaching an executor to an existing organization, then guide me through the applicable setup. Ask me for missing decisions, propose changes for approval, and verify what was actually configured. Do not create extra agents, enable automations or expand permissions without authorization.
+> Help me adopt COBRA (https://github.com/todobino/cora). Read README.md and SETUP.md, identify my harness, and follow its implementation in implementations/README.md. Determine whether I am establishing a root domain or attaching an executor to an existing organization, then guide me through the applicable setup. Ask me for missing decisions, propose changes for approval, and verify what was actually configured. Do not create extra agents, enable automations or expand permissions without authorization.
 
 You do not need a GitHub account just to read the public conventions. If the agent cannot access GitHub, provide the relevant files directly. Existing workspaces should use migration mode rather than overwrite their rules.
 
@@ -43,7 +43,7 @@ You do not need a GitHub account just to read the public conventions. If the age
 | Personal agents | Lightweight | [Start](implementations/harnesses/personal-agents/README.md) |
 | Other harness | Select after discovery | [Start](implementations/harnesses/generic.md) |
 
-These guides are documentation-backed proposals or illustrative mappings, not live-validated support. See [profiles and acceptance criteria](implementations/profiles.md), the [implementation directory](implementations/README.md) and [roadmap](implementations/roadmap.md). An execution worker can attach to an existing CORA domain without creating its own root.
+These guides are documentation-backed proposals or illustrative mappings, not live-validated support. See [profiles and acceptance criteria](implementations/profiles.md), the [implementation directory](implementations/README.md) and [roadmap](implementations/roadmap.md). An execution worker can attach to an existing COBRA domain without creating its own root.
 
 The agent guides the setup. You approve your charter and any changes to permissions, agents or automations.
 
@@ -61,6 +61,16 @@ The agent guides the setup. You approve your charter and any changes to permissi
 | [Collaboration](conventions/collaboration.md) | Independent workspaces and shared work |
 | [Interoperability](conventions/interoperability.md) | Existing industry formats and terminology |
 | [Conformance](conventions/conformance.md) | Acceptance scenarios and implementation limitations |
+
+## Three pillars
+
+| Pillar | Scope |
+| --- | --- |
+| Organizing | Domains, governance, leadership, work and accountability |
+| Building | Agent archetypes, templates, manifests, capability packages and initialization |
+| Running | Execution, delegation, routines, verification and continuous improvement |
+
+Start with the [agent construction convention](conventions/construction.md), [agent lifecycle](conventions/agent-lifecycle.md), [archetypes](archetypes/README.md) and [capability packages](capabilities/README.md) when creating or modifying agents. COBRA builds on the original CORA conventions; all existing governance and work semantics are retained.
 
 ## Core architecture
 
@@ -123,16 +133,33 @@ The hierarchy is illustrative: intermediate levels may be omitted, and goals can
 
 See [work management](conventions/work.md) for the full vocabulary and relationships.
 
+### Building an agent
+
+```mermaid
+flowchart TD
+    N["Organizational need"] --> A["Archetype and template"]
+    A --> M["Proposed agent manifest"]
+    C["Capability packages"] --> M
+    G["Approved domain governance"] --> M
+    M --> H["Authorized harness configuration"]
+    H --> T["Acceptance tests"]
+    T --> V["Approved activation"]
+```
+
+An archetype suggests a design; a role assigns responsibility; a manifest identifies an actual agent. None grants authority on its own.
+
 ## Repository structure
 
 - [conventions/](conventions/architecture.md): normative conventions. MUST means required for conformance; SHOULD means recommended unless a justified exception applies; MAY means optional.
 - [implementations/](implementations/README.md): illustrative implementation mappings.
+- [archetypes/](archetypes/README.md): reusable agent design patterns.
+- [capabilities/](capabilities/README.md): composable recommended packages.
 - [resources/](resources/README.md): reusable templates and examples.
 - [skills/](skills/README.md): optional, domain-agnostic skills.
 - [routines/](routines/README.md): recommended recurring workflows.
 
 
-### How CORA fits together
+### How COBRA fits together
 
 ```mermaid
 flowchart TD
@@ -146,17 +173,17 @@ flowchart TD
     E --> V["Conformance checks + setup receipt"]
 ```
 
-CORA provides shared conventions and implementation guidance. The user's approved local charter and policies govern actual operation; resources support execution without becoming permanent context.
+COBRA provides shared conventions and implementation guidance. The user's approved local charter and policies govern actual operation; resources support execution without becoming permanent context.
 
-CORA is a living reference, not a runtime, formal standards body or certification program. Applying instructions alone does not enforce access controls. Implementers must accurately describe the controls they support.
+COBRA is a living reference, not a runtime, formal standards body or certification program. Applying instructions alone does not enforce access controls. Implementers must accurately describe the controls they support.
 
-## Help improve CORA
+## Help improve COBRA
 
-During setup, your agent can offer an optional [daily local feedback review](routines/cora-feedback.md). Participation is voluntary and off by default. External sharing requires separate explicit consent and a reviewed receiving service; no receiver or automatic uploader is currently available. See [CORA Feedback](feedback/README.md) for the proposed privacy-conscious reporting format.
+During setup, your agent can offer an optional [daily local feedback review](routines/cobra-feedback.md). Participation is voluntary and off by default. External sharing requires separate explicit consent and a reviewed receiving service; no receiver or automatic uploader is currently available. See [COBRA Feedback](feedback/README.md) for the proposed privacy-conscious reporting format.
 
 ## Related work
 
-[Kimble Work Theory (KWT)](https://github.com/todobino/work-theory) explores the broader organizational and work-management concepts that inform CORA. CORA remains usable independently.
+[Naturally Evolving Work Theory (NEWT)](https://github.com/todobino/work-theory) explores the broader organizational and work-management concepts that inform COBRA. COBRA remains usable independently.
 
 Created by Brian Kimble. Contributions and constructive criticism are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 

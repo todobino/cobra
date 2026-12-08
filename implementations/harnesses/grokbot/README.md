@@ -1,17 +1,17 @@
-# CORA for Grok Bot
+# COBRA for Grok Bot
 
 Profile: [Organizational](../../profiles.md).
 
 Status: documentation-backed implementation proposal, checked December 6, 2026. No end-to-end Grok Bot workspace has been tested from this repository yet.
 
-This guide is for the Grok Bot desktop/mobile agent product, not ordinary Grok chat or Grok Build. Follow [CORA Bootstrap](../../../SETUP.md).
+This guide is for the Grok Bot desktop/mobile agent product, not ordinary Grok chat or Grok Build. Follow [COBRA Bootstrap](../../../SETUP.md).
 
 ## Start here
 
 1. Open Grok Bot and create or select your primary Bot. If you already have an established workspace, use migration mode.
 2. Send your primary Bot the following message:
 
-> Adopt CORA from https://github.com/todobino/cora. Read SETUP.md and implementations/harnesses/grokbot/README.md. You are my proposed Root Domain Lead. Guide me through the root charter interview, draft my charter and domain manifest, ask me to approve them, and verify the setup. Keep existing rules intact until I approve changes. Do not create extra Bots, enable routines, connect accounts or change permissions without authorization.
+> Adopt COBRA from https://github.com/todobino/cora. Read SETUP.md and implementations/harnesses/grokbot/README.md. You are my proposed Root Domain Lead. Guide me through the root charter interview, draft my charter and domain manifest, ask me to approve them, and verify the setup. Keep existing rules intact until I approve changes. Do not create extra Bots, enable routines, connect accounts or change permissions without authorization.
 
 3. Answer its questions and approve the proposed charter and configuration. Follow the native manual steps the Bot cannot perform.
 4. Ask for a [bootstrap receipt](../../../resources/templates/bootstrap-receipt.md).
@@ -24,7 +24,7 @@ This guide is for the Grok Bot desktop/mobile agent product, not ordinary Grok c
 
 ## Native mapping
 
-| CORA | Grok Bot |
+| COBRA | Grok Bot |
 | --- | --- |
 | Workspace | The configured personal Bot environment |
 | Root Domain Lead | The designated primary Bot |
@@ -49,4 +49,8 @@ Personal Bots on the same account share files, sign-ins and compute. Treat domai
 - [Teams and enterprises](https://docs.grok.com/grok-bot/teams-and-enterprises)
 - [FAQ](https://docs.grok.com/grok-bot/faq)
 
-These sources describe platform capabilities, not verified CORA conformance. Features and plan restrictions may change.
+These sources describe platform capabilities, not verified COBRA conformance. Features and plan restrictions may change.
+
+## Agent construction
+
+Use the [construction convention](../../../conventions/construction.md) and [agent creation checklist](../../../resources/templates/agent-creation.md). Map the approved [agent manifest](../../../resources/templates/agent-manifest.json) to supported native settings; select optional archetypes and capability packages rather than installing everything. Test applicable [agent acceptance criteria](../../../resources/templates/agent-acceptance.md) before activation or material changes. Unsupported native features remain explicit limitations. No template grants access.

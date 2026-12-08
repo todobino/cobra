@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="COBRA mark">
+  <g fill="none" stroke="#777777" stroke-width="5" stroke-linecap="round">
+    <circle cx="40" cy="40" r="26"/>
+    <circle cx="40" cy="40" r="12"/>
+    <path d="M40 14V28 M40 52V66 M14 40H28 M52 40H66"/>
+  </g>
+</svg>

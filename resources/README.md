@@ -19,3 +19,11 @@ A domain may reference a knowledge base, playbook, skill, template or resource c
 
 - [Cross-harness execution assignment](templates/execution-assignment.md)
 - [Cross-harness execution receipt](templates/execution-receipt.md)
+
+## Agent construction
+
+- [Agent creation checklist](templates/agent-creation.md)
+- [Agent template](templates/agent-template.md)
+- [Agent manifest example](templates/agent-manifest.json)
+- [Agent acceptance receipt](templates/agent-acceptance.md)
+- [Archetype catalog](../archetypes/README.md) and [capability packages](../capabilities/README.md)

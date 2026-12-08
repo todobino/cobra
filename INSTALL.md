@@ -1,6 +1,6 @@
-# Install or adopt CORA
+# Install or adopt COBRA
 
-CORA is a framework and reference collection, not a runtime. A skill installation gives a compatible agent a discoverable onboarding procedure; it does not establish a charter, create agents, schedule routines, change permissions or enroll anyone in feedback.
+COBRA is a framework and reference collection, not a runtime. A skill installation gives a compatible agent a discoverable onboarding procedure; it does not establish a charter, create agents, schedule routines, change permissions or enroll anyone in feedback.
 
 ## Option 1: one-message onboarding (no terminal)
 
@@ -11,16 +11,16 @@ Use the starter prompt in [README.md](README.md) or the applicable [implementati
 For harnesses supported by the open [Agent Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md), run from the intended project:
 
 ```sh
-npx skills add todobino/cora --skill cora-bootstrap
+npx skills add todobino/cora --skill cobra-bootstrap
 ```
 
-The CLI requires its documented Node.js environment. Review the CLI package and source before execution; select only the intended agent and project scope. Do not use automatic confirmation or install every skill by default. The command uses a third-party installer with its own network requests and telemetry settings; see its [documentation](https://github.com/vercel-labs/skills#telemetry). CORA feedback remains off regardless of installer telemetry settings.
+The CLI requires its documented Node.js environment. Review the CLI package and source before execution; select only the intended agent and project scope. Do not use automatic confirmation or install every skill by default. The command uses a third-party installer with its own network requests and telemetry settings; see its [documentation](https://github.com/vercel-labs/skills#telemetry). COBRA feedback remains off regardless of installer telemetry settings.
 
-For reproducibility, replace the repository source with a reviewed release tag or full commit using the documented `owner/repo@revision` syntax and pin the CLI version according to your deployment policy. The unpinned command above follows the current public branch. A harness with native skill import can instead install [skills/cora-bootstrap](skills/cora-bootstrap/SKILL.md) according to its own documented procedure.
+For reproducibility, replace the repository source with a reviewed release tag or full commit using the documented `owner/repo@revision` syntax and pin the CLI version according to your deployment policy. The unpinned command above follows the current public branch. A harness with native skill import can instead install [skills/cobra-bootstrap](skills/cobra-bootstrap/SKILL.md) according to its own documented procedure.
 
-After installation, ask the agent: **Use the cora-bootstrap skill to guide me through adopting CORA.** Follow the same approval and verification steps as the prompt-only path. Skill discovery and actual execution vary by harness; if unsupported, use the prompt.
+After installation, ask the agent: **Use the cobra-bootstrap skill to guide me through adopting COBRA.** Follow the same approval and verification steps as the prompt-only path. Skill discovery and actual execution vary by harness; if unsupported, use the prompt.
 
-This command follows the installer documentation; end-to-end CORA skill installation has not yet been live-tested across harnesses.
+This command follows the installer documentation; end-to-end COBRA skill installation has not yet been live-tested across harnesses.
 
 ## Option 3: retrieve the reference repository
 

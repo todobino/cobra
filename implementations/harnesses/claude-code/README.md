@@ -1,4 +1,4 @@
-# CORA for Claude Code
+# COBRA for Claude Code
 
 **Profile:** Execution  
 **Status:** Documentation-backed implementation proposal; live validation pending. Documentation reviewed December 6, 2026. No tested version or edition asserted.
@@ -7,11 +7,11 @@ Local or cloud coding execution under approved repository instructions. See the 
 
 ## Start with one message
 
-> Help me adopt CORA from https://github.com/todobino/cora. Read implementations/harnesses/claude-code/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing CORA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
+> Help me adopt COBRA from https://github.com/todobino/cora. Read implementations/harnesses/claude-code/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing COBRA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
 
 ## Guided setup
 
-For a standalone workspace follow [CORA Bootstrap](../../../SETUP.md), [root charter interview](../../../resources/templates/root-charter-interview.md) and [root charter template](../../../resources/templates/root-charter.md). For an execution attachment use the [assignment packet](../../../resources/templates/execution-assignment.md) and the execution acceptance criteria rather than creating a competing root. Start with read-only discovery. If the agent cannot read CORA, provide the needed files directly.
+For a standalone workspace follow [COBRA Bootstrap](../../../SETUP.md), [root charter interview](../../../resources/templates/root-charter-interview.md) and [root charter template](../../../resources/templates/root-charter.md). For an execution attachment use the [assignment packet](../../../resources/templates/execution-assignment.md) and the execution acceptance criteria rather than creating a competing root. Start with read-only discovery. If the agent cannot read COBRA, provide the needed files directly.
 
 1. Open Claude Code in an authorized project. Inventory existing CLAUDE.md/AGENTS.md, rules, skills, hooks, MCP and permission settings; preserve approved contents.
 2. Choose standalone root bootstrap or attach to an existing organization. Store private charter and work records outside public source code. Add only a short approved reference and repository-specific guidance to CLAUDE.md (or the supported AGENTS.md convention); verify discovery in a fresh session.
@@ -21,7 +21,7 @@ For a standalone workspace follow [CORA Bootstrap](../../../SETUP.md), [root cha
 
 ## Native mapping
 
-| CORA concept | Native mapping or approach |
+| COBRA concept | Native mapping or approach |
 | --- | --- |
 | Workspace | Authorized project environment or attached execution surface |
 | Governance | CLAUDE.md/AGENTS.md reference plus trusted charter |
@@ -32,11 +32,11 @@ For a standalone workspace follow [CORA Bootstrap](../../../SETUP.md), [root cha
 
 ## Migration and upgrades
 
-Inventory approved instructions, roles, integrations, automations and records; save authorized snapshots and revisions without secrets. Propose a scoped diff and rollback plan, preserve stronger rules and canonical record IDs, pilot before rollout. Record adopted CORA revision. Review updates rather than blindly syncing prompts or changing permissions. Follow the [shared migration procedure](../../../SETUP.md).
+Inventory approved instructions, roles, integrations, automations and records; save authorized snapshots and revisions without secrets. Propose a scoped diff and rollback plan, preserve stronger rules and canonical record IDs, pilot before rollout. Record adopted COBRA revision. Review updates rather than blindly syncing prompts or changing permissions. Follow the [shared migration procedure](../../../SETUP.md).
 
 ## Definition of Done and verification
 
-Apply the [profile acceptance criteria](../../profiles.md) and the applicable [implementation criteria](../../implementation-requirements.md). For a standalone setup use the [bootstrap receipt](../../../resources/templates/bootstrap-receipt.md); for attached execution use the [execution receipt](../../../resources/templates/execution-receipt.md). These are predefined by CORA.
+Apply the [profile acceptance criteria](../../profiles.md) and the applicable [implementation criteria](../../implementation-requirements.md). For a standalone setup use the [bootstrap receipt](../../../resources/templates/bootstrap-receipt.md); for attached execution use the [execution receipt](../../../resources/templates/execution-receipt.md). These are predefined by COBRA.
 
 - Verify fresh-session instruction discovery and applicable governance revision.
 - Delegate a non-sensitive review to one custom agent and check its boundaries and results.
@@ -54,4 +54,8 @@ Repository instructions, auto memory and custom agent definitions are not a secu
 - [Claude Code overview](https://code.claude.com/docs/en/how-claude-code-works)
 - [Cloud execution](https://code.claude.com/docs/en/claude-code-on-the-web)
 
-Documentation describes the product; it does not demonstrate CORA conformance.
+Documentation describes the product; it does not demonstrate COBRA conformance.
+
+## Agent construction
+
+Use the [construction convention](../../../conventions/construction.md) and [agent creation checklist](../../../resources/templates/agent-creation.md). Map the approved [agent manifest](../../../resources/templates/agent-manifest.json) to supported native settings; select optional archetypes and capability packages rather than installing everything. Test applicable [agent acceptance criteria](../../../resources/templates/agent-acceptance.md) before activation or material changes. Unsupported native features remain explicit limitations. No template grants access.
