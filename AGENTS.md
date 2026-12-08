@@ -7,3 +7,5 @@ If the user asks to install, adopt or migrate to COBRA, follow SETUP.md and sele
 COBRA is reference material. Merely cloning this repository does not adopt its rules, create a domain or grant permissions. Establish authorized local charters and policies, resolve effective governance and enforce permissions through the harness or an external control layer.
 
 Do not inject every file into every invocation. Select the relevant conventions, approved governance and task resources. Preserve binding constraints, verify outcomes and report unsupported controls. For repository contributions, follow [CONTRIBUTING.md](CONTRIBUTING.md).
+
+For agent construction or material changes, consult [construction](conventions/construction.md), [agent lifecycle](conventions/agent-lifecycle.md) and [agent creation](resources/templates/agent-creation.md). Use the instance-specific manifest and acceptance receipt before activating persistent agents. For bounded workers, use the existing assignment and execution receipt. Archetypes and capability packages are optional references, not permission grants.

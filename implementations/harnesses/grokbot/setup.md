@@ -6,7 +6,7 @@ The user selects or creates the primary Bot using Grok Bot's native interface. T
 
 Prefer a private durable knowledge store. If the user has no external store yet, propose a private workspace file location with an export/migration plan and disclose the limitation. Do not require GitHub or a paid tracker. Never store local charters in the public COBRA repo. Use references rather than secret values.
 
-Once approved, record the canonical files and the source revision. Ask the primary Bot to retain a short role instruction and source pointers, not the entire repository. Current personal Bot documentation describes lasting role instructions through chat/memory rather than a separate description field. Use the native mechanism actually available to the user; inspect rather than assume a particular settings screen.
+Once approved, record the canonical files and the source revision. Prepare the primary Bot's [agent manifest](../../../resources/templates/agent-manifest.json), map supported native settings and complete the [agent acceptance receipt](../../../resources/templates/agent-acceptance.md) before activating its verified scope. Ask the primary Bot to retain a short role instruction and source pointers, not the entire repository. Current personal Bot documentation describes lasting role instructions through chat/memory rather than a separate description field. Use the native mechanism actually available to the user; inspect rather than assume a particular settings screen.
 
 ### Proposed primary Bot standing instruction
 
@@ -18,7 +18,7 @@ The instruction is not a security boundary. For sensitive actions, configure and
 
 ### Optional expansion
 
-Start with one Bot holding all three root roles when appropriate. If the user approves additional persistent roles, create Bots through the native interface or supported agent creation capability. Give each its authorized role, domain ID, governance pointer, scoped work/knowledge sources and escalation route. Confirm its access in a separate invocation. Assign sidebar labels/sections for navigation if useful, but they are not authorization.
+Start with one Bot holding all three root roles when appropriate. If the user approves additional persistent roles, create Bots through the native interface or supported agent creation capability. Give each its authorized role, domain ID, governance pointer, scoped work/knowledge sources and escalation route. Use the [agent creation checklist](../../../resources/templates/agent-creation.md), then confirm its access in a separate invocation and verify applicable acceptance criteria. Assign sidebar labels/sections for navigation if useful, but they are not authorization.
 
 ## Existing workspace migration
 

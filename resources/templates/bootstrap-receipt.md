@@ -9,6 +9,7 @@ This is COBRA's predefined workspace bootstrap Definition of Done and evidence r
 - Approved charter location, revision and approval evidence:
 - Domain manifest location:
 - Canonical work record / knowledge base (or deferred):
+- Primary agent manifest / configuration revision / acceptance receipt:
 - Role assignments:
 - Native instruction entrypoint:
 - Runtime permission/approval controls:
@@ -26,6 +27,7 @@ For each check record status (verified, instruction-only, human-gated, failed, n
 | Check | Evidence / status |
 | --- | --- |
 | One root domain; lead and human authority identified | |
+| Primary agent's construction or migration mapped to an approved manifest and applicable agent acceptance checks pass | |
 | Approved charter can be reopened from a new invocation | |
 | Effective governance revision and scope identified | |
 | Casual question does not create a task by default | |
@@ -41,7 +43,7 @@ For each check record status (verified, instruction-only, human-gated, failed, n
 
 The agent evaluates the predefined checks. The user approves local governance, confirms outstanding decisions and may review the evidence; the user does not need to design a new Definition of Done.
 
-Required bootstrap checks must be verified for the activated scope: approved canonical root charter and identified lead/human authority; persistent access and effective governance in a fresh invocation; correct work classification and sample goal behavior; authorization boundaries and privacy limitations; no unauthorized activation; and preservation of existing approved constraints if migrating. A verified human gate may be used for an affected capability when permitted. Optional integrations, additional roles and routines may be deferred; record them explicitly. Do not activate capabilities whose required authorization or governance controls remain unresolved.
+Required bootstrap checks must be verified for the activated scope: approved canonical root charter and identified lead/human authority; applicable primary-agent acceptance checks; persistent access and effective governance in a fresh invocation; correct work classification and sample goal behavior; authorization boundaries and privacy limitations; no unauthorized activation; and preservation of existing approved constraints if migrating. A verified human gate may be used for an affected capability when permitted. Optional integrations, additional roles and routines may be deferred; record them explicitly. Do not activate capabilities whose required authorization or governance controls remain unresolved.
 
 Overall status: draft / partially configured / configured with limitations / bootstrap verified for declared scope. Record the decision, evidence, activated scope and outstanding items. A usable limited setup is not automatically full COBRA conformance. A receipt is not formal COBRA certification.
 

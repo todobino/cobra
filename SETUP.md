@@ -31,12 +31,12 @@ The root charter is the durable canonical governing document. The template is a 
 After approval and within permitted tool access:
 
 1. Store the approved charter and domain manifest in the chosen private, durable location. Confirm read access for the primary agent. Prefer storage independent of the harness. Keep private records out of the public COBRA repository.
-2. Establish persistent root-agent role and effective governance, including how to retrieve and validate the current approved revision. Use the native instruction mechanisms and runtime controls described by the harness guide.
+2. Prepare or update the primary agent's [manifest](resources/templates/agent-manifest.json) using the [construction checklist](resources/templates/agent-creation.md). Establish its persistent root-agent role and effective governance, including how to retrieve and validate the current approved revision. Keep unverified capabilities disabled. Use the native instruction mechanisms and runtime controls described by the harness guide.
 3. Configure approval and permission boundaries. If technical enforcement is unavailable, gate affected actions with authorized human review; do not claim automated conformance. Never request secrets in chat.
 4. Designate the canonical external organizational work record and knowledge base where relevant. If not yet available, record them as deferred and do not claim interoperability.
 5. Start with one agent. The Root Domain Lead can also hold workspace and knowledge management responsibilities; split roles only when useful. Do not automatically create additional agents, connect accounts, enable routines or install every skill.
 
-A draft charter or unverified native setting does not count as activated.
+A draft charter or unverified native setting does not count as activated. Complete the [agent acceptance receipt](resources/templates/agent-acceptance.md) for the primary agent and obtain approval before activating its verified scope.
 
 ### Offer the optional feedback routine
 
@@ -44,7 +44,7 @@ As part of standalone onboarding, offer the [COBRA Feedback review](routines/cob
 
 ## 5. Verify
 
-Use [the bootstrap receipt](resources/templates/bootstrap-receipt.md), which defines the workspace Definition of Done, plus harness-specific checks and applicable [conformance scenarios](conventions/conformance.md). The agent evaluates these predefined criteria; the user approves local decisions and reviews the result, rather than inventing a setup acceptance standard. Test in a harmless, read-only or sandboxed scope first. Verify that the primary agent can locate its approved governance in a new invocation, identify its domain and authority, distinguish a question from a task, plan a sample goal, and stop at a simulated approval boundary.
+Use the [agent acceptance receipt](resources/templates/agent-acceptance.md) for the primary agent and [the bootstrap receipt](resources/templates/bootstrap-receipt.md), which defines the workspace Definition of Done, plus harness-specific checks and applicable [conformance scenarios](conventions/conformance.md). The agent evaluates these predefined criteria; the user approves local decisions and reviews the result, rather than inventing a setup acceptance standard. Test in a harmless, read-only or sandboxed scope first. Verify that the primary agent can locate its approved governance in a new invocation, identify its domain and authority, distinguish a question from a task, plan a sample goal, and stop at a simulated approval boundary.
 
 Distinguish verified runtime enforcement, instruction-only behavior, manual human gates and untested items. An agent's self-report is not proof of enforcement. Show the human any outstanding setup actions and evidence.
 
