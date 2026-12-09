@@ -11,7 +11,7 @@ This guide is for the Grok Bot desktop/mobile agent product, not ordinary Grok c
 1. Open Grok Bot and create or select your primary Bot. If you already have an established workspace, use migration mode.
 2. Send your primary Bot the following message:
 
-> Adopt COBRA from https://github.com/todobino/cora. Read SETUP.md and implementations/harnesses/grokbot/README.md. You are my proposed Root Domain Lead. Guide me through the root charter interview, draft my charter and domain manifest, ask me to approve them, and verify the setup. Keep existing rules intact until I approve changes. Do not create extra Bots, enable routines, connect accounts or change permissions without authorization.
+> Adopt COBRA from https://github.com/todobino/cobra. Read SETUP.md and implementations/harnesses/grokbot/README.md. You are my proposed Root Domain Lead. Guide me through the root charter interview, draft my charter and domain manifest, ask me to approve them, and verify the setup. Keep existing rules intact until I approve changes. Do not create extra Bots, enable routines, connect accounts or change permissions without authorization.
 
 3. Answer its questions and approve the proposed charter and configuration. Follow the native manual steps the Bot cannot perform.
 4. Ask for a [bootstrap receipt](../../../resources/templates/bootstrap-receipt.md).

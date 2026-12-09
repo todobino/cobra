@@ -4,7 +4,7 @@ Use this when a dedicated harness guide is unavailable. It is an illustrative ma
 
 ## Starter prompt
 
-> Adopt COBRA from https://github.com/todobino/cora. Read SETUP.md and implementations/harnesses/generic.md. Identify my workspace and available capabilities, interview me to create a root charter, and propose a minimum viable setup. Ask before making consequential changes. Verify the actual configuration and disclose unsupported controls.
+> Adopt COBRA from https://github.com/todobino/cobra. Read SETUP.md and implementations/harnesses/generic.md. Identify my workspace and available capabilities, interview me to create a root charter, and propose a minimum viable setup. Ask before making consequential changes. Verify the actual configuration and disclose unsupported controls.
 
 ## Setup mapping
 

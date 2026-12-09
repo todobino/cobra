@@ -7,7 +7,7 @@ Hosted general-purpose work and project execution; not Codex or Dots. See the [i
 
 ## Start with one message
 
-> Help me adopt COBRA from https://github.com/todobino/cora. Read implementations/harnesses/chatgpt-work/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing COBRA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
+> Help me adopt COBRA from https://github.com/todobino/cobra. Read implementations/harnesses/chatgpt-work/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing COBRA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
 
 ## Guided setup
 

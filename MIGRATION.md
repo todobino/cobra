@@ -10,6 +10,6 @@ COBRA (Conventions for Organizing, Building and Running Agents) expands the orig
 4. Review affected scheduled routines and references. The current feedback routine is [COBRA Feedback](routines/cobra-feedback.md); the old path points to it. No new scheduler, collection or sharing is authorized by the rename.
 5. Update any external references when repository names change, review all native integrations, and record the approved revision and acceptance evidence.
 
-Repository renames should preserve history, not create replacement repositories. Use the existing public repository links until the owner changes the GitHub repository settings, then update explicit clone and installer URLs. Avoid reusing former repository names because doing so may break redirects.
+Both repositories have been renamed in place, preserving history. Use https://github.com/todobino/cobra and https://github.com/todobino/newt for new references, clones and installations. Avoid reusing former repository names because doing so may break redirects.
 
 The name change does not issue verification credentials or establish a live feedback service. See [verification roadmap](verification/README.md).

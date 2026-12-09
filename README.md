@@ -15,7 +15,7 @@ Use the [installation guide](INSTALL.md) to choose prompt-only onboarding, a por
 For compatible Agent Skills harnesses, install the bootstrap skill:
 
 ```sh
-npx skills add todobino/cora --skill cobra-bootstrap
+npx skills add todobino/cobra --skill cobra-bootstrap
 ```
 
 Then ask your agent to use the cobra-bootstrap skill. This installs an onboarding reference, not a runtime or permissions. It does not enable COBRA feedback. Review the [installer requirements and limitations](INSTALL.md).
@@ -24,7 +24,7 @@ Then ask your agent to use the cobra-bootstrap skill. This installs an onboardin
 
 Open your primary agent (or the agent you want to lead your workspace) and paste:
 
-> Help me adopt COBRA (https://github.com/todobino/cora). Read README.md and SETUP.md, identify my harness, and follow its implementation in implementations/README.md. Determine whether I am establishing a root domain or attaching an executor to an existing organization, then guide me through the applicable setup. Ask me for missing decisions, propose changes for approval, and verify what was actually configured. Do not create extra agents, enable automations or expand permissions without authorization.
+> Help me adopt COBRA (https://github.com/todobino/cobra). Read README.md and SETUP.md, identify my harness, and follow its implementation in implementations/README.md. Determine whether I am establishing a root domain or attaching an executor to an existing organization, then guide me through the applicable setup. Ask me for missing decisions, propose changes for approval, and verify what was actually configured. Do not create extra agents, enable automations or expand permissions without authorization.
 
 You do not need a GitHub account just to read the public conventions. If the agent cannot access GitHub, provide the relevant files directly. Existing workspaces should use migration mode rather than overwrite their rules.
 
@@ -191,7 +191,7 @@ Existing installations retain their approved governance and records. Review the 
 
 ## Related work
 
-[Naturally Evolving Work Theory (NEWT)](https://github.com/todobino/work-theory) explores the broader organizational and work-management concepts that inform COBRA. COBRA remains usable independently.
+[Naturally Evolving Work Theory (NEWT)](https://github.com/todobino/newt) explores the broader organizational and work-management concepts that inform COBRA. COBRA remains usable independently.
 
 Created by Brian Kimble. Contributions and constructive criticism are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 

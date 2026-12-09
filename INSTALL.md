@@ -11,7 +11,7 @@ Use the starter prompt in [README.md](README.md) or the applicable [implementati
 For harnesses supported by the open [Agent Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md), run from the intended project:
 
 ```sh
-npx skills add todobino/cora --skill cobra-bootstrap
+npx skills add todobino/cobra --skill cobra-bootstrap
 ```
 
 The CLI requires its documented Node.js environment. Review the CLI package and source before execution; select only the intended agent and project scope. Do not use automatic confirmation or install every skill by default. The command uses a third-party installer with its own network requests and telemetry settings; see its [documentation](https://github.com/vercel-labs/skills#telemetry). COBRA feedback remains off regardless of installer telemetry settings.
@@ -25,7 +25,7 @@ This command follows the installer documentation; end-to-end COBRA skill install
 ## Option 3: retrieve the reference repository
 
 ```sh
-git clone https://github.com/todobino/cora.git
+git clone https://github.com/todobino/cobra.git
 ```
 
 This creates a local reference checkout. Review and pin the intended revision, then ask the agent to read its README.md and SETUP.md. Keep private workspace governance and records outside a public checkout. Do not copy every document into persistent agent context.
@@ -36,4 +36,4 @@ Review upstream changes before adoption. Updating or removing the skill or check
 
 ## Existing CORA installations
 
-Review [migration](MIGRATION.md). The preferred skill is now `cobra-bootstrap`; the old `cora-bootstrap` entry point remains a compatibility reference. Repository URLs remain unchanged until the owner renames them. Do not automatically enable new agents, tools or feedback during an upgrade.
+Review [migration](MIGRATION.md). The preferred skill is now `cobra-bootstrap`; the old `cora-bootstrap` entry point remains a compatibility reference. The canonical repository is now `todobino/cobra`; use the current URL in new installations. Do not automatically enable new agents, tools or feedback during an upgrade.

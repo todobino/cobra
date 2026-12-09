@@ -24,7 +24,7 @@ Start with one Bot holding all three root roles when appropriate. If the user ap
 
 Send the existing primary Bot this read-only request:
 
-> Audit this workspace against COBRA without modifying anything. Read https://github.com/todobino/cora and its Grok Bot implementation. Inventory current Bots and roles, logical domains, charter/policy sources, standing instructions, routines, work and knowledge records, permissions and sync dependencies. Do not disclose secret values. Map existing objects to COBRA terms. Identify contradictions, missing root governance, isolation gaps and obsolete instructions. Return an evidence-linked migration plan, not changes.
+> Audit this workspace against COBRA without modifying anything. Read https://github.com/todobino/cobra and its Grok Bot implementation. Inventory current Bots and roles, logical domains, charter/policy sources, standing instructions, routines, work and knowledge records, permissions and sync dependencies. Do not disclose secret values. Map existing objects to COBRA terms. Identify contradictions, missing root governance, isolation gaps and obsolete instructions. Return an evidence-linked migration plan, not changes.
 
 Review the audit with the accountable human. Preserve approved rules, task IDs and current records. Translate existing roles to Root Domain Lead, Workspace Manager, Knowledge Manager and Domain Lead without necessarily renaming Bots. Map existing domain rules to charter/policies. Verify parent relationships and effective governance. Propose changes to old synchronization paths and redundant instructions rather than deleting them automatically.
 
