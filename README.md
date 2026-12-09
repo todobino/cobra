@@ -62,6 +62,7 @@ The agent guides the setup. You approve your charter and any changes to permissi
 | [Operations](conventions/operations.md) | Approvals, verification, logging and routines |
 | [Collaboration](conventions/collaboration.md) | Independent workspaces and shared work |
 | [Interoperability](conventions/interoperability.md) | Existing industry formats and terminology |
+| [External standards and comparisons](references/README.md) | Related specifications, academic prior art and improvement candidates |
 | [Conformance](conventions/conformance.md) | Acceptance scenarios and implementation limitations |
 
 ## Three pillars
@@ -161,6 +162,7 @@ An archetype suggests a design; a role assigns responsibility; a manifest identi
 - [routines/](routines/README.md): recommended recurring workflows.
 - [feedback/](feedback/README.md): voluntary zero-token feedback conventions.
 - [verification/](verification/README.md): proposed evidence-based verification program.
+- [references/](references/README.md): external standards, prior art and comparative research.
 
 
 ### How COBRA fits together
@@ -188,6 +190,10 @@ During setup, your agent can offer an optional [daily local feedback review](rou
 ## Migration from CORA
 
 Existing installations retain their approved governance and records. Review the [migration guide](MIGRATION.md) before adopting the new skill or construction conventions.
+
+## External standards and prior art
+
+COBRA is designed to complement existing agent specifications and protocols rather than duplicate them. Explore the [reference catalog](references/README.md), [comparative review](references/comparison.md) and [proposed improvements](references/improvement-candidates.md), including Moise, Oracle Agent Spec, Standard Agent Specification, OASF and A2A. These are research references, not claims of tested integration.
 
 ## Related work
 

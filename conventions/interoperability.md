@@ -33,6 +33,10 @@ A COBRA agent manifest declares organizational semantics and authorized construc
 - [Open Agent Specification](https://oracle.github.io/agent-spec/): candidate mapping for portable agent and workflow definitions; mapping is proposed, not implemented.
 - [Agent Skills](https://agentskills.io/specification): existing portable skill packaging; do not redefine it.
 
+## Further research and proposed mappings
+
+The [external standards catalog](../references/README.md) distinguishes organizational models, runtime specifications, metadata schemas, protocols and implementation guidance. The [comparative review](../references/comparison.md) identifies possible mappings and limitations; [improvement candidates](../references/improvement-candidates.md) remain proposals, not new conformance requirements. An A2A remote task, OASF expertise domain or native execution component must not be treated as equivalent to a COBRA organizational task, governance domain or authorized agent without an explicit mapping.
+
 ## External references
 
 - [Agent Skills specification](https://agentskills.io/specification)
