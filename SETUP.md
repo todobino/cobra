@@ -40,7 +40,7 @@ A draft charter or unverified native setting does not count as activated. Comple
 
 ### Offer the optional feedback routine
 
-As part of standalone onboarding, offer the [COBRA Feedback review](routines/cobra-feedback.md) once. Recommend a daily deterministic local review for active workspaces, but do not activate it without approval. No automatic review may consume user model tokens. If a reviewed collector or non-inference scheduler is unavailable, defer automation or offer manual feedback. Explain the [separate feedback sharing choice](feedback/README.md); external sharing is unavailable until a reviewed receiving service exists. Record the choice, approved scope and schedule (if any) in the bootstrap receipt. Declining or deferring does not block setup. Attached executors defer to their existing lead.
+As part of standalone onboarding, offer the [COBRA Feedback review](routines/cobra-feedback.md) once. Recommend a daily deterministic local review for active workspaces, but do not activate it without approval. No automatic review may consume user model tokens. If a reviewed collector or non-inference scheduler is unavailable, defer automation or offer manual feedback. Explain the [separate feedback sharing choice](feedback/README.md); external sharing is unavailable until a reviewed receiving service exists. Record the choice, approved scope and schedule (if any) in the bootstrap receipt. Declining or deferring does not block setup. Attached executors defer to their existing coordinator.
 
 ## 5. Verify
 

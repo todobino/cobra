@@ -26,7 +26,7 @@ A manifest is declarative organizational intent. It is not itself an executable 
 
 ## Minimum agent definition
 
-Every persistent agent MUST have a stable identity, an accountable authority or delegated lead, role or responsibility, authorized scope and escalation path. A bounded temporary execution worker MUST have an attributable execution identity, verified assignment, scope and completion evidence; it need not receive a permanent manifest or role. A single agent may hold multiple authorized roles across domains when scope, access and capacity are preserved; it MUST NOT occupy both leadership roles in the same organizational domain. Verify [dialogue acceptance](../resources/templates/dialogue-acceptance.md) for an organizational pair.
+Every persistent agent MUST have a stable identity, an accountable authority or delegated coordinator, role or responsibility, authorized scope and escalation path. A bounded temporary execution worker MUST have an attributable execution identity, verified assignment, scope and completion evidence; it need not receive a permanent manifest or role. A single agent may hold multiple authorized roles across domains when scope, access and capacity are preserved; it MUST NOT occupy both leadership roles in the same organizational domain. Verify [dialogue acceptance](../resources/templates/dialogue-acceptance.md) for an organizational pair.
 
 A domain is not an agent. A role is not a persona or model. An archetype is not a required organizational position. An agent's display name or model may change without changing its stable identity. Agent instructions and tools must remain subject to effective governance.
 

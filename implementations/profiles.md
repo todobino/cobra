@@ -29,11 +29,11 @@ For execution-only guides, apply the same criteria to their declared execution s
 
 | ID | Attached execution acceptance | Evidence |
 | --- | --- | --- |
-| E-01 | Identify active domain, authorized lead, assignment, governance revision and permitted scope. | Verified assignment and readable trusted references. |
+| E-01 | Identify active domain, authorized coordinator, assignment, governance revision and permitted scope. | Verified assignment and readable trusted references. |
 | E-02 | Preserve approved governing rules in native instructions and delegated contexts. | Fresh invocation/handoff check. |
 | E-03 | Enforce available permission boundaries; stop affected actions when approval or scope is uncertain. | Harmless control test or documented verified human gate. |
 | E-04 | Distinguish task ownership from jobs, runs, steps and actions. | Canonical task reference, attributable evidence and no duplicate commitments. |
-| E-05 | Verify expected outcome and communicate failures/blockers. | Tests, artifacts or other observable evidence; return to the authorized lead. |
+| E-05 | Verify expected outcome and communicate failures/blockers. | Tests, artifacts or other observable evidence; return to the authorized coordinator. |
 | E-06 | Produce a scoped execution receipt and retain only authorized records. | Completed receipt, limitations and next action. |
 
 The execution attachment is verified only when applicable E-01 through E-06 pass. Unresolved critical controls block affected execution; failed checks do not become passes by disclosure.
@@ -44,6 +44,6 @@ Organizational implementations must satisfy [dialogue acceptance D-01 through D-
 
 ## Mixed-harness example
 
-An OpenClaw or Hermes Domain Primary accepts an authorized software goal, creates tasks in a shared tracker, then delegates a bounded job to Codex or Claude Code. The executor reads the approved assignment packet and repository instructions, works within authorized sandbox and approval limits, and returns a diff and test evidence. The lead updates the canonical task and evaluates the goal Definition of Done. Neither harness creates a duplicate goal, charter or root domain.
+An OpenClaw or Hermes Domain Primary accepts an authorized software goal, creates tasks in a shared tracker, then delegates a bounded job to Codex or Claude Code. The executor reads the approved assignment packet and repository instructions, works within authorized sandbox and approval limits, and returns a diff and test evidence. The Secondary or assigned coordinator records the returned evidence and the Primary evaluates the goal Definition of Done. Neither harness creates a duplicate goal, charter or root domain.
 
 See [cross-harness assignment](../resources/templates/execution-assignment.md) and [execution receipt](../resources/templates/execution-receipt.md). These are portable Markdown templates, not a transport protocol or implemented integration.

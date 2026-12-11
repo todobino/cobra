@@ -87,7 +87,7 @@ Resolve applicable governance before execution, retrieve resources as needed and
 
 A domain can contain other domains, regardless of depth. Each organizational domain has its own charter, Primary and independently schedulable Secondary. Specialists and additional management roles are optional. Personal and standalone execution profiles may have a single Primary. Binding governance is inherited, but access to data and tools is not automatically inherited.
 
-~~~mermaid
+```mermaid
 flowchart TD
     W["Workspace"] --> R["Root domain"]
     R --> RC["Charter and policies"]
@@ -107,13 +107,13 @@ flowchart TD
     B --> BP["Primary"]
     B --> BS["Secondary"]
     BP <-->|Dialogue| BS
-~~~
+```
 
 This is an illustrative workspace, not a required roster. Knowledge bases, work records and other resources can be linked to each domain within its authorized scope. See [architecture](conventions/architecture.md) and [governance](conventions/governance.md).
 
 ### Dialogue-driven work
 
-~~~mermaid
+```mermaid
 flowchart TD
     H["Human goal"] --> P["Domain Primary"]
     P -->|Delegate| S["Domain Secondary"]
@@ -125,11 +125,11 @@ flowchart TD
     D -->|Yes| A["Required acceptance and close"]
     S -. "Waiting: no inference" .-> E["Event or checkpoint"]
     E --> S
-~~~
+```
 
 A [dialogue](conventions/dialogue.md) persists independently of chat. Meaningful events reactivate the next participant; review includes evidence and procedural obligations. The Primary remains available while delegated work runs. Idle dialogues do not consume model calls, and budgets and stop conditions prevent uncontrolled loops.
 
-## Organizational work and agent execution
+### Organizational work and agent execution
 
 Organizational work describes intended outcomes and accountable plans. Agent execution describes the jobs, runs and actions that realize them.
 
