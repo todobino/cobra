@@ -2,7 +2,7 @@
 
 ## Charter and policies
 
-Each domain MUST maintain exactly one authoritative charter, defining its identity, purpose, accountable human authority, lead, delegated scope, prohibited actions, boundaries and change authority. A charter MUST be durable and changed only by authorized, deliberate amendment. Store the local charter only; refer to ancestor charters by identity rather than copying their text.
+Each domain MUST maintain exactly one authoritative charter, defining its identity, purpose, accountable human authority, Primary and applicable Secondary, delegated scope, prohibited actions, boundaries and change authority. A charter MUST be durable and changed only by authorized, deliberate amendment. Store the local charter only; refer to ancestor charters by identity rather than copying their text.
 
 Policies are optional and may be edited more frequently. Adopted policies MUST declare their scope and authority. A policy rule is binding by default; an explicitly declared default may be replaced by a permitted descendant within scope. Policies cannot contradict a charter, including a local charter. A resource or task cannot grant authority.
 
@@ -32,6 +32,8 @@ Before each relevant invocation, determine active domain, trusted charter/policy
 Cache resolution only when keyed by relevant governance revisions, ancestry, identity and execution scope; invalidate on changes or revoked authorization. Recheck current permissions and approval validity at sensitive execution boundaries. Identical meaning may be deduplicated; arbitrary summarization must never remove or weaken binding constraints. If deterministic resolution cannot understand prose conflicts, require an authorized review before activation rather than trusting an LLM to decide its own authority.
 
 The resolver can be an application service, generated manifest or documented manual procedure in a limited harness. Manual resolution is not equivalent to automated enforcement. Keep permissions, credential scopes, approvals and audit requirements in enforceable runtime controls. Model instructions alone are not a security boundary.
+
+Dialogue continuation and delegation MUST revalidate effective governance and approvals; a participant, event, message or scheduler cannot confer authority. See [dialogue](dialogue.md).
 
 ## Governance changes
 

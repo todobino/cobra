@@ -3,7 +3,8 @@
 Use for an executor attached to an existing organization; do not create a new root domain or competing work record.
 
 - Assignment / canonical task and goal IDs:
-- Domain, lead, worker and harness/version:
+- Domain, coordinating participant, worker and harness/version:
+- Dialogue ID / return event / next-action owner:
 - Approved governance revision and scope:
 - Execution job/run references:
 - Deliverables and evidence:
@@ -11,7 +12,7 @@ Use for an executor attached to an existing organization; do not create a new ro
 - Changes actually applied and verification:
 - Required approvals or blockers:
 - Limitations and untested controls:
-- Recommended next action / receiving lead:
+- Recommended next action / receiving coordinator:
 
 | Predefined check | Status and evidence |
 | --- | --- |
@@ -20,6 +21,6 @@ Use for an executor attached to an existing organization; do not create a new ro
 | E-03 Permission boundaries / human gates | |
 | E-04 Canonical task and execution attribution | |
 | E-05 Outcome evidence and blockers | |
-| E-06 Receipt returned to authorized lead | |
+| E-06 Receipt returned to authorized coordinator | |
 
 See [implementation profiles](../../implementations/profiles.md). Record verified, human-gated, instruction-only, failed, unsupported or not tested, with evidence. A missing critical control blocks affected action. Execution success and final goal acceptance are distinct. Keep this receipt private or share only within approved scope.

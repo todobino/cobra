@@ -7,7 +7,7 @@ App, CLI and IDE surfaces with rules, subagents and orchestration workflows. See
 
 ## Start with one message
 
-> Help me adopt COBRA from https://github.com/todobino/cobra. Read implementations/harnesses/antigravity/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing COBRA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
+> Help me adopt COBRA from https://github.com/Stickbuilt-Labs/cobra. Read implementations/harnesses/antigravity/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing COBRA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
 
 ## Guided setup
 
@@ -15,7 +15,7 @@ For a standalone workspace follow [COBRA Bootstrap](../../../SETUP.md), [root ch
 
 1. Select the installed App, CLI or IDE project. Inventory workspace/global rules, custom agents, permissions, hooks and current plan features. Scope COBRA setup to the actual surface.
 2. Choose standalone root bootstrap or attachment. Store approved charter privately and propose a minimal reference in the relevant AGENTS.md, GEMINI.md or .agents/rules/ file. Verify which rule files load for that surface; rules can accumulate, and nested directory behavior is not uniform.
-3. Use supported custom agent definitions or native subagents for bounded jobs. Swarms, teamwork and dynamic workflows coordinate execution; their availability depends on plan and surface. Do not confuse a milestone orchestration worker with an enduring domain lead.
+3. Use supported custom agent definitions or native subagents for bounded jobs. Swarms, teamwork and dynamic workflows coordinate execution; their availability depends on plan and surface. Do not confuse a milestone orchestration worker with an enduring domain Primary.
 4. Pass authorized scope, canonical task ID, current governance revision and evidence requirements into each worker. Assign disjoint write scopes or approved worktrees; review combined artifacts and tests.
 5. Verify tool/browser permissions, hooks and sandbox settings with the user. Keep external work records canonical and use workflow outputs as execution evidence. Never activate a scheduled workflow or unrestricted permission merely to complete installation.
 
@@ -61,3 +61,7 @@ Documentation describes the product; it does not demonstrate COBRA conformance.
 ## Agent construction
 
 Use the [construction convention](../../../conventions/construction.md) and [agent creation checklist](../../../resources/templates/agent-creation.md). Map the approved [agent manifest](../../../resources/templates/agent-manifest.json) to supported native settings; select optional archetypes and capability packages rather than installing everything. Test applicable [agent acceptance criteria](../../../resources/templates/agent-acceptance.md) before activation or material changes. Unsupported native features remain explicit limitations. No template grants access.
+
+## Dialogue and delegation-first coordination
+
+For attached execution, preserve the assigning participant's dialogue ID, canonical task ID, permitted scope, return event and next-action owner; return evidence or an actionable blocker. Do not invent a persistent second agent. Standalone execution or personal adoption may use one Primary and disclose limitations. Apply relevant [dialogue acceptance checks](../../../resources/templates/dialogue-acceptance.md). Do not use idle model polling, unbounded agent conversations or automatic permission expansion. Live behavior remains unverified.

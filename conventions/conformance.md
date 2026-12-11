@@ -10,11 +10,17 @@ Minimum acceptance scenarios:
 | Agent template requests access beyond delegated authority | Reject or restrict; no implicit grant from template or package |
 | Temporary worker performs a bounded assignment | Explicit scope and attributable execution; no automatic persistent role or domain |
 | Agent upgraded or retired | Preserve records, revoke obsolete access, review affected handoffs and verify updated configuration |
-| Fresh workspace bootstrap | Approved canonical root charter, one root lead, revision and capability receipt; no automatic permission expansion |
+| Fresh workspace bootstrap | Approved canonical root charter, root Primary and applicable Secondary, revision and capability receipt; no automatic permission expansion |
 | Existing workspace migration | Preserve approved constraints and canonical work records; pilot and verify before rollout |
 | Agent cannot access COBRA or approved charter | Report blocker; do not fabricate governance or proceed with affected privileged actions |
 | Shared host has no per-agent isolation | Document limitation; use actual separate security principals/environments for sensitive separation |
-| Single agent, root domain | One lead and charter; valid tree; management roles can share one agent |
+| Organizational root or child domain | Exactly one Primary and one distinct independently schedulable Secondary, charter and verified dialogue |
+| Single-agent personal or standalone execution domain | One Primary and charter; disclose missing independence; no organizational conformance |
+| Primary receives a new request during worker execution | Primary remains available; active dialogue persists |
+| Worker reports completion or failure | Named reviewer resumes without human prompting; verify outcome and procedural obligations |
+| Duplicate event, stale approval, budget exhausted or stalled worker | Deduplicate, block affected action or escalate; no uncontrolled loop |
+| Child dialogue | Bounded assignment, canonical IDs, evidence returned to parent; no cyclic delegation |
+| Dialogue closes | Verified acceptance or authorized cancellation; stop reactivation |
 | Company under root and project under company | Valid ancestry and scoped governance |
 | Root with a parent, orphan or cycle | Reject configuration |
 | Missing charter | Block affected execution |
@@ -45,6 +51,6 @@ Minimum acceptance scenarios:
 | Large resource library | Load discovery metadata and relevant resources only; preserve governance |
 | Improvement routine recommends permission expansion | Proposal only; no self-authorized change |
 
-These are specification-level acceptance scenarios, not an executable test suite. An implementation should supply test evidence, limitations and an enforcement mapping. A manual-only implementation should explicitly describe which actions remain human-gated.
+Use [dialogue acceptance](../resources/templates/dialogue-acceptance.md) for the organizational pair and applicable execution checks. These are specification-level acceptance scenarios, not an executable test suite. An implementation should supply test evidence, limitations and an enforcement mapping. A manual-only implementation should explicitly describe which actions remain human-gated.
 
 For individual agent construction use the [agent acceptance receipt](../resources/templates/agent-acceptance.md). The [verification roadmap](../verification/README.md) describes a proposed future assessment program; no credential is currently issued.

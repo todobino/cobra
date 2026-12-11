@@ -1,10 +1,11 @@
 # Agent archetypes
 
-Optional reusable design patterns, not required agent positions. Select by the work needed, not by a desire to fill a roster. Roles allocate organizational responsibility; archetypes suggest construction patterns; an agent is an authorized instance. One agent may combine several roles. Every domain must still have exactly one designated lead.
+Optional reusable design patterns, not required agent positions. Select by the work needed, not by a desire to fill a roster. Roles allocate organizational responsibility; archetypes suggest construction patterns; an agent is an authorized instance. One agent may combine several roles. Each organizational domain requires one designated Primary and a distinct Secondary; personal and standalone execution profiles may use one Primary.
 
 | Archetype | Primary use | Recommended capability packages |
 | --- | --- | --- |
-| [Domain Lead](domain-lead/README.md) | Goal ownership, coordination and escalation | Coordination, verification |
+| [Domain Primary](domain-primary/README.md) | Direction, delegation, availability, oversight and acceptance | Coordination, verification |
+| [Domain Secondary](domain-secondary/README.md) | Planning, delivery, onward delegation, progress and evidence | Coordination, operations, verification |
 | [Workspace Manager](workspace-manager/README.md) | Agent inventory, operational health and efficiency | Operations, verification |
 | [Knowledge Manager](knowledge-manager/README.md) | Knowledge quality, retrieval and context hygiene | Knowledge, verification |
 | [Researcher](researcher/README.md) | Evidence gathering and synthesis | Research, verification |

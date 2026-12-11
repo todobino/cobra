@@ -25,7 +25,7 @@ An organizational implementation may be described as validated and complete only
 | --- | --- | --- |
 | I-01 | One-message onboarding works for a fresh workspace without coding or terminal knowledge for ordinary setup. | Recorded fresh-workspace walkthrough from the public starter prompt. |
 | I-02 | The primary agent locates the correct implementation, conducts the root charter interview and produces a human-approved canonical charter and domain manifest. | Sanitized charter/setup receipt; approval and persistent retrieval verified in a fresh invocation. |
-| I-03 | Root leadership, optional management responsibilities and child domains map to native capabilities without unnecessary agents or duplicated governance. | Root and child-domain pilot; inheritance and handoff tests. |
+| I-03 | Every organizational domain has distinct Primary and Secondary instances with independent scheduling, optional specialists and correct governance inheritance. | Root and child-domain pilot; role manifests, concurrency and inheritance evidence. |
 | I-04 | Agents use COBRA work and execution terminology correctly: goals, tasks, steps, jobs, runs and actions; casual questions do not automatically become tasks. | Sample question, delegated goal and failed-acceptance test. |
 | I-05 | Organizational work records and durable knowledge can be maintained independently of the harness. | Authorized read/write and retrieval tests with an external record/store; document supported integrations. |
 | I-06 | Applicable governance, authorization and privacy boundaries are verified at the appropriate layer. | Harmless approval/denial tests, runtime enforcement evidence where supported, and documented human gates or unsupported controls. No claim of hard isolation from instruction-only behavior. |
@@ -34,6 +34,8 @@ An organizational implementation may be described as validated and complete only
 | I-09 | The user receives a standardized completion receipt, including unresolved limitations, manual steps and the optional feedback choice. | Completed receipt; verify declining feedback does not block setup and no collection or sharing is silently activated. |
 | I-10 | A native starter template or other native installation path is tested and published when the harness guide includes one as a deliverable. | Clean, sanitized artifact, fresh-recipient test and approved public link. If the harness lacks this capability, document the limitation and provide the tested prompt-based path. |
 | I-11 | Individual agent construction, activation and material changes follow the [construction convention](../conventions/construction.md). | Approved manifest, native mapping, acceptance evidence and lifecycle record; no implicit authority from a template. |
+
+| I-12 | Substantive work advances through persistent recursive dialogue, event-triggered review, bounded continuation and verified closure. | [Dialogue acceptance D-01 through D-08](../resources/templates/dialogue-acceptance.md); no human prompting required for each ordinary continuation. |
 
 Record status, evidence, scope, harness version (if available), COBRA revision and test date for every criterion. A documentation-backed proposal is not a validated implementation. Missing applicable evidence remains open; disclosed limitations do not become passing tests. Do not claim full COBRA conformance unless applicable MUST requirements are actually met.
 

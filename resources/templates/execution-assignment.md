@@ -4,7 +4,8 @@ This packet attaches a worker to an existing COBRA domain for a bounded assignme
 
 - Assignment ID / canonical task ID:
 - Goal ID and desired outcome:
-- Owning domain and authorized Domain Lead:
+- Owning domain and authorized Primary / Secondary or coordinating participant:
+- Parent dialogue ID / return destination / continuation trigger:
 - Assigned worker / target harness:
 - Approved governance reference and revision:
 - Applicable effective rules or trusted resolved reference:
@@ -18,4 +19,4 @@ This packet attaches a worker to an existing COBRA domain for a bounded assignme
 
 ## Execution
 
-Verify the packet and scope. Ask the lead if rules, revisions or permissions are unclear; do not invent authority. Load only relevant resources, delegate within approved bounds and keep attribution. Report blockers and changed assumptions. Return an [execution receipt](execution-receipt.md) with actual results and limitations. Do not mark the goal complete merely because the job ends.
+Verify the packet and scope. Ask the coordinating participant if rules, revisions or permissions are unclear; do not invent authority. Load only relevant resources, delegate within approved bounds and keep attribution. Report blockers and changed assumptions. Return an [execution receipt](execution-receipt.md) with actual results and limitations. Do not mark the goal complete merely because the job ends.

@@ -2,6 +2,14 @@
 
 COBRA (Conventions for Organizing, Building and Running Agents) expands the original CORA conventions with agent construction and lifecycle guidance. The organizational, governance, execution, feedback and interoperability semantics remain intact. NEWT (Naturally Evolving Work Theory) is the complementary general work framework formerly called Kimble Work Theory (KWT).
 
+## Dual leadership and dialogue migration
+
+This revision changes the former single-lead organizational profile. Preserve domain IDs, charters, permissions, canonical task and goal records and existing approved agents. Map the former Domain Lead to Domain Primary. For each organizational domain, propose a distinct independently schedulable Secondary, scope its responsibilities and obtain approval before provisioning or activating it. Do not automatically grant access or create duplicates.
+
+Introduce durable dialogue records for active substantive work, preserving original goals and task IDs. Establish event delivery, a named next action, a finite budget, review and closure. Pilot at root, then one child domain, then expand after [dialogue acceptance](resources/templates/dialogue-acceptance.md). Reconcile pending jobs to avoid replaying side effects. Keep old approved configuration and rollback references.
+
+If dual scheduling or reliable continuation is unsupported, retain the current safe operating scope and report partial organizational adoption, or explicitly select a personal/standalone execution profile. No automatic model-spending loop is authorized. Existing feedback consent and zero-token collection requirements remain unchanged.
+
 ## Existing installations
 
 1. Review the adopted revision and proposed upstream changes. Preserve all local charter, policy, permissions, work records and consent decisions.
@@ -10,6 +18,6 @@ COBRA (Conventions for Organizing, Building and Running Agents) expands the orig
 4. Review affected scheduled routines and references. The current feedback routine is [COBRA Feedback](routines/cobra-feedback.md); the old path points to it. No new scheduler, collection or sharing is authorized by the rename.
 5. Update any external references when repository names change, review all native integrations, and record the approved revision and acceptance evidence.
 
-Both repositories have been renamed in place, preserving history. Use https://github.com/todobino/cobra and https://github.com/todobino/newt for new references, clones and installations. Avoid reusing former repository names because doing so may break redirects.
+Both repositories have been renamed in place, preserving history. Use https://github.com/Stickbuilt-Labs/cobra and https://github.com/todobino/newt for new references, clones and installations. Avoid reusing former repository names because doing so may break redirects.
 
 The name change does not issue verification credentials or establish a live feedback service. See [verification roadmap](verification/README.md).

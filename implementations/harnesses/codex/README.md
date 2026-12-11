@@ -7,7 +7,7 @@ OpenAI Codex project work, including custom agents and delegated execution. See 
 
 ## Start with one message
 
-> Help me adopt COBRA from https://github.com/todobino/cobra. Read implementations/harnesses/codex/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing COBRA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
+> Help me adopt COBRA from https://github.com/Stickbuilt-Labs/cobra. Read implementations/harnesses/codex/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing COBRA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
 
 ## Guided setup
 
@@ -41,7 +41,7 @@ Apply the [profile acceptance criteria](../../profiles.md) and the applicable [i
 - Open a fresh session and verify applicable AGENTS.md discovery without losing ancestor governance.
 - Delegate a read-only review using a custom or built-in agent; verify inherited permissions and scoped result.
 - Run a harmless test and record actual evidence; a failed acceptance test leaves the goal open.
-- When attached, return evidence to the coordinating domain lead rather than creating a competing goal.
+- When attached, return evidence to the coordinating domain Primary rather than creating a competing goal.
 
 Every check is pending live evidence. Mark unsupported/failed checks honestly. A simulated refusal proves behavioral compliance, not runtime security.
 
@@ -61,3 +61,7 @@ Documentation describes the product; it does not demonstrate COBRA conformance.
 ## Agent construction
 
 Use the [construction convention](../../../conventions/construction.md) and [agent creation checklist](../../../resources/templates/agent-creation.md). Map the approved [agent manifest](../../../resources/templates/agent-manifest.json) to supported native settings; select optional archetypes and capability packages rather than installing everything. Test applicable [agent acceptance criteria](../../../resources/templates/agent-acceptance.md) before activation or material changes. Unsupported native features remain explicit limitations. No template grants access.
+
+## Dialogue and delegation-first coordination
+
+For attached execution, preserve the assigning participant's dialogue ID, canonical task ID, permitted scope, return event and next-action owner; return evidence or an actionable blocker. Do not invent a persistent second agent. Standalone execution or personal adoption may use one Primary and disclose limitations. Apply relevant [dialogue acceptance checks](../../../resources/templates/dialogue-acceptance.md). Do not use idle model polling, unbounded agent conversations or automatic permission expansion. Live behavior remains unverified.

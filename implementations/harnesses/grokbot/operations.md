@@ -2,20 +2,20 @@
 
 ## Domains and agents
 
-A domain is a recursive organizational and governance object, not a native Bot, chat or sidebar section. The primary Bot leads the root. For a new domain, follow [domain creation](../../../resources/templates/domain-creation.md). Record the authorized parent, lead and charter. A company, project or team can be a domain when separate governance is useful.
+A domain is a recursive organizational and governance object, not a native Bot, chat or sidebar section. The root Primary directs the domain; the distinct Secondary coordinates delivery. For a new domain, follow [domain creation](../../../resources/templates/domain-creation.md). Record the authorized parent, Primary, Secondary and charter. A company, project or team can be a domain when separate governance is useful.
 
 Each specialist receives a minimal assignment: role, active domain, approved governance reference, available authorized resources, work record and escalation route. Do not create specialists merely because a skill exists. A persistent Bot is appropriate for ongoing responsibility; temporary delegated execution is useful for discrete work.
 
 ## Goal-oriented interaction
 
-The human gives the Domain Lead a goal and Definition of Done. The lead confirms scope, plans tasks, assigns owners and coordinates work. Specialists execute jobs and actions. Use [goal template](../../../resources/templates/goal.md) and the [work convention](../../../conventions/work.md).
+The human gives the Domain Primary a goal and Definition of Done. The Primary confirms scope and initiates dialogue; the Secondary plans or delegates tasks, tracks next actions and returns evidence. The Primary reviews results and procedural obligations. Specialists execute jobs and actions. Use [goal template](../../../resources/templates/goal.md) and the [work convention](../../../conventions/work.md).
 
 - A casual question may require jobs but no organizational task.
 - A task belongs in the canonical work record; steps belong to its plan.
 - Jobs, runs, actions and tool calls are execution evidence, not additional task commitments by default.
 - A goal stays incomplete if its Definition of Done fails even after every planned task is accepted.
 
-For Bot handoffs, provide goal/task ID, scope, constraints, acceptance criteria, relevant resources and escalation path. When the channel cannot fit the full request, point to a scoped durable note or use numbered parts and wait for all parts. Never truncate constraints silently.
+For dialogue-driven Bot handoffs, provide goal/task ID, scope, constraints, acceptance criteria, relevant resources and escalation path. When the channel cannot fit the full request, point to a scoped durable note or use numbered parts and wait for all parts. Never truncate constraints silently.
 
 ## Skills, routines and knowledge
 
@@ -30,3 +30,7 @@ Prefer canonical external knowledge and work stores. Keep shared-host data and c
 Record the adopted revision and review later changes. The Workspace Manager may propose upgrades and identify drift; the accountable human approves governance or authority changes. Do not periodically inject the entire repository into all Bots. Preserve approved local rules and verify affected instructions, resources, controls and routines after updates.
 
 During standalone bootstrap, offer the [COBRA Feedback review](../../../routines/cobra-feedback.md) once. If the user approves local-only review, configure a reviewed deterministic collector with an approved host timer or native non-inference scheduler only if supported; verify zero model calls and owner, time zone, scope and private output. Do not use a Grok Bot routine that wakes a model. If the necessary collector or scheduler is unavailable, defer automation or offer manual feedback. Do not create an outbound submission routine; the proposed receiver is not deployed. Combine it with an existing Workspace Manager review where appropriate.
+
+## Dialogue and delegation-first coordination
+
+For organizational adoption, follow the [dialogue convention](../../../conventions/dialogue.md) and designate one distinct Primary and Secondary per domain. Verify independent scheduling, durable state, meaningful completion/failure callbacks or an approved deterministic queue/timer and independent review. Do not infer these capabilities from the existence of multiple agents or chat messages. If unavailable, report partial adoption. Apply relevant [dialogue acceptance checks](../../../resources/templates/dialogue-acceptance.md). Do not use idle model polling, unbounded agent conversations or automatic permission expansion. Live behavior remains unverified.

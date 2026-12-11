@@ -27,3 +27,5 @@ A domain may reference a knowledge base, playbook, skill, template or resource c
 - [Agent manifest example](templates/agent-manifest.json)
 - [Agent acceptance receipt](templates/agent-acceptance.md)
 - [Archetype catalog](../archetypes/README.md) and [capability packages](../capabilities/README.md)
+
+- [Dialogue record example](templates/dialogue.json) and [dialogue acceptance receipt](templates/dialogue-acceptance.md): persistent coordination, continuation and review.

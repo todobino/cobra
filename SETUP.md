@@ -22,7 +22,7 @@ Start with name and purpose, the human with authority, allowed work and approval
 
 ## 3. Draft the root domain
 
-Prepare a local [root charter](resources/templates/root-charter.md) and a domain manifest using [domain.json](resources/templates/domain.json). Identify exactly one root domain with no parent, one Root Domain Lead and accountable human. Create [policies](resources/templates/policies.md) only if needed; no empty policies document is required.
+Prepare a local [root charter](resources/templates/root-charter.md) and a domain manifest using [domain.json](resources/templates/domain.json). Identify exactly one root domain with no parent, one Root Domain Primary, an accountable human and, for organizational adoption, a distinct Root Domain Secondary. Create [policies](resources/templates/policies.md) only if needed; no empty policies document is required.
 
 The root charter is the durable canonical governing document. The template is a draft, never an automatic grant of privileges. Use conservative proposed defaults, retain all existing stronger constraints and show the completed draft to the authorized human for explicit approval. Record the decision and revision.
 
@@ -34,9 +34,9 @@ After approval and within permitted tool access:
 2. Prepare or update the primary agent's [manifest](resources/templates/agent-manifest.json) using the [construction checklist](resources/templates/agent-creation.md). Establish its persistent root-agent role and effective governance, including how to retrieve and validate the current approved revision. Keep unverified capabilities disabled. Use the native instruction mechanisms and runtime controls described by the harness guide.
 3. Configure approval and permission boundaries. If technical enforcement is unavailable, gate affected actions with authorized human review; do not claim automated conformance. Never request secrets in chat.
 4. Designate the canonical external organizational work record and knowledge base where relevant. If not yet available, record them as deferred and do not claim interoperability.
-5. Start with one agent. The Root Domain Lead can also hold workspace and knowledge management responsibilities; split roles only when useful. Do not automatically create additional agents, connect accounts, enable routines or install every skill.
+5. For organizational adoption, obtain approval for two distinct independently schedulable agents (Root Primary and Root Secondary). Reuse suitable existing agents or provision the missing agent only after approval. Assign Workspace Manager and Knowledge Manager responsibilities without compromising availability or review. Personal or standalone execution adoption may start with a single Primary and disclose limitations. Additional specialists, connections, routines and skills are optional.
 
-A draft charter or unverified native setting does not count as activated. Complete the [agent acceptance receipt](resources/templates/agent-acceptance.md) for the primary agent and obtain approval before activating its verified scope.
+A draft charter or unverified native setting does not count as activated. Complete the [agent acceptance receipt](resources/templates/agent-acceptance.md) for each applicable agent. Configure durable [dialogue](conventions/dialogue.md) state, meaningful event delivery, budget and review before activating organizational scope. Obtain approval and test the [dialogue acceptance receipt](resources/templates/dialogue-acceptance.md). If a harness lacks independently schedulable agents or reliable continuation, record partial adoption rather than claiming organizational conformance.
 
 ### Offer the optional feedback routine
 
@@ -44,13 +44,15 @@ As part of standalone onboarding, offer the [COBRA Feedback review](routines/cob
 
 ## 5. Verify
 
-Use the [agent acceptance receipt](resources/templates/agent-acceptance.md) for the primary agent and [the bootstrap receipt](resources/templates/bootstrap-receipt.md), which defines the workspace Definition of Done, plus harness-specific checks and applicable [conformance scenarios](conventions/conformance.md). The agent evaluates these predefined criteria; the user approves local decisions and reviews the result, rather than inventing a setup acceptance standard. Test in a harmless, read-only or sandboxed scope first. Verify that the primary agent can locate its approved governance in a new invocation, identify its domain and authority, distinguish a question from a task, plan a sample goal, and stop at a simulated approval boundary.
+Use the [agent acceptance receipt](resources/templates/agent-acceptance.md) for each leadership agent and [the bootstrap receipt](resources/templates/bootstrap-receipt.md), which defines the workspace Definition of Done, plus harness-specific checks and applicable [conformance scenarios](conventions/conformance.md). The agent evaluates these predefined criteria; the user approves local decisions and reviews the result, rather than inventing a setup acceptance standard. Test in a harmless, read-only or sandboxed scope first. Verify that the primary agent can locate its approved governance in a new invocation, identify its domain and authority, distinguish a question from a task, plan a sample goal, and stop at a simulated approval boundary.
+
+For organizational scope, test all applicable [dialogue acceptance checks](resources/templates/dialogue-acceptance.md), including Primary availability during Secondary execution, event-triggered review, recursive delegation and termination.
 
 Distinguish verified runtime enforcement, instruction-only behavior, manual human gates and untested items. An agent's self-report is not proof of enforcement. Show the human any outstanding setup actions and evidence.
 
 ## 6. Expand deliberately
 
-Use [agent creation](resources/templates/agent-creation.md) and the [construction convention](conventions/construction.md) for a new agent or a material role/configuration change. Start from an approved need, select an archetype and relevant capability packages, draft a manifest, map it to the native harness, obtain authorization and pass the predefined agent-level checks before activation. Apply the same construction checks to the primary agent as part of bootstrap.
+Use [agent creation](resources/templates/agent-creation.md) and the [construction convention](conventions/construction.md) for a new agent or a material role/configuration change. Start from an approved need, select an archetype and relevant capability packages, draft a manifest, map it to the native harness, obtain authorization and pass the predefined agent-level checks before activation. Apply the same construction checks to the Primary and Secondary as part of organizational bootstrap.
 
 When a new purpose needs its own governance boundary, use [create a domain](resources/templates/domain-creation.md). Add agents with enduring responsibilities or delegate temporary execution as appropriate. Adopt [skills](skills/README.md) and [routines](routines/README.md) selectively. Use [goal](resources/templates/goal.md) for sustained work. Avoid unnecessary context injection and duplicate agents.
 
@@ -58,6 +60,6 @@ When a new purpose needs its own governance boundary, use [create a domain](reso
 
 Inventory existing domains, agents, role instructions and memory, policies, credentials/access references (never secret values), routines, sync consumers, knowledge stores and work records. Capture current configuration and relevant revisions using approved storage. Map existing objects to COBRA vocabulary and identify conflicting, obsolete or missing rules. Distinguish user-approved local rules from reference conventions.
 
-Propose an explicit migration diff with actions, owners, scope, dependencies, tests and rollback. Preserve existing binding constraints until an authorized change is approved. Pilot with the root agent, then one child domain, then expand only after verification. Pause or change routines only with appropriate approval. Keep canonical record IDs and private access boundaries intact. Never replace an entire memory, charter or workspace automatically.
+Propose an explicit migration diff with actions, owners, scope, dependencies, tests and rollback. Preserve existing binding constraints until an authorized change is approved. Map each existing lead to Primary, propose a distinct Secondary and dialogue mechanism for organizational scope, and preserve active work IDs. Pilot with the root pair, then one child domain, then expand only after verification. Pause or change routines only with appropriate approval. Keep canonical record IDs and private access boundaries intact. Never replace an entire memory, charter or workspace automatically.
 
 Updates to COBRA are proposals for local adoption, not automatic changes to local authority. Review changes against local governance, pin the adopted revision and propagate approved updates deliberately.

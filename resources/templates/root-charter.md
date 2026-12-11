@@ -4,7 +4,9 @@ Status: DRAFT until explicitly approved.
 - Domain ID: [stable ID]
 - Parent domain ID: null
 - Accountable human authority: [identity]
-- Root Domain Lead: [agent identity]
+- Root Domain Primary: [agent identity]
+- Root Domain Secondary: [distinct agent identity for organizational profile]
+- Dialogue store, continuation mechanism, review scope and budget policy: [approved references]
 - Approved by / date / revision: [pending]
 - Adopted COBRA reference: [trusted URL and revision]
 
@@ -29,8 +31,8 @@ Customize with the accountable human. These rules do not grant capabilities beyo
 - Canonical private charter/manifest location: [location]
 - Work record: [location or deferred]
 - Knowledge base: [location or deferred]
-- Workspace Manager responsibility: [agent or combined with lead]
-- Knowledge Manager responsibility: [agent or combined with lead]
+- Workspace Manager responsibility: [agent or assigned to Primary or Secondary if capacity permits]
+- Knowledge Manager responsibility: [agent or assigned to Primary or Secondary if capacity permits]
 - Additional policies: [references or none]
 - Runtime approval/enforcement controls: [references or gaps]
 

@@ -11,7 +11,7 @@ This guide is for the Grok Bot desktop/mobile agent product, not ordinary Grok c
 1. Open Grok Bot and create or select your primary Bot. If you already have an established workspace, use migration mode.
 2. Send your primary Bot the following message:
 
-> Adopt COBRA from https://github.com/todobino/cobra. Read SETUP.md and implementations/harnesses/grokbot/README.md. You are my proposed Root Domain Lead. Guide me through the root charter interview, draft my charter and domain manifest, ask me to approve them, and verify the setup. Keep existing rules intact until I approve changes. Do not create extra Bots, enable routines, connect accounts or change permissions without authorization.
+> Adopt COBRA from https://github.com/Stickbuilt-Labs/cobra. Read SETUP.md and implementations/harnesses/grokbot/README.md. You are my proposed Root Domain Primary. Guide me through the root charter interview, draft my charter and domain manifest, ask me to approve them, and verify the setup. Keep existing rules intact until I approve changes. Do not create extra Bots, enable routines, connect accounts or change permissions without authorization.
 
 3. Answer its questions and approve the proposed charter and configuration. Follow the native manual steps the Bot cannot perform.
 4. Ask for a [bootstrap receipt](../../../resources/templates/bootstrap-receipt.md).
@@ -27,7 +27,9 @@ This guide is for the Grok Bot desktop/mobile agent product, not ordinary Grok c
 | COBRA | Grok Bot |
 | --- | --- |
 | Workspace | The configured personal Bot environment |
-| Root Domain Lead | The designated primary Bot |
+| Root Domain Primary | The designated primary Bot |
+| Root Domain Secondary | A distinct independently schedulable Bot; verify before organizational activation |
+| Dialogue | Durable scoped record plus verified event delivery and review; Bot messages alone are insufficient |
 | Domain | Logical scope represented by an approved charter, manifest and records; sidebar sections can aid navigation |
 | Agent | Named Bot with persistent role and conversation |
 | Workspace Manager / Knowledge Manager | Responsibilities assigned to the primary Bot initially or to authorized specialist Bots |
@@ -54,3 +56,7 @@ These sources describe platform capabilities, not verified COBRA conformance. Fe
 ## Agent construction
 
 Use the [construction convention](../../../conventions/construction.md) and [agent creation checklist](../../../resources/templates/agent-creation.md). Map the approved [agent manifest](../../../resources/templates/agent-manifest.json) to supported native settings; select optional archetypes and capability packages rather than installing everything. Test applicable [agent acceptance criteria](../../../resources/templates/agent-acceptance.md) before activation or material changes. Unsupported native features remain explicit limitations. No template grants access.
+
+## Dialogue and delegation-first coordination
+
+For organizational adoption, follow the [dialogue convention](../../../conventions/dialogue.md) and designate one distinct Primary and Secondary per domain. Verify independent scheduling, durable state, meaningful completion/failure callbacks or an approved deterministic queue/timer and independent review. Do not infer these capabilities from the existence of multiple agents or chat messages. If unavailable, report partial adoption. Apply relevant [dialogue acceptance checks](../../../resources/templates/dialogue-acceptance.md). Do not use idle model polling, unbounded agent conversations or automatic permission expansion. Live behavior remains unverified.

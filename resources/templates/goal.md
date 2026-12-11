@@ -2,7 +2,9 @@
 
 - Goal ID:
 - Owning domain:
-- Accountable Domain Lead:
+- Accountable Domain Primary:
+- Coordinating Secondary / specialist:
+- Dialogue ID(s), next-action owner and acceptance reviewer:
 - Requested by:
 - Original request:
 - Optional project / program / initiative reference:

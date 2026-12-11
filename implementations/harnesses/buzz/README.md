@@ -7,7 +7,7 @@ Block's desktop collaboration layer with pluggable execution harnesses. See the 
 
 ## Start with one message
 
-> Help me adopt COBRA from https://github.com/todobino/cobra. Read implementations/harnesses/buzz/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing COBRA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
+> Help me adopt COBRA from https://github.com/Stickbuilt-Labs/cobra. Read implementations/harnesses/buzz/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing COBRA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
 
 ## Guided setup
 
@@ -15,7 +15,7 @@ For a standalone workspace follow [COBRA Bootstrap](../../../SETUP.md), [root ch
 
 1. Create or select the authorized community in Buzz. Use Agents to select or create the primary agent and select an available harness (Goose, Claude, Codex or Pi depending on platform and installed integration). Confirm provider authorization and cost before connecting it.
 2. Identify the accountable human and conduct the root charter interview in a private authorized conversation. Store the charter and domain manifest in a durable private store, not a broadly visible channel. Propose a concise governance pointer in the primary agent's instructions.
-3. Map communities, channels and threads to collaboration surfaces, not automatically to COBRA domains. Use explicit domain IDs, parent links and a single lead. Create additional persistent agent identities only when approved and choose a suitable execution harness per agent.
+3. Map communities, channels and threads to collaboration surfaces, not automatically to COBRA domains. Use explicit domain IDs, parent links and a distinct Primary and Secondary per organizational domain. Create additional persistent agent identities only when approved and choose a suitable execution harness per agent.
 4. Apply the relevant execution guide for the underlying harness (Goose, Claude Code or Codex). For Pi or another unlisted runtime use the generic execution guidance. Verify whether Buzz transmits agent instructions to that harness and whether delegated work retains scope.
 5. Keep work and knowledge records external and authoritative. A message, channel or audit event is not automatically a task. Verify community visibility, local execution access and underlying permissions before allowing confidential work.
 
@@ -59,3 +59,7 @@ Documentation describes the product; it does not demonstrate COBRA conformance.
 ## Agent construction
 
 Use the [construction convention](../../../conventions/construction.md) and [agent creation checklist](../../../resources/templates/agent-creation.md). Map the approved [agent manifest](../../../resources/templates/agent-manifest.json) to supported native settings; select optional archetypes and capability packages rather than installing everything. Test applicable [agent acceptance criteria](../../../resources/templates/agent-acceptance.md) before activation or material changes. Unsupported native features remain explicit limitations. No template grants access.
+
+## Dialogue and delegation-first coordination
+
+For organizational adoption, follow the [dialogue convention](../../../conventions/dialogue.md) and designate one distinct Primary and Secondary per domain. Verify independent scheduling, durable state, meaningful completion/failure callbacks or an approved deterministic queue/timer and independent review. Do not infer these capabilities from the existence of multiple agents or chat messages. If unavailable, report partial adoption. Apply relevant [dialogue acceptance checks](../../../resources/templates/dialogue-acceptance.md). Do not use idle model polling, unbounded agent conversations or automatic permission expansion. Live behavior remains unverified.

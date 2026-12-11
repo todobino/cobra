@@ -20,8 +20,11 @@ These definitions are conventions of COBRA, not a claim that every vendor uses i
 | Root domain | The highest-level domain in a workspace, with no parent and no permissible parent relationship within that workspace. |
 | Parent / child domain | Relative relationships between domains. A non-root domain has one immediate parent; any domain may have children. |
 | Ancestor / descendant | Transitive parent / child relationships. |
-| Domain Lead | The designated agent accountable for coordination and operation of a domain within delegated authority. |
-| Root Domain Lead | The Domain Lead of the root domain; coordinates root-level objectives and domain handoffs. |
+| Domain Primary | The designated accountable agent for domain direction, delegation, availability, oversight and acceptance within delegated authority. Formerly Domain Lead. |
+| Domain Secondary | Distinct independently schedulable delivery coordinator in an organizational domain; performs or delegates work, follows through and returns evidence. |
+| Root Domain Primary / Secondary | The corresponding Primary and Secondary roles at the root domain. |
+| Dialogue | Durable bidirectional coordination relationship advancing and reviewing authorized work, with participants, state, next action and reactivation trigger. |
+| Direct report | An accountable work relationship with an authorized coordinating participant; not necessarily a domain parent-child relationship. |
 | Workspace Manager | The role responsible for operational health and administration of the workspace, agents, infrastructure, configuration and efficiency, within delegated authority. |
 | Knowledge Manager | The role responsible for the quality, organization, accessibility and maintenance of durable knowledge and context resources. Can be assigned at workspace or domain scope. |
 | Charter | A domain's single authoritative, foundational governing document: identity, mandate, authority, boundaries and durable constraints. |

@@ -79,17 +79,17 @@ The first four are active states. Implementations may map terminal states to nat
 
 Default closure requires human acceptance after the agent supplies evidence and moves the task to Review. A policy MAY delegate closure for defined low-risk work with verifiable criteria and an audit record. Approval for a task does not imply permission for gated external actions. Record partial completion and blockers truthfully. Reopen failed acceptance or invalid closure with a reason.
 
-## Goals and domain leadership
+## Goals and domain coordination
 
 A goal is an authorized desired outcome with observable completion criteria. It is the recommended primary interface for directing sustained agentic work. A human may describe the outcome, constraints, known steps or milestones and what success looks like without specifying every task. The accountable human establishes or explicitly delegates authority to establish goals; agents MUST NOT independently redefine an approved objective. Preserve the original request and confirm material changes.
 
 An accepted organizational goal SHOULD have a stable ID, owning domain, accountable lead, original request, desired outcome, Definition of Done, applicable limits, linked tasks and dependencies, status and evidence. Workstream and milestone links are optional. Record it in or link it from the authoritative work record rather than only storing it in an agent's conversation. A request without clear completion criteria may be refined with the lead before execution; do not fabricate acceptance criteria or authority.
 
-The recommended interaction pattern is outcome-first: the human describes a goal to the Domain Lead; the lead proposes or establishes a plan within delegated scope; tasks are recorded and assigned; agents execute jobs and steps; the lead monitors progress, reports blockers and verifies the outcome against the Definition of Done. The user may supply a detailed plan or specific tasks instead. A goal is not a blanket approval for gated actions.
+The recommended interaction pattern is outcome-first: the human describes a goal to the Domain Primary; the Primary initiates a durable [dialogue](dialogue.md), delegates planning and delivery to the Secondary or an appropriate specialist, and remains available. The Secondary coordinates execution, monitors progress and returns evidence. The Primary reviews the outcome against the Definition of Done and obtains required acceptance. The user may supply a detailed plan or specific tasks instead. A goal is not a blanket approval for gated actions.
 
-The Domain Lead is the recommended primary coordination point for domain objectives and specific work requests. The lead turns authorized goals into a plan, identifies dependencies and delegates accountable tasks. Advance authorized work while useful progress is possible, without generating unnecessary activity or exceeding budgets and permissions. When all available work is complete, blocked or awaiting its authorized trigger, the team may be idle.
+The Domain Primary is the main coordination point for domain objectives and substantive work requests. In organizational domains it MUST initiate or join a dialogue and delegate first, with the Secondary or an authorized specialist. Maintain a named next-action owner, event-driven continuation, budget and independent review. Advance authorized work while useful progress is possible, without generating unnecessary activity or exceeding budgets and permissions. When all available work is complete, blocked or awaiting its authorized trigger, the team may be idle.
 
-For each accepted goal, the lead SHOULD deliver a completion report with evidence, or a blocked report identifying the cause, available options and specific decisions needed to resume. Keep blocked goals visible until resolved, cancelled or accepted by the accountable authority.
+For each accepted goal, the Primary SHOULD deliver a completion report with evidence, or a blocked report identifying the cause, available options and specific decisions needed to resume. Keep blocked goals visible until resolved, cancelled or accepted by the accountable authority.
 
 ## Goal progress and acceptance
 
@@ -103,7 +103,7 @@ Where a channel has message limits, preserve the complete authorized request in 
 
 ## Ownership, handoffs and evidence
 
-Each task has one accountable owner at a time. A lead coordinates work and delegates within authority. A handoff includes task ID, outcome, scope, constraints, required inputs, completion criteria and escalation route. Confirm ownership when transfer occurs; delegation of a step need not transfer task ownership.
+Each task has one accountable owner at a time. The Primary or Secondary coordinates work and delegates within authority; the accountable owner remains explicit. Link delegated organizational work to a dialogue in the organizational profile. A handoff includes task ID, outcome, scope, constraints, required inputs, completion criteria and escalation route. Confirm ownership when transfer occurs; delegation of a step need not transfer task ownership.
 
 Material progress, state changes, decisions, completion and cancellation MUST leave a durable attributable record with task ID, actor, timestamp and evidence as applicable. Job-level telemetry and activity logs are operational evidence, not a substitute for the organizational work record. A tracker history may itself serve as the audit record if suitable; duplicate comments and repository log lines are not universal requirements. Preserve privacy and scope access to summaries.
 

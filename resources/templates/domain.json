@@ -2,11 +2,14 @@
   "id": "example-domain",
   "name": "Example domain",
   "parent_id": null,
-  "lead_agent_id": "agent-example",
   "accountable_authority_id": "human-example",
   "charter_ref": "charter.md",
   "policies_ref": null,
   "resource_refs": [],
   "knowledge_base_refs": [],
-  "work_record_ref": null
+  "work_record_ref": null,
+  "primary_agent_id": "primary-example",
+  "secondary_agent_id": "secondary-example",
+  "implementation_profile": "organizational",
+  "dialogue_store_ref": null
 }

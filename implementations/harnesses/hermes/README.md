@@ -7,7 +7,7 @@ Nous Research Hermes Desktop/Webapp Bot Mode and persistent profiles. See the [i
 
 ## Start with one message
 
-> Help me adopt COBRA from https://github.com/todobino/cobra. Read implementations/harnesses/hermes/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing COBRA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
+> Help me adopt COBRA from https://github.com/Stickbuilt-Labs/cobra. Read implementations/harnesses/hermes/README.md and implementations/profiles.md. Identify the actual environment and whether I am setting up a standalone workspace or attaching an executor to an existing COBRA organization. Guide me through the applicable setup, ask for missing decisions and approval, preserve existing rules, and verify the predefined completion criteria. Do not create agents, activate routines, install extensions, connect accounts or expand access without authorization.
 
 ## Guided setup
 
@@ -15,7 +15,7 @@ For a standalone workspace follow [COBRA Bootstrap](../../../SETUP.md), [root ch
 
 1. Select the primary Bot in Desktop or Webapp, or choose the existing Hermes profile. A Bot is a persistent profile, while a delegated subagent is a fresh execution context. Identify the configured profile and working directory before adoption.
 2. Interview the user and approve the root charter/manifest. Store it externally where possible. Propose a concise role and governance reference using the profile's SOUL.md or relevant AGENTS.md in its working directory. Preserve existing content and verify effective instructions in a new ordinary session; do not assume a persistent Bot chat reloads an edited file.
-3. Use one root profile initially. When a separate durable role is approved, create a new Bot/profile through the supported UI; a technical administrator may use the documented profile create command. Do not clone secrets, memories or old configuration by default. Record profile-to-domain mappings explicitly.
+3. For organizational adoption, propose distinct root Primary and Secondary profiles. After approval, designate or create a new Bot/profile for the missing role through the supported UI; a technical administrator may use the documented profile create command. Do not clone secrets, memories or old configuration by default. Record profile-to-domain mappings explicitly.
 4. Review each profile's config.yaml, toolsets, terminal backend and cwd with the user; never read or paste .env secret values. A profile is not a sandbox. Use scoped service credentials and actual separate security principals or isolated execution for sensitive domains.
 5. Use Bot-to-Bot messaging for persistent roles and delegate_task for bounded jobs. Configure approved work-record and knowledge integrations. Register selected skills and owner-specific cron routines; confirm time zone, delivery target and review gates.
 
@@ -62,3 +62,7 @@ Documentation describes the product; it does not demonstrate COBRA conformance.
 ## Agent construction
 
 Use the [construction convention](../../../conventions/construction.md) and [agent creation checklist](../../../resources/templates/agent-creation.md). Map the approved [agent manifest](../../../resources/templates/agent-manifest.json) to supported native settings; select optional archetypes and capability packages rather than installing everything. Test applicable [agent acceptance criteria](../../../resources/templates/agent-acceptance.md) before activation or material changes. Unsupported native features remain explicit limitations. No template grants access.
+
+## Dialogue and delegation-first coordination
+
+For organizational adoption, follow the [dialogue convention](../../../conventions/dialogue.md) and designate one distinct Primary and Secondary per domain. Verify independent scheduling, durable state, meaningful completion/failure callbacks or an approved deterministic queue/timer and independent review. Do not infer these capabilities from the existence of multiple agents or chat messages. If unavailable, report partial adoption. Apply relevant [dialogue acceptance checks](../../../resources/templates/dialogue-acceptance.md). Do not use idle model polling, unbounded agent conversations or automatic permission expansion. Live behavior remains unverified.

@@ -23,3 +23,5 @@ States are evidence-backed logical states, not mandatory platform status fields.
 - Periodic review of agent inventory, role duplication, cost and access belongs to the Workspace Manager responsibility. Frequency follows local policy.
 
 Use the [agent creation checklist](../resources/templates/agent-creation.md) and [agent acceptance receipt](../resources/templates/agent-acceptance.md).
+
+Before suspending or retiring an organizational Primary or Secondary, transfer or safely pause active dialogues, preserve next-action ownership and verify the replacement pair. Do not silently leave an organizational domain without independent coordination. Reconcile pending events before resume.

@@ -4,14 +4,14 @@
   "display_name": "Example agent",
   "lifecycle_state": "proposed",
   "persistence": "persistent",
-  "archetype_ref": "../../archetypes/domain-lead/README.md",
+  "archetype_ref": "../../archetypes/domain-primary/README.md",
   "template_ref": "agent-template.md",
   "workspace_ref": "example-workspace",
   "domain_assignments": [
     {
       "domain_id": "example-domain",
       "roles": [
-        "Domain Lead"
+        "Domain Primary"
       ],
       "governance_refs": [
         "example-charter"

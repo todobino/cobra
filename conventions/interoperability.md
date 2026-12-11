@@ -26,6 +26,8 @@ The open Agent Skills specification defines a named directory, SKILL.md with YAM
 
 An implementation claiming conformance MUST document how native instruction hierarchy, context limits, tool permissions, identity, sessions and delegation map to this standard. Native system and safety restrictions cannot be overridden by domain files. Disclose unsupported controls rather than assuming files enforce them. Integration mappings SHOULD support portable identifiers, explicit status mappings and authorized access to external work and knowledge records.
 
+A native conversation, thread or remote protocol Task may carry a dialogue but is not equivalent to its durable coordination state. Map events, participant identity, ownership, review, retry and terminal status explicitly. See [dialogue](dialogue.md).
+
 ## Agent construction interoperability
 
 A COBRA agent manifest declares organizational semantics and authorized construction intent. It is not an executable runtime definition. Map it to a native harness or an existing portable specification when supported; retain native semantics and disclose gaps. See [construction](construction.md).

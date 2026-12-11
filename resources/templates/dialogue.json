@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "dialogue_id": "example-dialogue",
+  "parent_dialogue_id": null,
+  "domain_id": "example-domain",
+  "goal_ref": "example-goal",
+  "task_refs": [
+    "example-task"
+  ],
+  "coordinator_agent_id": "primary-example",
+  "participants": [
+    {
+      "agent_id": "primary-example",
+      "role": "Domain Primary"
+    },
+    {
+      "agent_id": "secondary-example",
+      "role": "Domain Secondary"
+    }
+  ],
+  "governance_revision": null,
+  "assignment_ref": null,
+  "acceptance_criteria_ref": "example-goal-dod",
+  "state": "proposed",
+  "next_action_owner": null,
+  "waiting_condition": null,
+  "reactivation_trigger": null,
+  "checkpoint_at": null,
+  "budget": {
+    "max_model_calls": null,
+    "max_elapsed_seconds": null,
+    "max_retries": null,
+    "cost_limit_ref": null
+  },
+  "event_history_ref": null,
+  "evidence_refs": [],
+  "blocker_refs": [],
+  "approval_ref": null,
+  "revision": 0
+}

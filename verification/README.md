@@ -14,9 +14,11 @@ Do not use these names or a badge to imply a certification that has not been iss
 
 ## Assessment scope
 
-Use the [implementation requirements](../implementations/implementation-requirements.md), [profiles](../implementations/profiles.md), [conformance scenarios](../conventions/conformance.md), [bootstrap receipt](../resources/templates/bootstrap-receipt.md) and [agent acceptance receipt](../resources/templates/agent-acceptance.md). A verified organizational workspace must cover its declared active scope, including each relevant persistent agent and governance path. Use bounded-worker criteria for execution attachments, not persistent-agent criteria indiscriminately.
+Use the [implementation requirements](../implementations/implementation-requirements.md), [profiles](../implementations/profiles.md), [conformance scenarios](../conventions/conformance.md), [bootstrap receipt](../resources/templates/bootstrap-receipt.md) and [agent acceptance receipt](../resources/templates/agent-acceptance.md). A verified organizational workspace must cover its declared active scope, including each relevant persistent agent, governance path and independently schedulable Primary/Secondary pair. Use bounded-worker criteria for execution attachments, not persistent-agent criteria indiscriminately.
 
 Distinguish configuration evidence, behavioral tests, actual runtime enforcement and independent human review. Test with synthetic data. Failed or untested required controls block verification of the affected scope; verified human gates and unsupported optional capabilities must be disclosed. Assessors must not rely exclusively on agent-generated claims or permit agents to certify their own privileged changes.
+
+Organizational verification includes [dialogue acceptance D-01 through D-08](../resources/templates/dialogue-acceptance.md). No credential may claim independent coordination based only on two named personas or self-reported messaging.
 
 ## Proposed credential
 

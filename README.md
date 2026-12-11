@@ -15,7 +15,7 @@ Use the [installation guide](INSTALL.md) to choose prompt-only onboarding, a por
 For compatible Agent Skills harnesses, install the bootstrap skill:
 
 ```sh
-npx skills add todobino/cobra --skill cobra-bootstrap
+npx skills add Stickbuilt-Labs/cobra --skill cobra-bootstrap
 ```
 
 Then ask your agent to use the cobra-bootstrap skill. This installs an onboarding reference, not a runtime or permissions. It does not enable COBRA feedback. Review the [installer requirements and limitations](INSTALL.md).
@@ -24,7 +24,7 @@ Then ask your agent to use the cobra-bootstrap skill. This installs an onboardin
 
 Open your primary agent (or the agent you want to lead your workspace) and paste:
 
-> Help me adopt COBRA (https://github.com/todobino/cobra). Read README.md and SETUP.md, identify my harness, and follow its implementation in implementations/README.md. Determine whether I am establishing a root domain or attaching an executor to an existing organization, then guide me through the applicable setup. Ask me for missing decisions, propose changes for approval, and verify what was actually configured. Do not create extra agents, enable automations or expand permissions without authorization.
+> Help me adopt COBRA (https://github.com/Stickbuilt-Labs/cobra). Read README.md and SETUP.md, identify my harness, and follow its implementation in implementations/README.md. Determine whether I am establishing a root domain or attaching an executor to an existing organization, then guide me through the applicable setup. Ask me for missing decisions, propose changes for approval, and verify what was actually configured. Do not create extra agents, enable automations or expand permissions without authorization.
 
 You do not need a GitHub account just to read the public conventions. If the agent cannot access GitHub, provide the relevant files directly. Existing workspaces should use migration mode rather than overwrite their rules.
 
@@ -53,7 +53,8 @@ The agent guides the setup. You approve your charter and any changes to permissi
 | --- | --- |
 | [Concepts](CONCEPTS.md) | Canonical vocabulary |
 | [Setup](SETUP.md) | Guided bootstrap and migration |
-| [Architecture](conventions/architecture.md) | Workspaces, recursive domains and agent roles |
+| [Architecture](conventions/architecture.md) | Workspaces, recursive domains and dual leadership |
+| [Dialogue](conventions/dialogue.md) | Event-driven coordination, recursive delegation and review |
 | [Governance](conventions/governance.md) | Charters, policies, authority and inheritance |
 | [Construction](conventions/construction.md) | Agent manifests, templates, capabilities and initialization |
 | [Agent lifecycle](conventions/agent-lifecycle.md) | Activation, change, suspension and retirement |
@@ -77,35 +78,58 @@ Start with the [agent construction convention](conventions/construction.md), [ag
 
 ## Core architecture
 
-A workspace contains one root domain. A domain is a recursive organizational object: every domain has one designated lead and one authoritative charter, and may contain other domains, agents, policies and resources.
+A workspace contains one root domain. A domain is a recursive organizational object: every domain has one designated Primary and one authoritative charter; organizational domains also have a distinct Secondary and a persistent dialogue mechanism, and may contain other domains, agents, policies and resources.
 
-Resolve applicable governance before execution, retrieve resources as needed and retain durable organizational records independently of the harness. Humans establish authorized goals; domain leads coordinate plans and specialists execute work. Completed tasks are not proof that the goal has been achieved.
+Resolve applicable governance before execution, retrieve resources as needed and retain durable organizational records independently of the harness. Humans establish authorized goals; Primaries direct and delegate, Secondaries coordinate delivery and specialists execute work. Completed tasks are not proof that the goal has been achieved.
 
 
 ### Recursive domains
 
-A domain can contain other domains, regardless of depth. Each domain has its own charter and designated lead; roles may be combined in a single agent. Binding governance is inherited, but access to data and tools is not automatically inherited.
+A domain can contain other domains, regardless of depth. Each organizational domain has its own charter, Primary and independently schedulable Secondary. Specialists and additional management roles are optional. Personal and standalone execution profiles may have a single Primary. Binding governance is inherited, but access to data and tools is not automatically inherited.
 
-```mermaid
+~~~mermaid
 flowchart TD
     W["Workspace"] --> R["Root domain"]
-    R --> RG["Root charter + optional policies"]
-    R --> RL["Root Domain Lead"]
-    RL -. "May also hold" .-> RM["Workspace Manager / Knowledge Manager"]
+    R --> RC["Charter and policies"]
+    R --> RP["Root Primary"]
+    R --> RS["Root Secondary"]
+    RP <-->|Dialogue| RS
     R --> A["Company domain"]
-    R --> B["Personal domain"]
-    A --> AG["Charter + Domain Lead"]
-    B --> BG["Charter + Domain Lead"]
+    R --> B["Personal projects domain"]
+    A --> AP["Primary"]
+    A --> AS["Secondary"]
+    AP <-->|Dialogue| AS
     A --> C["Project domain"]
-    C --> CG["Charter + Domain Lead"]
-    C --> SA["Specialist agents"]
-    R -. "Inherited governance" .-> A
-    A -. "Inherited governance" .-> C
-```
+    C --> CP["Primary"]
+    C --> CS["Secondary"]
+    CP <-->|Dialogue| CS
+    AS --> SP["Optional specialists"]
+    B --> BP["Primary"]
+    B --> BS["Secondary"]
+    BP <-->|Dialogue| BS
+~~~
 
 This is an illustrative workspace, not a required roster. Knowledge bases, work records and other resources can be linked to each domain within its authorized scope. See [architecture](conventions/architecture.md) and [governance](conventions/governance.md).
 
-### Organizational work and agent execution
+### Dialogue-driven work
+
+~~~mermaid
+flowchart TD
+    H["Human goal"] --> P["Domain Primary"]
+    P -->|Delegate| S["Domain Secondary"]
+    S -->|Bounded assignment| X["Specialist or execution worker"]
+    X -->|Evidence or blocker| S
+    S -->|Results for review| P
+    P --> D{"Acceptance criteria met?"}
+    D -->|No: bounded correction| S
+    D -->|Yes| A["Required acceptance and close"]
+    S -. "Waiting: no inference" .-> E["Event or checkpoint"]
+    E --> S
+~~~
+
+A [dialogue](conventions/dialogue.md) persists independently of chat. Meaningful events reactivate the next participant; review includes evidence and procedural obligations. The Primary remains available while delegated work runs. Idle dialogues do not consume model calls, and budgets and stop conditions prevent uncontrolled loops.
+
+## Organizational work and agent execution
 
 Organizational work describes intended outcomes and accountable plans. Agent execution describes the jobs, runs and actions that realize them.
 

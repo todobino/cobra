@@ -19,3 +19,5 @@ These are proposed capabilities, not granted permissions or executable installat
 Demonstrate a goal with acceptance criteria, attributable task ownership, scoped handoff and escalation of a blocker.
 
 See [construction](../../conventions/construction.md) and [agent acceptance](../../resources/templates/agent-acceptance.md). Disclose unavailable components and do not claim coverage beyond verified capabilities.
+
+Organizational leadership also requires [dialogue](../../conventions/dialogue.md): durable state, next-action ownership, event-driven review and finite budgets. Verify the pair using [dialogue acceptance](../../resources/templates/dialogue-acceptance.md).

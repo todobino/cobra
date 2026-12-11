@@ -3,7 +3,9 @@
 - Domain ID:
 - Parent domain ID (null for root):
 - Accountable human authority:
-- Designated Domain Lead:
+- Designated Domain Primary:
+- Designated Domain Secondary (required for organizational profile):
+- Dialogue store, continuation mechanism, review scope and budget policy:
 - Approved by / date:
 
 ## Identity and purpose
