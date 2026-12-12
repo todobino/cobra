@@ -14,6 +14,14 @@ Reviewed December 9, 2026. This catalog supports ongoing comparison and improvem
 
 See the [comparative analysis](comparison.md) for differences, conflicts, possible mappings and limitations. See [improvement candidates](improvement-candidates.md) for prioritized follow-up work. These documents are non-normative.
 
+## How the Moise review affected COBRA
+
+Design follow-up on December 11, 2026. The [Moise overview](https://moise-lang.github.io/) and [Normative Programming Language documentation](https://github.com/moise-lang/npl#norms) describe organizational roles and commitments with activation, fulfillment, expiry and deactivation. This comparison uses the published conceptual model and NPL documentation. It targets no binary release or interchange format.
+
+[Structured governance v1](../conventions/structured-governance.md) adopts the separation of structure, work and norms. COBRA defines its own five rule types and links a missed duty to a bounded dialogue correction. It preserves earlier failures after correction. An assignment never supplies permission merely because a duty exists. See the [report example](../resources/governance/README.md).
+
+An implementation could use [Open Policy Agent](https://www.openpolicyagent.org/docs) for decisions over structured inputs. The harness would still need to verify the inputs, maintain obligations and enforce each decision. Neither an OPA adapter nor a JaCaMo integration has been validated. The examples run locally without either dependency.
+
 ## Foundational complementary standards
 
 | Reference | Purpose | Relationship to COBRA |

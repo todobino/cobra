@@ -16,7 +16,7 @@ Status: DRAFT until explicitly approved.
 
 ## Foundational governance (proposed defaults)
 
-Customize with the accountable human. These rules do not grant capabilities beyond the harness, applicable law or approved authority.
+Customize with the accountable human. Keep rule IDs stable across revisions and specify which domains each rule covers. These rules do not grant capabilities beyond the harness, applicable law or approved authority.
 
 - R-01 Authority: act only within expressly delegated scope; no self-granted permissions or governance amendments.
 - R-02 Inheritance: descendant domains inherit applicable binding constraints; no descendant can weaken them. Explicitly delegated defaults may be overridden within scope.

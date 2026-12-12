@@ -26,6 +26,8 @@ Prepare a local [root charter](resources/templates/root-charter.md) and a domain
 
 The root charter is the durable canonical governing document. The template is a draft, never an automatic grant of privileges. Use conservative proposed defaults, retain all existing stronger constraints and show the completed draft to the authorized human for explicit approval. Record the decision and revision.
 
+You can keep writing charters and policies in Markdown. If you adopt [structured governance v1](conventions/structured-governance.md), show the human each proposed rule alongside its source. Keep the approved text authoritative. Record explicit approval of the translation against the exact source revisions before use. Pause affected actions if the two disagree.
+
 ## 4. Activate the minimum viable workspace
 
 After approval and within permitted tool access:
@@ -48,7 +50,7 @@ Use the [agent acceptance receipt](resources/templates/agent-acceptance.md) for 
 
 For organizational scope, test all applicable [dialogue acceptance checks](resources/templates/dialogue-acceptance.md), including Primary availability during Secondary execution, event-triggered review, recursive delegation and termination.
 
-Distinguish verified runtime enforcement, instruction-only behavior, manual human gates and untested items. An agent's self-report is not proof of enforcement. Show the human any outstanding setup actions and evidence.
+For each control, distinguish instruction-only behavior, machine-readable rules and verified runtime enforcement. Record manual human gates and untested items separately. An agent's self-report is not proof of enforcement. Show the human any outstanding setup actions and evidence.
 
 ## 6. Expand deliberately
 

@@ -6,7 +6,7 @@
 - Designated Domain Primary:
 - Designated Domain Secondary (required for organizational profile):
 - Dialogue store, continuation mechanism, review scope and budget policy:
-- Approved by / date:
+- Approved by / date / revision:
 
 ## Identity and purpose
 What the domain exists to accomplish.

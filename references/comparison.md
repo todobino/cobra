@@ -1,6 +1,6 @@
 # Comparative review of agent standards
 
-Historical review dated December 9, 2026 against COBRA revision c51de6f44fdcba25dc1aba2355f43650cb22cca8. The architecture has since adopted dual domain leadership and persistent dialogue; see [dialogue](../conventions/dialogue.md) and [migration](../MIGRATION.md). The original comparison remains a dated baseline. This is a qualitative document review of the five primary references in the [catalog](README.md), not an implementation benchmark, certification assessment or exhaustive literature review. "Not central" means not a primary concern of the reviewed documents, not that a feature is impossible or absent everywhere.
+Historical review dated December 9, 2026 against COBRA revision c51de6f44fdcba25dc1aba2355f43650cb22cca8. Subsequent changes include [dual leadership and dialogue](../conventions/dialogue.md) and [structured governance v1](../conventions/structured-governance.md). See [migration](../MIGRATION.md). The original comparison remains a dated baseline. This is a qualitative document review of the five primary references in the [catalog](README.md), not an implementation benchmark, certification assessment or exhaustive literature review. "Not central" means not a primary concern of the reviewed documents, not that a feature is impossible or absent everywhere.
 
 ## Where COBRA fits
 

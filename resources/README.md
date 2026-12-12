@@ -10,6 +10,7 @@ Optional, on-demand reference material. These files do not grant authority and n
 - [Policies template](templates/policies.md)
 - [Domain manifest example](templates/domain.json)
 - [Example domain tree and resolved governance](example.md)
+- [Structured governance v1](governance/README.md) with a [rule schema](governance/rules.schema.json), translated clauses and offline checks
 - [Goal template](templates/goal.md)
 - [Organizational work and agent execution example](work-example.md)
 - [Recommended domain-agnostic skills](../skills/README.md)

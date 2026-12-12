@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "COBRA structured governance v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "sources"],
+  "properties": {
+    "version": { "const": "1.0" },
+    "sources": {
+      "type": "array", "minItems": 1,
+      "items": { "$ref": "#/$defs/source" }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string", "minLength": 1, "maxLength": 128,
+      "pattern": "^[A-Za-z0-9]", "not": { "pattern": "[^A-Za-z0-9._-]" }
+    },
+    "money": {
+      "type": "object", "additionalProperties": false,
+      "required": ["currency", "minor"],
+      "properties": {
+        "currency": { "type": "string", "pattern": "^[A-Z]{3}$", "maxLength": 3 },
+        "minor": { "type": "integer", "minimum": 0, "maximum": 9007199254740991 }
+      }
+    },
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "domain", "kind", "revision", "authority", "rules"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "domain": { "$ref": "#/$defs/id" },
+        "kind": { "enum": ["charter", "policy"] },
+        "revision": { "$ref": "#/$defs/id" },
+        "authority": { "$ref": "#/$defs/id" },
+        "rules": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/rule" } }
+      },
+      "if": { "properties": { "kind": { "const": "charter" } } },
+      "then": {
+        "properties": {
+          "rules": { "items": { "not": { "properties": { "type": { "const": "default" } } } } }
+        }
+      }
+    },
+    "rule": {
+      "type": "object", "unevaluatedProperties": false,
+      "required": ["id", "scope", "type"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "scope": { "enum": ["local", "descendants", "subtree"] }
+      },
+      "oneOf": [
+        {
+          "required": ["action", "role", "target", "grant"],
+          "properties": {
+            "type": { "const": "permission" },
+            "action": { "$ref": "#/$defs/id" },
+            "role": { "$ref": "#/$defs/id" },
+            "target": { "$ref": "#/$defs/id" },
+            "grant": { "$ref": "#/$defs/id" },
+            "ceiling": { "$ref": "#/$defs/money" }
+          }
+        },
+        {
+          "required": ["action"],
+          "properties": {
+            "type": { "const": "prohibition" },
+            "action": { "$ref": "#/$defs/id" }
+          }
+        },
+        {
+          "required": ["action", "approver"],
+          "properties": {
+            "type": { "const": "approval_requirement" },
+            "action": { "$ref": "#/$defs/id" },
+            "approver": { "$ref": "#/$defs/id" },
+            "above": { "$ref": "#/$defs/money" }
+          }
+        },
+        {
+          "required": ["trigger", "owner", "action", "due", "requires", "on_failure"],
+          "properties": {
+            "type": { "const": "obligation" },
+            "trigger": { "$ref": "#/$defs/id" },
+            "owner": { "const": "assignee" },
+            "action": { "$ref": "#/$defs/id" },
+            "due": { "$ref": "#/$defs/id" },
+            "requires": {
+              "type": "array", "minItems": 1, "uniqueItems": true,
+              "items": { "$ref": "#/$defs/id" }
+            },
+            "on_failure": { "const": "block_acceptance" }
+          }
+        },
+        {
+          "required": ["key", "value", "overridable"],
+          "properties": {
+            "type": { "const": "default" },
+            "key": { "$ref": "#/$defs/id" },
+            "value": { "type": "string", "minLength": 1, "maxLength": 256, "pattern": "\\S" },
+            "overridable": { "type": "boolean" },
+            "overrides": { "$ref": "#/$defs/id" }
+          }
+        }
+      ]
+    }
+  }
+}

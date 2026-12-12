@@ -33,6 +33,9 @@ These definitions are conventions of COBRA, not a claim that every vendor uses i
 | Local / inherited governance | Rules originating in the active domain / applicable rules originating from its ancestors. |
 | Effective governance | The resolved, applicable governance for a domain and execution scope, with provenance. |
 | Governance resolver | The mechanism that determines effective governance and rejects invalid or ambiguous configurations. |
+| Structured governance | An optional [machine-readable representation](conventions/structured-governance.md) of approved charter and policy clauses, linked to their source revisions. |
+| Obligation | A duty owed by a responsible party under a rule. Each triggering occurrence creates a distinct record with a checkpoint, evidence requirements and status. |
+| Enforcement | A control that applies a decision where an action or state change would take effect. |
 | Resource / domain resource | On-demand information or reusable procedural material available to a domain. An MCP Resource is a narrower protocol-specific term. |
 | Knowledge base | An organized collection of durable information; preferably externally stored and accessible independently of the harness. |
 | Skill | A reusable package of instructions and optional supporting files for a particular capability or workflow; use Agent Skills format when portable. |
