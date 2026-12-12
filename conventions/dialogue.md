@@ -43,6 +43,10 @@ Every substantive dialogue MUST include review by an authorized participant othe
 
 The dialogue scheduler does not grant access or override a charter. Resolve effective governance on each resumed action, preserve constraints in child assignments and record provenance. Do not activate timers or incur spending without approved scope. Optional COBRA Feedback remains a separate zero-token collector, not a dialogue inference loop.
 
+### When a rule creates an obligation
+
+Where [structured governance](structured-governance.md#obligation-lifecycle) applies, link each triggered duty to the assignment and its evidence. The next reviewer checks both the deliverable and open duties. A missing log entry can send work back for correction without repeating the original action. Keep the failed check in the history and escalate if correction is no longer authorized or the budget is exhausted.
+
 ## Profiles
 
 Organizational: dual roles, reliable continuation and review are required at every domain. Personal: one agent may operate as Primary; a Secondary/dialogue is optional and unavailable independence is disclosed. Execution: a bounded worker participates in the assigning coordinator's dialogue when attached; standalone execution uses its declared scope and does not require a permanent second agent unless claiming organizational conformance. Independent review remains required where applicable; use a verifier or human rather than pretend two personas are independent.

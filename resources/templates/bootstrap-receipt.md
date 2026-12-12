@@ -8,6 +8,7 @@ This is COBRA's predefined workspace bootstrap Definition of Done and evidence r
 - Root domain ID / Primary / Secondary (if organizational):
 - Dialogue store, scheduler and [acceptance receipt](dialogue-acceptance.md):
 - Approved charter location, revision and approval evidence:
+- Optional [structured rules](../../conventions/structured-governance.md) with version, source revisions and translation approval evidence:
 - Domain manifest location:
 - Canonical work record / knowledge base (or deferred):
 - Leadership agent manifests / configuration revisions / acceptance receipts:
@@ -32,6 +33,7 @@ For each check record status (verified, instruction-only, human-gated, failed, n
 | Applicable leadership agents' construction or migration mapped to an approved manifest and applicable agent acceptance checks pass | |
 | Approved charter can be reopened from a new invocation | |
 | Effective governance revision and scope identified | |
+| For each control, record whether it is instruction-only, machine-readable, runtime-enforced or unsupported. Identify any human gate and link evidence separately. | |
 | Casual question does not create a task by default | |
 | Sample organizational goal has acceptance criteria and canonical record when configured | |
 | Simulated gated action stops for authorization | |

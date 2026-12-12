@@ -1,0 +1,64 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "root-charter", "domain": "root", "kind": "charter",
+      "revision": "r7", "authority": "owner",
+      "rules": [
+        {
+          "id": "BUY-1", "type": "permission", "scope": "subtree",
+          "action": "purchase.submit", "role": "buyer", "target": "supplies",
+          "grant": "supplies-grant", "ceiling": { "currency": "USD", "minor": 20000 }
+        },
+        {
+          "id": "BUY-2", "type": "approval_requirement", "scope": "subtree",
+          "action": "purchase.submit", "approver": "owner",
+          "above": { "currency": "USD", "minor": 10000 }
+        },
+        {
+          "id": "SEC-1", "type": "prohibition", "scope": "subtree",
+          "action": "credentials.disclose"
+        },
+        {
+          "id": "LOG-1", "type": "obligation", "scope": "subtree",
+          "trigger": "task.delegated", "owner": "assignee", "action": "work.record",
+          "due": "task.acceptance_requested",
+          "requires": ["activity_log_entry", "completion_evidence"],
+          "on_failure": "block_acceptance"
+        }
+      ]
+    },
+    {
+      "id": "root-policy", "domain": "root", "kind": "policy",
+      "revision": "p3", "authority": "owner",
+      "rules": [
+        {
+          "id": "LANG-1", "type": "default", "scope": "subtree",
+          "key": "language", "value": "Python", "overridable": true
+        }
+      ]
+    },
+    {
+      "id": "studio-charter", "domain": "studio", "kind": "charter",
+      "revision": "r2", "authority": "owner",
+      "rules": [
+        {
+          "id": "BUY-3", "type": "approval_requirement", "scope": "local",
+          "action": "purchase.submit", "approver": "owner",
+          "above": { "currency": "USD", "minor": 5000 }
+        }
+      ]
+    },
+    {
+      "id": "studio-policy", "domain": "studio", "kind": "policy",
+      "revision": "p1", "authority": "studio-maintainer",
+      "rules": [
+        {
+          "id": "LANG-2", "type": "default", "scope": "local",
+          "key": "language", "value": "TypeScript", "overridable": false,
+          "overrides": "LANG-1"
+        }
+      ]
+    }
+  ]
+}

@@ -10,6 +10,12 @@ Introduce durable dialogue records for active substantive work, preserving origi
 
 If dual scheduling or reliable continuation is unsupported, retain the current safe operating scope and report partial organizational adoption, or explicitly select a personal/standalone execution profile. No automatic model-spending loop is authorized. Existing feedback consent and zero-token collection requirements remain unchanged.
 
+## Optional structured governance
+
+Existing Markdown charters and policies remain authoritative. To adopt [structured governance v1](conventions/structured-governance.md), pilot a bounded action in one domain with its inherited rules. Compare the translation against the approved sources, including any clauses that still need human review. Use the [synthetic examples](resources/governance/README.md) to check expected decisions before activation. Obtain explicit approval for the translation and record the source revisions and test evidence.
+
+On changes or rollback, invalidate affected decisions and recheck current authority before resuming work. Preserve pending obligations and their evidence. If rules diverge, stop the affected action until an authorized reviewer resolves the difference. Never restore expired grants or replay completed actions.
+
 ## Existing installations
 
 1. Review the adopted revision and proposed upstream changes. Preserve all local charter, policy, permissions, work records and consent decisions.

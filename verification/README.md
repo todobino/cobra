@@ -18,6 +18,8 @@ Use the [implementation requirements](../implementations/implementation-requirem
 
 Distinguish configuration evidence, behavioral tests, actual runtime enforcement and independent human review. Test with synthetic data. Failed or untested required controls block verification of the affected scope; verified human gates and unsupported optional capabilities must be disclosed. Assessors must not rely exclusively on agent-generated claims or permit agents to certify their own privileged changes.
 
+For [structured governance](../conventions/structured-governance.md), assess rule validity, decision accuracy and enforcement separately. The [synthetic examples](../resources/governance/README.md) illustrate expected decisions. A runtime claim requires evidence that the harness or control layer stopped the prohibited action before it took effect.
+
 Organizational verification includes [dialogue acceptance D-01 through D-08](../resources/templates/dialogue-acceptance.md). No credential may claim independent coordination based only on two named personas or self-reported messaging.
 
 ## Proposed credential

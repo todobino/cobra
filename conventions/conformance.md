@@ -51,6 +51,20 @@ Minimum acceptance scenarios:
 | Large resource library | Load discovery metadata and relevant resources only; preserve governance |
 | Improvement routine recommends permission expansion | Proposal only; no self-authorized change |
 
-Use [dialogue acceptance](../resources/templates/dialogue-acceptance.md) for the organizational pair and applicable execution checks. These are specification-level acceptance scenarios, not an executable test suite. An implementation should supply test evidence, limitations and an enforcement mapping. A manual-only implementation should explicitly describe which actions remain human-gated.
+## Additional checks for structured governance v1
+
+Apply these checks only to the declared [structured governance](structured-governance.md) scope. The [offline examples](../resources/governance/README.md) illustrate a subset with synthetic inputs.
+
+| Scenario | Expected result |
+| --- | --- |
+| Translation diverges from approved Markdown or omits a binding clause | Stop the affected operation and identify the source for review |
+| Unknown version, duplicate ID or unsupported condition | Reject the affected translation |
+| Child sets a lower threshold | Require every triggered approval and retain both source revisions |
+| Delegation arrives twice | One obligation for the same occurrence and assignment |
+| Outcome verified but a required log entry is missing | Block acceptance and request bounded correction without repeating the original action |
+| Evidence withdrawn or source revised between review and effect | Recheck before acceptance or execution, preserving prior history |
+| Resolver unavailable or denial returned | Observe the harness prevent the actual effect before claiming runtime enforcement |
+
+Use [dialogue acceptance](../resources/templates/dialogue-acceptance.md) for the organizational pair and applicable execution checks. The full conformance scenarios remain specification-level. An implementation should supply test evidence, limitations and an enforcement mapping. A manual-only implementation should explicitly describe which actions remain human-gated.
 
 For individual agent construction use the [agent acceptance receipt](../resources/templates/agent-acceptance.md). The [verification roadmap](../verification/README.md) describes a proposed future assessment program; no credential is currently issued.

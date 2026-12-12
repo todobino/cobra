@@ -56,6 +56,7 @@ The agent guides the setup. You approve your charter and any changes to permissi
 | [Architecture](conventions/architecture.md) | Workspaces, recursive domains and dual leadership |
 | [Dialogue](conventions/dialogue.md) | Event-driven coordination, recursive delegation and review |
 | [Governance](conventions/governance.md) | Charters, policies, authority and inheritance |
+| [Structured governance v1](conventions/structured-governance.md) | Optional machine-readable rules, evidence checks and [worked examples](resources/governance/README.md) |
 | [Construction](conventions/construction.md) | Agent manifests, templates, capabilities and initialization |
 | [Agent lifecycle](conventions/agent-lifecycle.md) | Activation, change, suspension and retirement |
 | [Context and resources](conventions/context.md) | Effective governance, knowledge and on-demand resources |
@@ -128,6 +129,12 @@ flowchart TD
 ```
 
 A [dialogue](conventions/dialogue.md) persists independently of chat. Meaningful events reactivate the next participant; review includes evidence and procedural obligations. The Primary remains available while delegated work runs. Idle dialogues do not consume model calls, and budgets and stop conditions prevent uncontrolled loops.
+
+### Making governance checkable
+
+Suppose a worker delivers a report but misses a required log entry. With [structured governance](conventions/structured-governance.md), a harness can identify the assignee, block acceptance and request the missing evidence. The reviewer checks again before closing the task.
+
+Keep writing charters and policies in Markdown. An approved translation lets software evaluate specific rules. The harness enforces the decision. Try the [offline examples](resources/governance/README.md) for logging and inherited spending limits.
 
 ### Organizational work and agent execution
 
