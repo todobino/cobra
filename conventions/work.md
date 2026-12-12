@@ -54,7 +54,7 @@ External means independently accessible and controlled, not necessarily hosted r
 
 For shared organizational work, participants MUST have an authorized interoperable way to read and update the canonical record, directly or through an approved integration. A harness-native tracker can be an interface or a synchronized view, not an isolated competing source of truth. Define the canonical source, identity mapping, access boundaries and conflict handling. If an external record cannot be used, document the limitation and a migration/export approach; do not claim independent interoperability when it is absent.
 
-The record should outlive individual agents, sessions, harness changes and workspace rebuilds. It enables human collaboration, project management, reporting, accountability and downstream integrations without reconstructing work from transcripts or agent logs.
+For full organizational conformance the record MUST survive loss of the execution environment. Apply [durable checkpoints](recoverability.md#durable-checkpoints) during Doing, including after significant progress and before handoff, suspension or Review. A replacement must be able to recover the next action without reconstructing the assignment from a conversation.
 
 ## Task model and intake
 
@@ -99,7 +99,17 @@ A simple indicator may display accepted required tasks out of total required tas
 
 ## Handoff size and completeness
 
-Where a channel has message limits, preserve the complete authorized request in an accessible, scoped record and transmit a compact handoff containing its reference, goal, constraints and acceptance criteria. Alternatively, use numbered parts and wait for the complete request before acting. Never silently truncate or omit material constraints.
+Prefer three short lines and a scoped reference to the complete assignment. This example delegates a comparison and keeps the outreach restriction visible.
+
+> **T-1042** Compare shipping providers for the approved region.
+>
+> **Progress** Four reviewed. Two meet the delivery requirement.
+>
+> **Next** The analyst must verify insurance limits before recommending a provider. No outreach authorized.
+>
+> [Assignment A7](../implementations/harnesses/grokbot/storage.md#compact-handoff) includes the scope, criteria, evidence and return route.
+
+The receiver MUST retrieve and verify the current assignment, constraints and authority before acting. The summary is a notification. If the reference is inaccessible, pause the dependent work and obtain the complete authorized packet. A limited channel may carry numbered parts if all parts are received and checked. Never truncate material constraints to meet a size target.
 
 ## Ownership, handoffs and evidence
 

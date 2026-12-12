@@ -10,7 +10,8 @@ This is COBRA's predefined workspace bootstrap Definition of Done and evidence r
 - Approved charter location, revision and approval evidence:
 - Optional [structured rules](../../conventions/structured-governance.md) with version, source revisions and translation approval evidence:
 - Domain manifest location:
-- Canonical work record / knowledge base (or deferred):
+- Locations of the canonical work record, durable knowledge and disposable working storage
+- Checkpoint location, owner, triggers and [workspace recovery receipt](recovery-receipt.md)
 - Leadership agent manifests / configuration revisions / acceptance receipts:
 - Role assignments:
 - Native instruction entrypoint:
@@ -30,6 +31,7 @@ For each check record status (verified, instruction-only, human-gated, failed, n
 | --- | --- |
 | One root domain; Primary, applicable Secondary and human authority identified | |
 | Organizational pair independently schedulable; D-01 through D-08 verified | |
+| WR-01 through WR-06 verified in isolation with fresh authorization, a durable intermediate checkpoint and no repeated actions | |
 | Applicable leadership agents' construction or migration mapped to an approved manifest and applicable agent acceptance checks pass | |
 | Approved charter can be reopened from a new invocation | |
 | Effective governance revision and scope identified | |
@@ -48,6 +50,8 @@ For each check record status (verified, instruction-only, human-gated, failed, n
 The agent evaluates the predefined checks. The user approves local governance, confirms outstanding decisions and may review the evidence; the user does not need to design a new Definition of Done.
 
 Required bootstrap checks must be verified for the activated scope: approved canonical root charter and identified Primary/human authority; distinct Secondary and dialogue acceptance for organizational scope; applicable leadership-agent acceptance checks; persistent access and effective governance in a fresh invocation; correct work classification and sample goal behavior; authorization boundaries and privacy limitations; no unauthorized activation; and preservation of existing approved constraints if migrating. A verified human gate may be used for an affected capability when permitted. Optional integrations, additional roles and routines may be deferred; record them explicitly. Do not activate capabilities whose required authorization or governance controls remain unresolved.
+
+Full organizational bootstrap requires all six recovery checks to pass. Record partial adoption if any are missing or failed. For personal or standalone execution, recovery testing is recommended and limitations must be disclosed.
 
 Overall status: draft / partially configured / configured with limitations / bootstrap verified for declared scope. Record the decision, evidence, activated scope and outstanding items. A usable limited setup is not automatically full COBRA conformance. A receipt is not formal COBRA certification.
 

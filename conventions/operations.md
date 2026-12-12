@@ -6,6 +6,8 @@ Use least privilege. Identify the acting agent, domain, service principal, targe
 
 An approval records approver, action or bounded scope, target, applicable constraints, validity and decision. Material payload changes or expired/revoked approval require renewed authorization. Never route around a refusal. Scheduled workflows may operate under explicitly preapproved bounds; a schedule does not grant permission. Use narrowly scoped accounts and credentials, never store secrets in prompts, logs or repositories.
 
+For organizational work, follow [durable checkpoints](recoverability.md#durable-checkpoints) around actions with external side effects. If a worker stops between sending a request and recording the outcome, reconcile the original operation with the provider before any retry. An absent local receipt cannot establish that the action failed.
+
 ## Verification and activity logs
 
 Distinguish planned, attempted, executed, verified and accepted work. Do not claim an external action succeeded without reliable evidence of the result. Verify material mutable facts using appropriate sources and label assumptions, stale information and uncertainty; do not require an external tool for every reasoning or general-knowledge statement. Preserve evidence references (artifact, task, commit, receipt or execution result) in the relevant record. High-risk outputs SHOULD receive independent review where practical.

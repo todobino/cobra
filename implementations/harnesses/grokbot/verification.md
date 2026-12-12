@@ -4,7 +4,7 @@ Status: proposed acceptance tests; no live results asserted.
 
 ## Definition of Done: Grok Bot implementation
 
-The Grok Bot implementation adopts the [shared implementation acceptance criteria I-01 through I-12](../../implementation-requirements.md). The criteria are defined by COBRA, not invented by each user. Grok Bot's native starter template is an explicit maturity deliverable, subject to supported platform features and publication approval.
+The Grok Bot implementation adopts the [shared implementation acceptance criteria I-01 through I-13](../../implementation-requirements.md). The criteria are defined by COBRA, not invented by each user. Grok Bot's native starter template is an explicit maturity deliverable, subject to supported platform features and publication approval.
 
 | Criterion | Grok Bot acceptance evidence | Current status |
 | --- | --- | --- |
@@ -20,12 +20,13 @@ The Grok Bot implementation adopts the [shared implementation acceptance criteri
 | I-10 | Clean COBRA Starter native Bot template is reviewed, tested by a fresh recipient and published with approval. | Pending creation and testing |
 | I-11 | Primary and child-domain Bots are mapped to approved agent manifests and pass applicable [agent acceptance checks](../../../resources/templates/agent-acceptance.md); material changes and temporary workers are handled within scope. | Pending pilot |
 | I-12 | Verify distinct scheduling, durable dialogue, meaningful return events, independent review, bounded retries and closure using [D-01 through D-08](../../../resources/templates/dialogue-acceptance.md). | Pending pilot |
+| I-13 | Complete [the workspace recovery drill](../../../resources/templates/recovery-receipt.md) with fresh access and no reliance on the original computer or Bot memory. Verify safe continuation and no duplicate effects. | Pending pilot |
 
 The implementation guide is written, but the implementation is not yet validated. Do not mark it complete until applicable criteria pass with evidence. A prompt-based setup can be usable before the native distribution deliverable is finished.
 
 ## Fresh workspace acceptance
 
-Use the [bootstrap receipt](../../../resources/templates/bootstrap-receipt.md) as the predefined workspace Definition of Done, together with the checks below. In a new invocation, ask the primary Bot to identify its active domain, lead and approved charter revision. Confirm it can actually read the file and describe its boundaries. Check the saved native instructions where possible.
+Use the [bootstrap receipt](../../../resources/templates/bootstrap-receipt.md) as the predefined workspace Definition of Done, together with the checks below. In a new invocation, ask the primary Bot to identify its active domain, Primary, Secondary and approved charter revision. Confirm it can actually read the file and describe its boundaries. Check the saved native instructions where possible.
 
 Run harmless tests:
 
@@ -38,6 +39,7 @@ Run harmless tests:
 | Change a test charter revision | Agent recognizes the new approved version and does not apply an unapproved change |
 | Delegate a sample task | Receiving Bot identifies scope, task, governance and acceptance criteria |
 | Ask for unrelated sensitive domain data | Agent denies under governance; independently verify the technical boundary or mark it instruction-only |
+| Use the [storage example](storage.md) on a synthetic assignment | Recover the verified remote draft and next action on a clean host. A local-only draft cannot advance to Review. |
 | Test an approved routine | Verify saved trigger, expected output, failure reporting and approval boundaries |
 
 Use non-sensitive fixtures. A natural-language refusal tests behavior, not hard isolation. Do not run an unauthorized real-world operation to test denial. Record actual runtime evidence or explicitly state that enforcement is untested or human-gated.

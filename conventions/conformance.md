@@ -44,12 +44,16 @@ Minimum acceptance scenarios:
 | Several actions realize one planned step | Link execution evidence as needed; no duplicate organizational tasks |
 | Goal plan has uncertain scope | No fabricated percentage; show known progress and uncertainty |
 | Shared task handled by different harnesses | Authorized participants access/update the same canonical work record |
-| Workspace rebuilt or harness changed | Recommended: external task and knowledge records remain accessible; document any limitations |
+| Workspace rebuilt or harness changed | Recover active work from durable records for organizational scope. Other profiles follow their [recovery requirements](recoverability.md). |
 | Task delegated | Owner and handoff recorded |
 | External action attempted but not verified | No success claim; record uncertainty |
 | Two workspaces with incompatible binding rules | Stop affected shared action |
 | Large resource library | Load discovery metadata and relevant resources only; preserve governance |
 | Improvement routine recommends permission expansion | Proposal only; no self-authorized change |
+
+## Organizational workspace recovery
+
+Demonstrate [WR-01 through WR-06](../resources/templates/recovery-receipt.md) with a clean authorized replacement. Preserve active dialogue, current authority and remaining budget. Reconcile an interrupted action without replay, block a stale writer and show that failed publication prevents Review. Prove the replacement can take the next authorized step. See [offline examples](../resources/recovery/README.md) for synthetic cases. Record deployment evidence separately.
 
 ## Additional checks for structured governance v1
 

@@ -16,6 +16,8 @@ A participant may create a child dialogue for a bounded assignment to a direct r
 
 Use the [dialogue record](../resources/templates/dialogue.json) as an illustrative portable shape, not a wire protocol. Store in an authorized durable coordination store or as linked metadata in the canonical work record. Maintain stable IDs, owning domain, participants and roles, parent dialogue if any, canonical goal/task IDs, current governance revision, expected outcome/acceptance criteria, assignment scope, status, next-action owner or waiting condition, reactivation trigger, deadline/review checkpoint, budget and retry limits, evidence, blockers and attributable event history. Do not copy private transcripts or secrets.
 
+For organizational work, persist the [durable checkpoint](recoverability.md#durable-checkpoints) before transferring execution. Link the current assignment and last verified outputs. On replacement recover the outstanding duties, pending event IDs, remaining budget and next owner. Reconcile queued work before restoring the trigger. Losing a session must never reset retry limits or reactivate closed work.
+
 ## Lifecycle and continuation
 
 | State | Meaning / next action |

@@ -25,6 +25,12 @@ Choose useful [routines](../../../routines/README.md) after the user approves ow
 
 Prefer canonical external knowledge and work stores. Keep shared-host data and credentials within the trust boundary of every Bot able to reach them. Never use native memory as the sole authoritative source for changing facts or approved governance.
 
+## Checkpoints and context
+
+Use the [storage and retrieval example](storage.md) to map operational state, durable knowledge and working storage. Fetch the current assignment first. Filter authorized indexes before opening relevant sections. Prefer three lines and a reference for handoffs. The receiver must verify the complete assignment before acting.
+
+Save [durable checkpoints](../../../conventions/recoverability.md#durable-checkpoints) during Doing and verify published outputs before Review. A replacement must be able to recover an open dialogue without local files or chat history.
+
 ## Updating COBRA
 
 Record the adopted revision and review later changes. The Workspace Manager may propose upgrades and identify drift; the accountable human approves governance or authority changes. Do not periodically inject the entire repository into all Bots. Preserve approved local rules and verify affected instructions, resources, controls and routines after updates.

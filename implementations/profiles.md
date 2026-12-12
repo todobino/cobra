@@ -23,7 +23,9 @@ A temporary worker is not automatically a domain Primary. A profile, chat, team,
 
 ## Predefined acceptance criteria
 
-The user decides local purpose, boundaries and optional integrations. COBRA defines acceptance. Use the [implementation Definition of Done](implementation-requirements.md) (I-01 to I-12) as the canonical criteria for organizational implementations; also use the shared [bootstrap receipt](../resources/templates/bootstrap-receipt.md).
+The user decides local purpose, boundaries and optional integrations. COBRA defines acceptance. Use the [implementation Definition of Done](implementation-requirements.md) (I-01 to I-13) and the shared [bootstrap receipt](../resources/templates/bootstrap-receipt.md) for organizational implementations.
+
+I-13 requires [workspace recoverability](../conventions/recoverability.md) and a passing [recovery drill WR-01 through WR-06](../resources/templates/recovery-receipt.md) for full organizational adoption. Personal and standalone execution profiles should follow the same practices and disclose limitations. An attached executor follows the assigning organization's checkpoint rules and returns durable evidence through the authorized coordinator. The organization owns the drill. The assignment grants no additional access.
 
 For execution-only guides, apply the same criteria to their declared execution scope as follows: I-01 requires a one-message starting point after normal product installation; I-02 requires root bootstrap for standalone mode or verified parent authority and assignment for attached mode; I-03 requires correct role and delegation mapping, not a permanent pair for execution-only scope; I-04 to I-09 still apply, including external work evidence, governance, resource scoping, safe migration and receipt; I-10 applies where a native artifact is promised; I-11 applies to persistent agent construction or material change, while bounded workers use assignment and execution receipt checks. I-12 requires bounded dialogue participation and review with the assigning coordinator when attached; standalone execution applies relevant dialogue checks without claiming full organizational conformance. Record which evidence supports each criterion and which broader organizational capabilities are unsupported. Do not call an execution profile a full organizational implementation.
 
@@ -34,7 +36,7 @@ For execution-only guides, apply the same criteria to their declared execution s
 | E-03 | Enforce available permission boundaries; stop affected actions when approval or scope is uncertain. | Harmless control test or documented verified human gate. |
 | E-04 | Distinguish task ownership from jobs, runs, steps and actions. | Canonical task reference, attributable evidence and no duplicate commitments. |
 | E-05 | Verify expected outcome and communicate failures/blockers. | Tests, artifacts or other observable evidence; return to the authorized coordinator. |
-| E-06 | Produce a scoped execution receipt and retain only authorized records. | Completed receipt, limitations and next action. |
+| E-06 | Produce a scoped execution receipt and retain only authorized records. | Return durable evidence and applicable checkpoint references with the receipt. Include limitations and next action. |
 
 The execution attachment is verified only when applicable E-01 through E-06 pass. Unresolved critical controls block affected execution; failed checks do not become passes by disclosure.
 

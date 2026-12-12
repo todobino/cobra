@@ -37,6 +37,12 @@ These definitions are conventions of COBRA, not a claim that every vendor uses i
 | Obligation | A duty owed by a responsible party under a rule. Each triggering occurrence creates a distinct record with a checkpoint, evidence requirements and status. |
 | Enforcement | A control that applies a decision where an action or state change would take effect. |
 | Resource / domain resource | On-demand information or reusable procedural material available to a domain. An MCP Resource is a narrower protocol-specific term. |
+| Operational state | Current work, ownership, approvals, open duties, continuation triggers and references needed to decide the next action. |
+| Durable knowledge | Decisions, specifications, research and outputs retained independently of the current worker or session. |
+| Working storage | Disposable scratch files, rebuildable caches and local copies used during execution. |
+| Durable checkpoint | A saved, verifiable record of progress from which another authorized participant can safely resume. |
+| Workspace recoverability | The ability to continue authorized work after loss of the originating execution environment. |
+| Progressive disclosure | Retrieving relevant context in stages while keeping binding governance in force. |
 | Knowledge base | An organized collection of durable information; preferably externally stored and accessible independently of the harness. |
 | Skill | A reusable package of instructions and optional supporting files for a particular capability or workflow; use Agent Skills format when portable. |
 | Playbook | A documented procedure or decision guide for an operational scenario; may be a standalone resource or packaged in a skill. |

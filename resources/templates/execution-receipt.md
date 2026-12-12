@@ -8,6 +8,7 @@ Use for an executor attached to an existing organization; do not create a new ro
 - Approved governance revision and scope:
 - Execution job/run references:
 - Deliverables and evidence:
+- Last verified checkpoint, artifact revisions and any unresolved external operations
 - Acceptance criteria results:
 - Changes actually applied and verification:
 - Required approvals or blockers:

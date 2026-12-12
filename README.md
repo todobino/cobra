@@ -59,7 +59,8 @@ The agent guides the setup. You approve your charter and any changes to permissi
 | [Structured governance v1](conventions/structured-governance.md) | Optional machine-readable rules, evidence checks and [worked examples](resources/governance/README.md) |
 | [Construction](conventions/construction.md) | Agent manifests, templates, capabilities and initialization |
 | [Agent lifecycle](conventions/agent-lifecycle.md) | Activation, change, suspension and retirement |
-| [Context and resources](conventions/context.md) | Effective governance, knowledge and on-demand resources |
+| [Context and resources](conventions/context.md) | Progressive disclosure, scoped retrieval and token efficiency |
+| [Workspace recoverability](conventions/recoverability.md) | Durable checkpoints, safe resumption and a [recovery drill](resources/recovery/README.md) |
 | [Work management](conventions/work.md) | Goals, tasks, steps and execution |
 | [Operations](conventions/operations.md) | Approvals, verification, logging and routines |
 | [Collaboration](conventions/collaboration.md) | Independent workspaces and shared work |
@@ -129,6 +130,14 @@ flowchart TD
 ```
 
 A [dialogue](conventions/dialogue.md) persists independently of chat. Meaningful events reactivate the next participant; review includes evidence and procedural obligations. The Primary remains available while delegated work runs. Idle dialogues do not consume model calls, and budgets and stop conditions prevent uncontrolled loops.
+
+### Recovering work on a new computer
+
+If a worker disappears halfway through a report, its replacement should be able to find the assignment, open the last saved draft and check which actions already happened.
+
+COBRA separates [three storage layers](conventions/architecture.md#three-storage-layers). **Operational state** says what happens next. **Durable knowledge** holds the decisions and outputs. **Working storage** holds files the worker can rebuild. Agents [load only what they need](conventions/context.md#progressive-disclosure) for each step.
+
+Full organizational adoption requires a [recovery drill](resources/templates/recovery-receipt.md) from a clean environment. The [Grok Bot example](implementations/harnesses/grokbot/storage.md) uses PostgreSQL and GitHub. Other stores can meet the same requirements.
 
 ### Making governance checkable
 

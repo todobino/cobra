@@ -8,6 +8,28 @@ For each relevant invocation, the harness MUST supply the applicable effective g
 
 On-demand context comprises relevant resource content, selected memory, tool outputs and task-specific history. Resource discovery SHOULD use short names, descriptions, permissions and retrieval pointers. Load full content only for relevant work. Limit oversized results, deduplicate, retain provenance and measure actual usage where available. Never remove material constraints simply to reduce tokens.
 
+## Progressive disclosure
+
+Implementations SHOULD retrieve information in layers. These levels describe what a participant needs at a given moment. They are independent of the [three storage layers](architecture.md#three-storage-layers).
+
+| Level | Supply | When |
+| --- | --- | --- |
+| L0 · Persistent | Active identity, role, domain, effective governance and essential instructions | Available and in force on every relevant invocation |
+| L1 · Operational | The assignment, current state, constraints, next action, acceptance criteria and scoped references | Starting or resuming work |
+| L2 · Discovery | Authorized metadata such as key, brief summary, path, status and last update | Locating relevant resources |
+| L3 · Detailed | A source passage, full record, artifact, skill or supporting history | As required to act or verify |
+
+A known reference can go straight to the relevant detail. Fetch more when the evidence is incomplete. Never defer a binding rule or omit a required dependency for the sake of a smaller prompt.
+
+- Filter by authorized domain, assignment and purpose before returning data to the model. Request only the necessary fields, limit result size and paginate with stable ordering.
+- Filter indexes before reading files. Keep discovery metadata within the same access boundaries as the sources. Check authoritative records for freshness and rebuild stale indexes.
+- Prefer a targeted section when sufficient. Use deterministic lookups, calculations and deduplication for mechanical work. Avoid whole queue dumps and repeated transcript transfers.
+- Use [compact handoffs](work.md#handoff-size-and-completeness) with links to the authoritative assignment. Reuse verified references between steps while rechecking live permissions and revisions.
+
+### Checking efficiency
+
+Where usage is available, compare similar completed tasks before and after a retrieval change. Count input and output tokens across the coordinator, workers, retries and review. Include tool definitions and results as reported by the harness. Record cached usage separately where available and avoid double counting. Compare latency, failed checks, blocked tasks and rework alongside token use. Prefer scoped usage metadata over storing prompts. Disclose estimates and gaps. No fixed token count, page size or number of files establishes conformance.
+
 ## External knowledge bases
 
 A domain SHOULD maintain or designate an external, harness-independent knowledge base for durable information: decisions, reference material, documents, project context and reusable knowledge. Authorized people and agents should be able to access and maintain it without relying on a particular workspace, model or agent. Storage may be a repository, document system, database, file store or combination of independently accessible services.
