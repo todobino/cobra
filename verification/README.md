@@ -22,6 +22,8 @@ For [structured governance](../conventions/structured-governance.md), assess rul
 
 Organizational verification includes [dialogue acceptance D-01 through D-08](../resources/templates/dialogue-acceptance.md). No credential may claim independent coordination based only on two named personas or self-reported messaging.
 
+For I-13, require [workspace recovery evidence WR-01 through WR-06](../resources/templates/recovery-receipt.md) from an isolated replacement. Verify that fresh authorization and durable checkpoints let it resume interrupted work without repeating completed actions. A backup inventory alone cannot demonstrate [recoverability](../conventions/recoverability.md).
+
 ## Proposed credential
 
 A signed credential should bind an issuer, workspace public identifier/key, optional verified agent scope, COBRA revision, implementation profile, test-suite revision, results, material limitations, assessment scope, issue and expiry dates and revocation status. Keep private charter contents, task records and credentials out of public verification artifacts. Verify possession of the bound workspace key; a copied badge or credential is not authentication.

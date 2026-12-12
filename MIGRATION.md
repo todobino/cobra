@@ -10,6 +10,12 @@ Introduce durable dialogue records for active substantive work, preserving origi
 
 If dual scheduling or reliable continuation is unsupported, retain the current safe operating scope and report partial organizational adoption, or explicitly select a personal/standalone execution profile. No automatic model-spending loop is authorized. Existing feedback consent and zero-token collection requirements remain unchanged.
 
+## Workspace recoverability
+
+For full organizational adoption, inventory operational state, durable knowledge and working storage against the [recoverability convention](conventions/recoverability.md). Identify active work that depends on a single chat, agent or local file. With approval, preserve necessary intermediate results and evidence in durable checkpoints linked to the original work IDs. Keep secrets and disposable files out of those records.
+
+Run the [workspace recovery drill](resources/templates/recovery-receipt.md) in isolation before claiming full adoption. Keep the original and rollback path intact. At any authorized cutover or rollback, confirm a single active owner for each action. Revalidate access and approvals before enabling workers or schedules. Reconcile pending actions and pause any whose outcomes remain uncertain. Report partial adoption until all required checks pass.
+
 ## Optional structured governance
 
 Existing Markdown charters and policies remain authoritative. To adopt [structured governance v1](conventions/structured-governance.md), pilot a bounded action in one domain with its inherited rules. Compare the translation against the approved sources, including any clauses that still need human review. Use the [synthetic examples](resources/governance/README.md) to check expected decisions before activation. Obtain explicit approval for the translation and record the source revisions and test evidence.

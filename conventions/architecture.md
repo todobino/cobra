@@ -8,6 +8,20 @@ Every domain MUST have a stable identifier, a name, one designated Domain Primar
 
 A project, company, team or event MAY be represented as a domain when independent governance or accountability is useful; not every project or task needs a domain.
 
+## Three storage layers
+
+Every organizational domain MUST distinguish three storage responsibilities. They can share a service or live in different systems. Designate one authoritative location for each fact.
+
+| Layer | Question it answers | Typical contents |
+| --- | --- | --- |
+| Operational state | What happens next? | Canonical tasks, owners, dialogue state, approvals, open obligations, checkpoints and evidence references |
+| Durable knowledge | What have we learned or produced? | Specifications, decisions, research, versioned outputs and reusable procedures |
+| Working storage | What can the current worker rebuild? | Temporary drafts, local checkouts, intermediate calculations and caches |
+
+Operational state and required knowledge MUST survive loss of the execution environment. Working storage is disposable. A local checkout may be convenient for editing, but its unshared changes are unavailable to a replacement. Keep live status in the [work record](work.md#authoritative-work-record) and link the specific knowledge revision used. An index or copy must never compete with the authoritative record.
+
+A small workspace can use one independently recoverable store with separate records for state and knowledge. [Workspace recoverability](recoverability.md) defines when to save progress and how to prove recovery. [Context management](context.md#progressive-disclosure) governs how much of each record enters a model call.
+
 ## Domain leadership and dialogue
 
 | Role | Responsibility |

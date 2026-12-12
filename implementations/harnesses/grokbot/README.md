@@ -20,6 +20,7 @@ This guide is for the Grok Bot desktop/mobile agent product, not ordinary Grok c
 
 - [Setup and migration](setup.md): fresh workspace, persistent role and governance, existing workspace audit.
 - [Operating model](operations.md): domains, agents, goals, tasks, jobs, routines and records.
+- [Storage and retrieval example](storage.md) using PostgreSQL, a private GitHub knowledge base and disposable local files.
 - [Verification and rollout](verification.md): tests, limitations and reference deployment plan.
 
 ## Native mapping

@@ -21,4 +21,6 @@ Use [COBRA Bootstrap](../SETUP.md) for a standalone workspace; attach an executi
 
 All implementations follow the [shared requirements and Definition of Done](implementation-requirements.md) and [profile acceptance criteria](profiles.md). See the [validation roadmap](roadmap.md). Status must distinguish documentation from observed and live-tested behavior. No vendor or paid service is required by COBRA.
 
+Full organizational implementations must demonstrate [workspace recoverability](../conventions/recoverability.md). See the [Grok Bot storage example](harnesses/grokbot/storage.md) for one possible mapping and the [offline drill](../resources/recovery/README.md) for synthetic cases.
+
 For supported harnesses the [portable bootstrap skill](../INSTALL.md) is an alternative entry point. All standalone guides inherit the optional [feedback offer](../routines/cobra-feedback.md) in the shared setup; no harness enables collection or sharing merely by adopting COBRA.

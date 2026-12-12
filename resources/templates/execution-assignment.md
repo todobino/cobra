@@ -13,6 +13,7 @@ This packet attaches a worker to an existing COBRA domain for a bounded assignme
 - Explicit exclusions, approval gates and escalation path:
 - Relevant resource links:
 - Work record / allowed update scope:
+- Required checkpoints, durable output location and recovery contact
 - Expected deliverables and acceptance evidence:
 - Deadline/budget if applicable:
 - Approval reference and expiry if applicable:

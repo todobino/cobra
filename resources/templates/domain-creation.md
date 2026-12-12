@@ -8,7 +8,7 @@ Create a domain only if its independent purpose, governance or accountability ju
 4. Propose a [domain manifest](domain.json), knowledge and work record references, and scoped access. Use existing stores where useful.
 5. Obtain authorized approval of the charter, agent assignments and any permission or infrastructure changes.
 6. Resolve effective governance and configure both leadership agents as applicable using the selected harness guide. If a specialist is needed, define scope and role; do not automatically spawn a team.
-7. Verify access, governance scope, denial/approval behavior, record links and handoff process and [dialogue acceptance](dialogue-acceptance.md). Report any limitations.
+7. Verify access, governance scope, denial/approval behavior, record links and handoff process and [dialogue acceptance](dialogue-acceptance.md). For organizational scope, confirm the domain is covered by [recovery evidence](recovery-receipt.md). Test new storage or access paths. Report any limitations.
 
 Record the approved parent, Primary, Secondary (if applicable), charter revision and setup evidence. Do not treat a folder, chat room or label alone as a domain.
 

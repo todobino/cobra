@@ -20,9 +20,13 @@ The instruction is not a security boundary. For sensitive actions, configure and
 
 Propose a distinct Secondary with its own Bot identity, manifest, scoped permissions and execution capacity. Its standing instruction should coordinate delivery, delegate bounded work, maintain dialogue state and return evidence or blockers to the Primary. Test whether Bot messages actually wake the receiving Bot and whether the Primary remains independently reachable. If native delivery is insufficient, propose an authorized durable queue and non-inference scheduler; do not assume a new Bot solves continuation or create an unbounded prompt loop. Apply [dialogue acceptance](../../../resources/templates/dialogue-acceptance.md). No live Grok Bot mechanism has been verified here.
 
-### Optional expansion
+For organizational adoption, designate or create the required Root Secondary Bot after approval. Assign workspace and knowledge management responsibilities without compromising availability.
 
-For organizational adoption, designate or create a distinct Root Secondary Bot after approval. Assign workspace and knowledge management responsibilities without compromising availability. If the user approves additional persistent roles, create Bots through the native interface or supported agent creation capability. Give each its authorized role, domain ID, governance pointer, scoped work/knowledge sources and escalation route. Use the [agent creation checklist](../../../resources/templates/agent-creation.md), then confirm its access in a separate invocation and verify applicable acceptance criteria. Assign sidebar labels/sections for navigation if useful, but they are not authorization.
+### Recovery and optional expansion
+
+Identify where a new Bot could recover assignments, governance and outputs if the current computer disappeared. Establish [checkpoint and retrieval practices](storage.md) and test recovery before claiming full organizational adoption. A host-only store with a future export plan leaves recovery unverified.
+
+If the user approves additional persistent roles, create Bots through the native interface or supported agent creation capability. Give each its authorized role, domain ID, governance pointer, scoped work/knowledge sources and escalation route. Use the [agent creation checklist](../../../resources/templates/agent-creation.md), then confirm its access in a separate invocation and verify applicable acceptance criteria. Assign sidebar labels/sections for navigation if useful, but they are not authorization.
 
 ## Existing workspace migration
 
